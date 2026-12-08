@@ -1,0 +1,35 @@
+name: job-radar
+
+on:
+  schedule:
+    # 07:35, 13:35 and 19:35 IST, ~40 minutes before each Claude job scan (08:17, 14:17, 20:17 IST)
+    - cron: '5 2,8,14 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: job-radar
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tests (offline)
+        run: node --test test/radar.test.mjs
+      - name: Scan job boards
+        run: node radar.mjs
+      - name: Commit results
+        run: |
+          git config user.name "job-radar"
+          git config user.email "job-radar@users.noreply.github.com"
+          git add out state
+          git diff --cached --quiet || git commit -m "radar: $(jq -r '"\(.newCount) new, \(.matchingNow) matching, \(.failedSources) failing"' out/new.json)"
+          git push
