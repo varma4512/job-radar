@@ -1,0 +1,13 @@
+{
+  "name": "job-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reads public ATS job feeds and remote boards, keeps jobs that fit profile.json, writes the new ones to out/new.json",
+  "scripts": {
+    "scan": "node radar.mjs",
+    "dry": "node radar.mjs --dry-run",
+    "test": "node --test test/radar.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
