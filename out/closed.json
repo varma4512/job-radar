@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T17:31:54.795Z",
+ "generatedAt": "2026-12-08T17:41:25.695Z",
  "baseline": true,
- "sources": 67,
- "failedSources": 6,
- "matchingNow": 261,
- "newCount": 261,
+ "sources": 62,
+ "failedSources": 0,
+ "matchingNow": 123,
+ "newCount": 123,
  "closedCount": 0,
  "jobs": []
 }

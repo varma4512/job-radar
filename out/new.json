@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08T17:31:54.795Z",
+ "generatedAt": "2026-12-08T17:41:25.695Z",
  "baseline": true,
- "sources": 67,
- "failedSources": 6,
- "matchingNow": 261,
- "newCount": 261,
+ "sources": 62,
+ "failedSources": 0,
+ "matchingNow": 123,
+ "newCount": 123,
  "closedCount": 0,
  "jobs": [
   {
@@ -76,6 +76,32 @@
    "score": 86
   },
   {
+   "key": "ashby:loopio:28b76abd-b206-45cc-b23c-b09cb13c87e1",
+   "company": "Loopio",
+   "title": "Staff Software Developer",
+   "location": "India Hub - Remote; India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/loopio/28b76abd-b206-45cc-b23c-b09cb13c87e1",
+   "postedAt": "2026-10-21",
+   "source": "ashby:loopio",
+   "tier": "W",
+   "stack": [
+    "javascript",
+    "typescript",
+    "node.js"
+   ],
+   "otherStack": [
+    "scala",
+    "go",
+    "python",
+    "java",
+    "php"
+   ],
+   "years": "8+ years",
+   "snippet": "You’ll join our Contextualized Understanding (CU) Mission Team- a team of Engineers, Applied Scientists, Product Managers, and Designers building the knowledge graph and AI agents that give Loopio a deep understanding of each customer’s business, and the evaluation framework that keeps every answer accurate and trustworthy. This role requires close collaboration with teams across Canada, the UK, and India. To accommodate the time zone differences, you will be expected to work from 11:00am – 7:30pm IST, with occasional evening calls to overlap with North American colleagues and customers. - 8+ ",
+   "score": 84
+  },
+  {
    "key": "lever:gohighlevel:6311f25e-fb4c-4700-b3ee-3ba813b05231",
    "company": "HighLevel",
    "title": "Senior SDE (Full Stack - Backend Heavy)",
@@ -119,31 +145,6 @@
     "go"
    ],
    "years": "4+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
-   "score": 84
-  },
-  {
-   "key": "lever:gohighlevel:254ef24c-ff4b-42c9-8b43-603e55e650a3",
-   "company": "HighLevel",
-   "title": "Software Development Engineer II (Fullstack) - Contacts",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/254ef24c-ff4b-42c9-8b43-603e55e650a3",
-   "postedAt": "2026-09-16",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [
-    "fullstack",
-    "full stack",
-    "node.js",
-    "typescript",
-    "nestjs",
-    "javascript"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "3+ years",
    "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
    "score": 84
   },
@@ -319,32 +320,6 @@
    "score": 84
   },
   {
-   "key": "ashby:loopio:28b76abd-b206-45cc-b23c-b09cb13c87e1",
-   "company": "Loopio",
-   "title": "Staff Software Developer",
-   "location": "India Hub - Remote; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/loopio/28b76abd-b206-45cc-b23c-b09cb13c87e1",
-   "postedAt": "2026-10-21",
-   "source": "ashby:loopio",
-   "tier": "W",
-   "stack": [
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [
-    "scala",
-    "go",
-    "python",
-    "java",
-    "php"
-   ],
-   "years": "8+ years",
-   "snippet": "You’ll join our Contextualized Understanding (CU) Mission Team- a team of Engineers, Applied Scientists, Product Managers, and Designers building the knowledge graph and AI agents that give Loopio a deep understanding of each customer’s business, and the evaluation framework that keeps every answer accurate and trustworthy. This role requires close collaboration with teams across Canada, the UK, and India. To accommodate the time zone differences, you will be expected to work from 11:00am – 7:30pm IST, with occasional evening calls to overlap with North American colleagues and customers. - 8+ ",
-   "score": 84
-  },
-  {
    "key": "greenhouse:codalinc:5417644008",
    "company": "Codal",
    "title": "Senior Software Engineer - Full Stack ",
@@ -396,7 +371,7 @@
    "key": "lever:cin7:cc7361e0-36a9-4584-b047-bdb8fdf4db1d",
    "company": "Cin7",
    "title": "Senior Software Engineer",
-   "location": "Ahmedabad, IN",
+   "location": "Ahmedabad, IN | Pune, IN",
    "where": "ahmedabad",
    "url": "https://jobs.lever.co/cin7/cc7361e0-36a9-4584-b047-bdb8fdf4db1d",
    "postedAt": "2026-11-03",
@@ -521,6 +496,29 @@
    "score": 76
   },
   {
+   "key": "ashby:sardine:2524d206-42cb-4202-8d85-59e47c72d704",
+   "company": "Sardine",
+   "title": "Software Engineer - Backend",
+   "location": "India; India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704",
+   "postedAt": "2026-11-24",
+   "source": "ashby:sardine",
+   "tier": "W",
+   "stack": [
+    "typescript",
+    "node"
+   ],
+   "otherStack": [
+    "golang",
+    "ruby",
+    "python"
+   ],
+   "years": "7+ years",
+   "snippet": "- We're a remote-first team spread across time zones, so no office to report to - work from wherever helps you do your best work. So while we love the \"coffee shop today, mountains tomorrow\" life, this isn't a passport-optional, work-from-anywhere-on-Earth kind of remote - think flexible within your country, not borderless. Location: Remote - India To be considered for this position, you must reside in one of the following cities: As a backend-focused Software Engineer, you will play a pivotal role in designing, constructing, The ideal candidate for the backend role will have a - Design, creat",
+   "score": 76
+  },
+  {
    "key": "lever:gohighlevel:29c16f45-a4ca-4eb8-bc4a-1738dc9219c1",
    "company": "HighLevel",
    "title": "Lead Engineer - AI Studio",
@@ -563,28 +561,6 @@
    ],
    "years": "9+ years",
    "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
-   "score": 76
-  },
-  {
-   "key": "lever:gohighlevel:92002249-671d-4d08-96b0-e87c1d6082cb",
-   "company": "HighLevel",
-   "title": "Software Development Engineer II - CRM",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/92002249-671d-4d08-96b0-e87c1d6082cb",
-   "postedAt": "2026-09-17",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [
-    "node.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "go"
-   ],
-   "years": "2+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
    "score": 76
   },
   {
@@ -673,29 +649,6 @@
    ],
    "years": "8+ years",
    "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
-   "score": 76
-  },
-  {
-   "key": "ashby:sardine:2524d206-42cb-4202-8d85-59e47c72d704",
-   "company": "Sardine",
-   "title": "Software Engineer - Backend",
-   "location": "India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704",
-   "postedAt": "2026-11-24",
-   "source": "ashby:sardine",
-   "tier": "W",
-   "stack": [
-    "typescript",
-    "node"
-   ],
-   "otherStack": [
-    "golang",
-    "ruby",
-    "python"
-   ],
-   "years": "7+ years",
-   "snippet": "- We're a remote-first team spread across time zones, so no office to report to - work from wherever helps you do your best work. So while we love the \"coffee shop today, mountains tomorrow\" life, this isn't a passport-optional, work-from-anywhere-on-Earth kind of remote - think flexible within your country, not borderless. Location: Remote - India To be considered for this position, you must reside in one of the following cities: As a backend-focused Software Engineer, you will play a pivotal role in designing, constructing, The ideal candidate for the backend role will have a - Design, creat",
    "score": 76
   },
   {
@@ -859,272 +812,6 @@
    "years": "7+ years",
    "snippet": "We are a full-service consulting firm that was founded on the premise of delivering predictable outcomes and high-quality solutions to our clients. Our founders and team members have industry experience and have held senior positions in a wide variety of companies – from emerging startups to large Fortune 50 firms – and we have taken our combined experiences and developed a unique approach that is supported by the principles of deep expertise, integrity, transparency, and dependability. The Role: We’re seeking a skilled Lead Software Engineer to join our India-based engineering team. Experienc",
    "score": 71
-  },
-  {
-   "key": "ashby:atlan:c6bb032c-6ac8-4b59-915c-d59b6f3a86f8",
-   "company": "Atlan",
-   "title": "AI Native Builder/Architect",
-   "location": "India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/atlan/c6bb032c-6ac8-4b59-915c-d59b6f3a86f8",
-   "postedAt": "2026-10-26",
-   "source": "ashby:atlan",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [],
-   "years": null,
-   "snippet": "The platform is what any agent needs before an enterprise will trust it: a registry of which agents and skills exist, traces and evals on every run, and governance over cost and access. - Build agents with the people who own the outcome, inside Atlan or at a customer. - Make the engineering calls on what stays deterministic code and what needs a model, build vs. Track consistency, cost and latency alongside success rate, and treat drift as a regression. - Build on and extend the context layer, agent platform and registry: versioned skills, layered instructions, explicit permissions for tools a",
-   "score": 70
-  },
-  {
-   "key": "ashby:SigNoz:f4273207-6f44-40cc-81b0-b1d8b288dc45",
-   "company": "SigNoz",
-   "title": " AI GTM Engineer",
-   "location": "India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/SigNoz/f4273207-6f44-40cc-81b0-b1d8b288dc45",
-   "postedAt": "2026-07-20",
-   "source": "ashby:SigNoz",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [],
-   "years": null,
-   "snippet": "You should be equally comfortable building a dashboard, fixing an email workflow, creating an account list, and figuring out why a conversion rate dropped. - GTM tooling across HubSpot, Customer.io http://Customer.io, Clay, Lemlist and n8n - Account lists, enrichment and measurement for ABM and outbound campaigns - Experience in building data pipelines to get signals from different sources - You have 3+ yrs of experience either on engineering or GTM side or mix of two - Experience at a PLG, developer tools, infrastructure or open-source company - Hands-on experience with HubSpot, Clay, Custome",
-   "score": 70
-  },
-  {
-   "key": "greenhouse:twilio:8443786",
-   "company": "Twilio",
-   "title": "Software Development Engineer (L2)",
-   "location": "Remote - Colombia; Remote - Colombia",
-   "where": "remote-unclear",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8443786",
-   "postedAt": "2026-12-04",
-   "source": "greenhouse:twilio",
-   "tier": "A",
-   "stack": [
-    "full-stack",
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "go"
-   ],
-   "years": "2+ years",
-   "snippet": "We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Also, while we are a remote-first company, you may be asked to report in person on an a",
-   "score": 69
-  },
-  {
-   "key": "greenhouse:twilio:8443790",
-   "company": "Twilio",
-   "title": "Software Development Engineer (L3)",
-   "location": "Remote - Colombia; Remote - Colombia",
-   "where": "remote-unclear",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8443790",
-   "postedAt": "2026-12-04",
-   "source": "greenhouse:twilio",
-   "tier": "A",
-   "stack": [
-    "full-stack",
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": "5+ years",
-   "snippet": "We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Also, while we are a remote-first company, you may be asked to report in person on an a",
-   "score": 69
-  },
-  {
-   "key": "greenhouse:twilio:8443792",
-   "company": "Twilio",
-   "title": "Software Development Engineer (L3)",
-   "location": "Remote - Colombia; Remote - Colombia",
-   "where": "remote-unclear",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8443792",
-   "postedAt": "2026-12-04",
-   "source": "greenhouse:twilio",
-   "tier": "A",
-   "stack": [
-    "full-stack",
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": "5+ years",
-   "snippet": "We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Also, while we are a remote-first company, you may be asked to report in person on an a",
-   "score": 69
-  },
-  {
-   "key": "recruitee:tether:2785327",
-   "company": "Tether (Holepunch)",
-   "title": "Developer Productivity Engineer (100% Remote)",
-   "location": "Remote job; Dubai; United Arab Emirates",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/developer-productivity-engineer-100-remote-7",
-   "postedAt": "2026-10-15",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Experience building and maintaining developer tools or engineering automation used by others, with strong JavaScript/TypeScript and Node.js skills. Hands-on experience using and integrating AI coding tools or agents, with sound judgment about their limitations, output validation, and human review. Experience with Git, CI/CD, automated testing, and systematic debugging of build, test, or integration failures. Ability to work independently, collaborate with engineers, and communicate clearly in English withi",
-   "score": 69
-  },
-  {
-   "key": "recruitee:tether:2785320",
-   "company": "Tether (Holepunch)",
-   "title": "Developer Productivity Engineer (100% Remote)",
-   "location": "Remote job; Dubai; United Arab Emirates",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/developer-productivity-engineer-100-remote-6",
-   "postedAt": "2026-10-15",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Experience building and maintaining developer tools or engineering automation used by others, with strong JavaScript/TypeScript and Node.js skills. Hands-on experience using and integrating AI coding tools or agents, with sound judgment about their limitations, output validation, and human review. Experience with Git, CI/CD, automated testing, and systematic debugging of build, test, or integration failures. Ability to work independently, collaborate with engineers, and communicate clearly in English withi",
-   "score": 69
-  },
-  {
-   "key": "recruitee:tether:2785305",
-   "company": "Tether (Holepunch)",
-   "title": "Developer Productivity Engineer (100% Remote)",
-   "location": "Remote job; Rome; Italy",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/developer-productivity-engineer-100-remote-5",
-   "postedAt": "2026-10-15",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Experience building and maintaining developer tools or engineering automation used by others, with strong JavaScript/TypeScript and Node.js skills. Hands-on experience using and integrating AI coding tools or agents, with sound judgment about their limitations, output validation, and human review. Experience with Git, CI/CD, automated testing, and systematic debugging of build, test, or integration failures. Ability to work independently, collaborate with engineers, and communicate clearly in English withi",
-   "score": 69
-  },
-  {
-   "key": "recruitee:tether:2785295",
-   "company": "Tether (Holepunch)",
-   "title": "Developer Productivity Engineer (100% Remote)",
-   "location": "Remote job; Bucharest; Romania",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/developer-productivity-engineer-100-remote-3",
-   "postedAt": "2026-10-15",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Experience building and maintaining developer tools or engineering automation used by others, with strong JavaScript/TypeScript and Node.js skills. Hands-on experience using and integrating AI coding tools or agents, with sound judgment about their limitations, output validation, and human review. Experience with Git, CI/CD, automated testing, and systematic debugging of build, test, or integration failures. Ability to work independently, collaborate with engineers, and communicate clearly in English withi",
-   "score": 69
-  },
-  {
-   "key": "recruitee:tether:2785216",
-   "company": "Tether (Holepunch)",
-   "title": "Fullstack Engineer - AgenticOps (100% Remote)",
-   "location": "Remote job; Dubai; United Arab Emirates",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote-15",
-   "postedAt": "2026-10-15",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "fullstack",
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Experience building and maintaining developer tools or engineering automation used by others, with strong JavaScript/TypeScript and Node.js skills. Hands-on experience using and integrating AI coding tools or agents, with sound judgment about their limitations, output validation, and human review. Experience with Git, CI/CD, automated testing, and systematic debugging of build, test, or integration failures. Ability to work independently, collaborate with engineers, and communicate clearly in English withi",
-   "score": 69
-  },
-  {
-   "key": "recruitee:tether:2785199",
-   "company": "Tether (Holepunch)",
-   "title": "Fullstack Engineer - AgenticOps (100% Remote)",
-   "location": "Remote job; Brussels; Belgium",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote-13",
-   "postedAt": "2026-10-15",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "fullstack",
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Experience building and maintaining developer tools or engineering automation used by others, with strong JavaScript/TypeScript and Node.js skills. Hands-on experience using and integrating AI coding tools or agents, with sound judgment about their limitations, output validation, and human review. Experience with Git, CI/CD, automated testing, and systematic debugging of build, test, or integration failures. Ability to work independently, collaborate with engineers, and communicate clearly in English withi",
-   "score": 69
-  },
-  {
-   "key": "recruitee:tether:2785192",
-   "company": "Tether (Holepunch)",
-   "title": "Fullstack Engineer - AgenticOps (100% Remote)",
-   "location": "Remote job; Rome; Italy",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote-10",
-   "postedAt": "2026-10-15",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "fullstack",
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Experience building and maintaining developer tools or engineering automation used by others, with strong JavaScript/TypeScript and Node.js skills. Hands-on experience using and integrating AI coding tools or agents, with sound judgment about their limitations, output validation, and human review. Experience with Git, CI/CD, automated testing, and systematic debugging of build, test, or integration failures. Ability to work independently, collaborate with engineers, and communicate clearly in English withi",
-   "score": 69
-  },
-  {
-   "key": "remotive:Remotive:2091165",
-   "company": "Fluence International, Inc.",
-   "title": "Full-Stack Developer",
-   "location": "Worldwide",
-   "where": "remote-global",
-   "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-   "postedAt": "2026-11-29",
-   "source": "Remotive",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "fullstack",
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [],
-   "years": "3+ years",
-   "snippet": "admin api AWS backend cloud docker frontend fullstack javascript react security UI/UX AI/ML automation documentation healthcare Typescript web applications SOLID JSON serverless next.js github REST mental health BaaS datadog We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well",
-   "score": 69
   },
   {
    "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans",
@@ -1487,27 +1174,6 @@
    "score": 66
   },
   {
-   "key": "lever:cin7:8425c23b-07db-4e15-a713-4af987f539b7",
-   "company": "Cin7",
-   "title": "Intermediate Software Engineer",
-   "location": "Ahmedabad, IN",
-   "where": "ahmedabad",
-   "url": "https://jobs.lever.co/cin7/8425c23b-07db-4e15-a713-4af987f539b7",
-   "postedAt": "2026-11-03",
-   "source": "lever:cin7",
-   "tier": "W",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    ".net",
-    "c#"
-   ],
-   "years": "2–4 years",
-   "snippet": "Cin7 India is proud of our culture and has been officially recognised with Great Place to Work® Certification™. This role focuses on .NET development across .NET Framework, .NET, and ASP.NET MVC applications, with frontend work using JavaScript, HTML, and CSS. This position requires that you reside in Ahmedabad or Pune, India. Use AI coding assistants and agentic tools such as GitHub Copilot, Claude Code, or Cursor as part of your daily workflow for code generation, debugging, test writing, and code review, while maintaining full ownership of the code you ship. Collaborate with product manager",
-   "score": 63
-  },
-  {
    "key": "greenhouse:fingerprint:6211375004",
    "company": "Fingerprint",
    "title": "Strategic Implementation Engineer - US",
@@ -1530,65 +1196,6 @@
    ],
    "years": "10+ years",
    "snippet": "Fingerprint is a globally dispersed, 100% remote company. We were named on the 2026 Forbes Best Startup Employers list and ranked #803 on the 2026 Inc. 5000 list of America’s fastest-growing private companies. We have raised $77M and are backed by Craft Ventures ( Tesla, Facebook, Airbnb ), Nexus Venture Partners ( Postman , Apollo.io, MinIO , Druva) and Uncorrelated Ventures ( Redis, Rollbar, Gradle ). Location Preference: Remote anywhere in the US About The Role: We are seeking an experienced and dynamic Strategic Implementation Engineer to join our Customer Success team. Customer Onboarding",
-   "score": 61
-  },
-  {
-   "key": "greenhouse:fingerprint:6279832004",
-   "company": "Fingerprint",
-   "title": "TypeScript Engineer, JS Agent",
-   "location": "Remote; Remote",
-   "where": "remote-unclear",
-   "url": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6279832004",
-   "postedAt": "2026-12-03",
-   "source": "greenhouse:fingerprint",
-   "tier": "A",
-   "stack": [
-    "typescript",
-    "javascript"
-   ],
-   "otherStack": [
-    "go"
-   ],
-   "years": "3 to 5 years",
-   "snippet": "Fingerprint is a globally dispersed, 100% remote company. We were named on the 2026 Forbes Best Startup Employers list and ranked #803 on the 2026 Inc. 5000 list of America’s fastest-growing private companies. We have raised $77M and are backed by Craft Ventures ( Tesla, Facebook, Airbnb ), Nexus Venture Partners ( Postman , Apollo.io, MinIO , Druva) and Uncorrelated Ventures ( Redis, Rollbar, Gradle ). Can you walk through the JavaScript event loop in your sleep? Have you ever built your own JavaScript framework just for fun? This isn't your run-of-the-mill TypeScript/JavaScript role. This is",
-   "score": 61
-  },
-  {
-   "key": "recruitee:tether:2784152",
-   "company": "Tether (Holepunch)",
-   "title": "AI Harness Engineer (100% Remote, Worldwide)",
-   "location": "Remote job; Copenhagen; Denmark",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/ai-harness-engineer-100-remote-worldwide-4",
-   "postedAt": "2026-10-14",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [],
-   "years": "5+ years",
-   "snippet": "You will push QVAC to new levels, using P2P technology to enable limitless scale, making you essential to the company’s success in the competitive local AI assistant market. Responsibilities s Deliver new features and bug fixes with a focus on reliability, performance, and user satisfaction Design and develop new tools and modules, enabling new AI capabilities while ensuring success of a wide variety of model types and sizes Maintain high codebase quality through consistent coding standards, code reviews, and automated testing Implement and develop P2P technology for use with local AI 5+ years",
-   "score": 61
-  },
-  {
-   "key": "recruitee:tether:2784151",
-   "company": "Tether (Holepunch)",
-   "title": "AI Harness Engineer (100% Remote, Worldwide)",
-   "location": "Remote job; Brussels; Belgium",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/ai-harness-engineer-100-remote-worldwide-3",
-   "postedAt": "2026-10-14",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [],
-   "years": "5+ years",
-   "snippet": "You will push QVAC to new levels, using P2P technology to enable limitless scale, making you essential to the company’s success in the competitive local AI assistant market. Responsibilities s Deliver new features and bug fixes with a focus on reliability, performance, and user satisfaction Design and develop new tools and modules, enabling new AI capabilities while ensuring success of a wide variety of model types and sizes Maintain high codebase quality through consistent coding standards, code reviews, and automated testing Implement and develop P2P technology for use with local AI 5+ years",
    "score": 61
   },
   {
@@ -1716,30 +1323,6 @@
    "score": 61
   },
   {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing",
-   "company": "Sezzle",
-   "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-12-05",
-   "source": "We Work Remotely (back-end)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "golang",
-    "go",
-    "python"
-   ],
-   "years": "7+ years",
-   "snippet": "Headquarters: Chile, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development r",
-   "score": 61
-  },
-  {
    "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads",
    "company": "Pinterest",
    "title": "Sr Software Engineer, EPD Ads",
@@ -1756,25 +1339,6 @@
    "otherStack": [],
    "years": "4 years",
    "snippet": "Headquarters: San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI. We are l",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer",
-   "company": "Mercury",
-   "title": "Senior Full-Stack Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-03",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [],
-   "years": "3-7 years",
-   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. At Mercury, we are committed to crafting an exceptional banking* experience for startups. Partner closely with designers and product leaders to ship lovable experiences. Join a team of experienced product engineers within one of our Mercury product groups such as Banking, Experiences, Expansion, or Risk. The ideal candidate for the role: Has 3-7 years of f",
    "score": 61
   },
   {
@@ -1823,29 +1387,6 @@
    "score": 61
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/carrot-software-engineer",
-   "company": "Carrot",
-   "title": "Software Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-02",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "typescript",
-    "full-stack"
-   ],
-   "otherStack": [
-    "go",
-    "c#",
-    ".net"
-   ],
-   "years": "2+ years",
-   "snippet": "Headquarters: Remote About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on d",
-   "score": 61
-  },
-  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability",
    "company": "Clover Health",
    "title": "Senior Software Engineer, Interoperability",
@@ -1865,25 +1406,6 @@
    ],
    "years": "5+ years",
    "snippet": "Headquarters: Remote - USA Clover is reinventing health insurance by working to keep people healthier. We value diversity — in backgrounds and in experiences. You will work with other engineers, data scientists, and healthcare professionals and build tools to improve the health of real people. You should get in touch if: You have hands-on experience building production software with FHIR and HL7. You have been a Software Engineer for 5+ years and have experience in Python, Javascript, or Go. You have experience writing SQL queries in Postgres, MySQL, BigQuery, Snowflake, or other database syst",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/airbnb-systems-engineer-tech-foundations-jira-cloud",
-   "company": "Airbnb",
-   "title": "Systems Engineer, Tech Foundations (Jira cloud)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/airbnb-systems-engineer-tech-foundations-jira-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-11-29",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "javascript",
-    "full-stack"
-   ],
-   "otherStack": [],
-   "years": "3+ years",
-   "snippet": "Headquarters: Remote - Bangalore, India Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. We navigated a pandemic, rebuilt our company from the ground up, had a successful IPO, and shipped product upgrades – all while working remotely. That experience didn't just change where we work. AI",
    "score": 61
   },
   {
@@ -2100,176 +1622,6 @@
    "score": 58
   },
   {
-   "key": "ashby:atlan:20fe5046-b287-40f6-990f-842ad75526e5",
-   "company": "Atlan",
-   "title": "Staff Software Engineer - Infrastructure",
-   "location": "India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/atlan/20fe5046-b287-40f6-990f-842ad75526e5",
-   "postedAt": "2026-10-23",
-   "source": "ashby:atlan",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "go",
-    "rust"
-   ],
-   "years": null,
-   "snippet": "We’re looking for someone who has actually built and shipped agents or agentic systems that perform real work, not just used AI coding assistants or experimented with prompts. Design and improve cloud infrastructure, Kubernetes, networking, compute, storage, and distributed systems. You understand distributed systems, cloud infrastructure, Kubernetes, networking, and production operations. Package registries, artifact stores, CI systems or internal developer platforms all count. Strong signals: Experience with multi-tenant SaaS, distributed systems, infrastructure automation, or production-gra",
-   "score": 55
-  },
-  {
-   "key": "ashby:SigNoz:3b07b93a-aa97-4a4e-8b12-7c9c3273cf8c",
-   "company": "SigNoz",
-   "title": "Exceptional Engineer",
-   "location": "India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/SigNoz/3b07b93a-aa97-4a4e-8b12-7c9c3273cf8c",
-   "postedAt": "2026-06-21",
-   "source": "ashby:SigNoz",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "go"
-   ],
-   "years": null,
-   "snippet": "If that's you, the rest of this will read as an invitation rather than a wishlist. We're hiring for a specific profile, not a checklist of years. - Experience in observability (monitoring / logging / tracing) - Remote-first, async-friendly culture ",
-   "score": 55
-  },
-  {
-   "key": "ashby:SigNoz:cad41ada-ef6b-4539-8f37-31666ea16ae7",
-   "company": "SigNoz",
-   "title": "Staff Backend Engineer - Core",
-   "location": "India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/SigNoz/cad41ada-ef6b-4539-8f37-31666ea16ae7",
-   "postedAt": "2026-06-21",
-   "source": "ashby:SigNoz",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "go",
-    "golang"
-   ],
-   "years": "5–10 years",
-   "snippet": "ROLE: STAFF BACKEND ENGINEER – ALERTS We’re looking for a Staff Backend Engineer – Alerts who works with the Pulse team. Here are the list of features that exist today https://signoz.io/docs/alerts/ - Design and implement APIs, services, and core backend components in Go - 5–10 years of experience in golang - Experience building distributed systems while writing clean and scalable code - Comfortable working in a high-ownership, fast-moving, remote-first environment - Past experience in core teams of series B+ startups. - Experience in observability (monitoring / logging / tracing) - Remote-fir",
-   "score": 55
-  },
-  {
-   "key": "ashby:SigNoz:d8fd6b52-8499-4dad-9903-f231e39c996d",
-   "company": "SigNoz",
-   "title": "Sr Backend Engineer - AI",
-   "location": "India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/SigNoz/d8fd6b52-8499-4dad-9903-f231e39c996d",
-   "postedAt": "2026-06-30",
-   "source": "ashby:SigNoz",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "go",
-    "python"
-   ],
-   "years": "5-8 years",
-   "snippet": "ROLE: SR BACKEND ENGINEER - AI We're looking for a Sr Backend Engineer for Nerve, our AI pod. - Noz, our AI teammate: agent orchestration, tool calling, streaming over SSE, and session state, the hard parts of agent backends - 5-8 years building backend systems in production at product companies with strong engineering culture. You don't need AI experience, strong backend engineers pick this up fast, and we'll ramp you up. What matters is the drive to make a non-deterministic system behave like a dependable one. - High ownership in a fast-moving, remote-first team: you drive initiatives from p",
-   "score": 55
-  },
-  {
-   "key": "greenhouse:coinbase:8054055",
-   "company": "Coinbase",
-   "title": "Senior IT Automation Engineer",
-   "location": "Remote - India; Remote - India",
-   "where": "remote-india",
-   "url": "https://www.coinbase.com/careers/positions/8054055?gh_jid=8054055",
-   "postedAt": "2026-07-09",
-   "source": "greenhouse:coinbase",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "5+ years",
-   "snippet": "Coinbase is a remote-first, but not remote-only company. Beyond that, we automate ITSS's core day-to-day workflows — ticket triage, access reviews, onboarding and offboarding — which employees experience as self-service. What You'll Do Own the technical architecture of IT Tooling automations, driving design decisions on system structure, integration patterns, and tooling across n8n, Airflow, Temporal, and Jira Establish architecture standards and code review practices that raise the team's overall engineering bar Lead as technical DRI on the most complex, highest-impact automation projects, fr",
-   "score": 55
-  },
-  {
-   "key": "greenhouse:coinbase:8165441",
-   "company": "Coinbase",
-   "title": "Software Engineer, Security Platform",
-   "location": "Remote - India; Remote - India",
-   "where": "remote-india",
-   "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441",
-   "postedAt": "2026-08-28",
-   "source": "greenhouse:coinbase",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "golang",
-    "java",
-    "scala"
-   ],
-   "years": "3+ years",
-   "snippet": "Coinbase is a remote-first, but not remote-only company. Manage individual projects priorities, deadlines and deliverables with your technical expertise Mentor and train other team members on design techniques and coding standards Articulate a long term vision for maintaining and scaling our backend systems and the teams running them. Required Skills and Experience: You have at least 3+ years of experience in software engineering You’ve designed, built, scaled and maintained production services, and know how to compose a service oriented architecture. Position ID: P77743 #LI-Remote Pay Transpa",
-   "score": 55
-  },
-  {
-   "key": "greenhouse:coinbase:8167571",
-   "company": "Coinbase",
-   "title": "Staff Software Engineer, Security Platform",
-   "location": "Remote - India; Remote - India",
-   "where": "remote-india",
-   "url": "https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571",
-   "postedAt": "2026-08-31",
-   "source": "greenhouse:coinbase",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "golang",
-    "java",
-    "scala"
-   ],
-   "years": "8+ years",
-   "snippet": "Coinbase is a remote-first, but not remote-only company. Manage individual projects priorities, deadlines and deliverables with your technical expertise Mentor and train other team members on design techniques and coding standards Articulate a long term vision for maintaining and scaling our backend systems and the teams running them. Required Skills and Experience: You have at least 8+ years of experience in software engineering You’ve designed, built, scaled and maintained production services, and know how to compose a service oriented architecture. Position ID: P78176 #LI-Remote Pay Transpa",
-   "score": 55
-  },
-  {
-   "key": "recruitee:tether:2637661",
-   "company": "Tether (Holepunch)",
-   "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
-   "location": "Remote job; Bangalore; India",
-   "where": "remote-india",
-   "url": "https://tether.recruitee.com/o/ai-research-engineer-pre-training-llm-multi-modal-8",
-   "postedAt": "2026-06-11",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Your mission is to explore and implement novel techniques and algorithms that lead to groundbreaking advancements: multi-modal data curation and alignment, strengthening baselines, and identifying and resolving existing pre-training bottlenecks to push the limits of cross-modal AI performance. Responsibilities Large-Scale Pre-Training: Conduct foundational pre-training for LLMs and Multi-Modal models (integrating text, vision, audio, or other modalities) on large, distributed servers equipped with multi-no",
-   "score": 55
-  },
-  {
-   "key": "recruitee:tether:2609045",
-   "company": "Tether (Holepunch)",
-   "title": "AI Research Engineer (Model Compression & Quantization)",
-   "location": "Remote job; Bangalore; India",
-   "where": "remote-india",
-   "url": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-16",
-   "postedAt": "2026-05-19",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. You will apply and advance compression techniques such as quantization, knowledge distillation, and pruning to streamline complex multimodal architectures that integrate text, images, and audio. Leverage knowledge distillation to transfer capabilities from larger teacher models to smaller student models, enabling efficient multimodal reasoning across text, image, and audio inputs. Analyze trade-offs between model efficiency (size, latency, memory) and accuracy across quantization, distillation, and pruning",
-   "score": 55
-  },
-  {
    "key": "greenhouse:wikimedia:8432041",
    "company": "Wikimedia",
    "title": "Senior Software Engineer (Security)",
@@ -2288,248 +1640,6 @@
    ],
    "years": "5+ years",
    "snippet": "You are a seasoned software engineer with experience building security features in large-scale systems. As a top 10 website, we must meet stringent performance standards while addressing new security challenges such as supporting modern authentication technologies, detecting and preventing platform abuse from bots, and planning and rolling out improvements to our security architecture by defending against emerging threats. Must be available for team meetings and synchronous collaboration from 15:00 UTC and 21:00 UTC. You are responsible for: Delivery and enablement - Consistently leads the tea",
-   "score": 53
-  },
-  {
-   "key": "recruitee:tether:2841879",
-   "company": "Tether (Holepunch)",
-   "title": "AI Research Engineer (Multi-Modal Agents)",
-   "location": "Remote job; Dubai; United Arab Emirates",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/ai-research-engineer-multi-modal-agents-4",
-   "postedAt": "2026-11-26",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "node"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Design and scale post-training and online reinforcement learning pipelines (SFT, multi-turn GRPO/PPO) across multi-node GPU infrastructure, covering asynchronous rollouts, reward design, deterministic/learned verifiers, and safeguards against reward hacking. Architect high-concurrency interactive sandboxes (VMs, containers, and emulators) with fast snapshotting, deterministic resets, and reproducible evaluation frameworks to measure multi-step task completion and visual grounding. Drive model efficiency an",
-   "score": 53
-  },
-  {
-   "key": "recruitee:tether:2820045",
-   "company": "Tether (Holepunch)",
-   "title": "AI Inference Engineer QVAC (100% remote Worldwide)",
-   "location": "Remote job; Bogotá; Colombia",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/ai-inference-engineer-qvac-100-remote-worldwide-1",
-   "postedAt": "2026-11-09",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Your work directly enables private, on-device AI experiences and helps set the technical foundation for QVAC's next generation of peer-to-peer AI products. Responsibilities Work on deploying machine learning models to edge devices using the frameworks: llama.cpp, ggml Collaborate closely with researchers to assist in coding, training and transitioning models from research to production environments Integrate AI features into existing products, enriching them with the latest advancements in machine learning",
-   "score": 53
-  },
-  {
-   "key": "recruitee:tether:2791423",
-   "company": "Tether (Holepunch)",
-   "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
-   "location": "Remote job; Copenhagen; Denmark",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-11",
-   "postedAt": "2026-10-20",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "And you have an intuition for distributed, local-first systems, so you can work fluently on top of a P2P engine without needing to build it yourself. Push back when scope and reality don't match, and propose better paths when they exist. Experience managing engineers or engineering leads who ship consumer product, ideally in chat, calling, or social apps. Intuition for distributed and local-first systems. Offline-first and eventual consistency should feel natural. Deep JavaScript and React. Bonus: experience with local-first apps, CRDTs or sync engines, offline-capable mobile or desktop apps, ",
-   "score": 53
-  },
-  {
-   "key": "recruitee:tether:2791418",
-   "company": "Tether (Holepunch)",
-   "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
-   "location": "Remote job; Yerevan; Armenia",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-9",
-   "postedAt": "2026-10-20",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "And you have an intuition for distributed, local-first systems, so you can work fluently on top of a P2P engine without needing to build it yourself. Push back when scope and reality don't match, and propose better paths when they exist. Experience managing engineers or engineering leads who ship consumer product, ideally in chat, calling, or social apps. Intuition for distributed and local-first systems. Offline-first and eventual consistency should feel natural. Deep JavaScript and React. Bonus: experience with local-first apps, CRDTs or sync engines, offline-capable mobile or desktop apps, ",
-   "score": 53
-  },
-  {
-   "key": "recruitee:tether:2791416",
-   "company": "Tether (Holepunch)",
-   "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
-   "location": "Remote job; Andorra la Vella; Andorra",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-8",
-   "postedAt": "2026-10-20",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "And you have an intuition for distributed, local-first systems, so you can work fluently on top of a P2P engine without needing to build it yourself. Push back when scope and reality don't match, and propose better paths when they exist. Experience managing engineers or engineering leads who ship consumer product, ideally in chat, calling, or social apps. Intuition for distributed and local-first systems. Offline-first and eventual consistency should feel natural. Deep JavaScript and React. Bonus: experience with local-first apps, CRDTs or sync engines, offline-capable mobile or desktop apps, ",
-   "score": 53
-  },
-  {
-   "key": "recruitee:tether:2778844",
-   "company": "Tether (Holepunch)",
-   "title": "Product Engineering Lead (QVAC) (100% remote)",
-   "location": "Remote job; Lugano; Switzerland",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/product-engineering-lead-qvac-100-remote-sw",
-   "postedAt": "2026-10-09",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. About the job QV.AC is a general purpose AI assistant that runs locally on your devices. No cloud dependency, no data harvesting, and no one else's servers between you and your assistant. We're building the AI assistant people actually own. You lead the teams that build QV.AC's features and app experience on top of our local AI stack, each with its own lead. Product Partnership - Work alongside QV.AC's product managers to turn vision and roadmap into scoped, buildable work.- Push back when scope and realit",
-   "score": 53
-  },
-  {
-   "key": "recruitee:tether:2778841",
-   "company": "Tether (Holepunch)",
-   "title": "Product Engineering Lead (QVAC) (100% remote)",
-   "location": "Remote job; Dubai; United Arab Emirates",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/product-engineering-lead-qvac-100-remote-uae",
-   "postedAt": "2026-10-09",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. About the job QV.AC is a general purpose AI assistant that runs locally on your devices. No cloud dependency, no data harvesting, and no one else's servers between you and your assistant. We're building the AI assistant people actually own. You lead the teams that build QV.AC's features and app experience on top of our local AI stack, each with its own lead. Product Partnership - Work alongside QV.AC's product managers to turn vision and roadmap into scoped, buildable work.- Push back when scope and realit",
-   "score": 53
-  },
-  {
-   "key": "recruitee:tether:2778840",
-   "company": "Tether (Holepunch)",
-   "title": "Product Engineering Lead (QVAC) (100% remote)",
-   "location": "Remote job; Tbilisi; Georgia",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/product-engineering-lead-qvac-100-remote-geo",
-   "postedAt": "2026-10-09",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. About the job QV.AC is a general purpose AI assistant that runs locally on your devices. No cloud dependency, no data harvesting, and no one else's servers between you and your assistant. We're building the AI assistant people actually own. You lead the teams that build QV.AC's features and app experience on top of our local AI stack, each with its own lead. Product Partnership - Work alongside QV.AC's product managers to turn vision and roadmap into scoped, buildable work.- Push back when scope and realit",
-   "score": 53
-  },
-  {
-   "key": "recruitee:tether:2777082",
-   "company": "Tether (Holepunch)",
-   "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
-   "location": "Remote job; Athens; Greece",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-7",
-   "postedAt": "2026-10-08",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "And you have an intuition for distributed, local-first systems, so you can work fluently on top of a P2P engine without needing to build it yourself. Push back when scope and reality don't match, and propose better paths when they exist. Experience managing engineers or engineering leads who ship consumer product, ideally in chat, calling, or social apps. Intuition for distributed and local-first systems. Offline-first and eventual consistency should feel natural. Deep JavaScript and React. Bonus: experience with local-first apps, CRDTs or sync engines, offline-capable mobile or desktop apps, ",
-   "score": 53
-  },
-  {
-   "key": "recruitee:tether:2777069",
-   "company": "Tether (Holepunch)",
-   "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
-   "location": "Remote job; Brussels; Belgium",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-4",
-   "postedAt": "2026-10-08",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "And you have an intuition for distributed, local-first systems, so you can work fluently on top of a P2P engine without needing to build it yourself. Push back when scope and reality don't match, and propose better paths when they exist. Experience managing engineers or engineering leads who ship consumer product, ideally in chat, calling, or social apps. Intuition for distributed and local-first systems. Offline-first and eventual consistency should feel natural. Deep JavaScript and React. Bonus: experience with local-first apps, CRDTs or sync engines, offline-capable mobile or desktop apps, ",
-   "score": 53
-  },
-  {
-   "key": "recruitee:tether:2777079",
-   "company": "Tether (Holepunch)",
-   "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
-   "location": "Remote job; Nicosia; Cyprus",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-6",
-   "postedAt": "2026-10-08",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "And you have an intuition for distributed, local-first systems, so you can work fluently on top of a P2P engine without needing to build it yourself. Push back when scope and reality don't match, and propose better paths when they exist. Experience managing engineers or engineering leads who ship consumer product, ideally in chat, calling, or social apps. Intuition for distributed and local-first systems. Offline-first and eventual consistency should feel natural. Deep JavaScript and React. Bonus: experience with local-first apps, CRDTs or sync engines, offline-capable mobile or desktop apps, ",
-   "score": 53
-  },
-  {
-   "key": "recruitee:tether:2775301",
-   "company": "Tether (Holepunch)",
-   "title": "Product Engineering Lead, Keet (100% Remote, Worldwide)",
-   "location": "Remote job; Stockholm; Sweden",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide",
-   "postedAt": "2026-10-07",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "And you have an intuition for distributed, local-first systems, so you can work fluently on top of a P2P engine without needing to build it yourself. Push back when scope and reality don't match, and propose better paths when they exist. Experience managing engineers or engineering leads who ship consumer product, ideally in chat, calling, or social apps. Intuition for distributed and local-first systems. Offline-first and eventual consistency should feel natural. Deep JavaScript and React. Bonus: experience with local-first apps, CRDTs or sync engines, offline-capable mobile or desktop apps, ",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering",
-   "company": "Twilio",
-   "title": "Architect, Software Engineering",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-08",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java",
-    "go"
-   ],
-   "years": "3-5 years",
-   "snippet": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experienc",
    "score": 53
   },
   {
@@ -2606,47 +1716,6 @@
    "otherStack": [],
    "years": "12+ years",
    "snippet": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI. Set the strategic direction for world-class da",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform",
-   "company": "Pinterest",
-   "title": "Sr. Staff Software Engineer, AI Platform",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-05",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "python",
-    "scala"
-   ],
-   "years": "3+ years",
-   "snippet": "Headquarters: Palo Alto, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI. You will identify modernization opportunities, ele",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/everpure-designated-services-engineer-shift-friday-monday-7-00-pm-8-00-am-mountain-time",
-   "company": "Everpure",
-   "title": "Designated Services Engineer (Shift: Friday - Monday, 7:00 PM - 8:00 AM Mountain Time)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/everpure-designated-services-engineer-shift-friday-monday-7-00-pm-8-00-am-mountain-time?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-04",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "3 years",
-   "snippet": "Headquarters: Remote, Utah Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. WHAT YOU BRING Experience: A minimum of 3 years of experience in a professional enterprise level technical support role. Actual base pay within this range will depend on job-related factors such as skills, experience, qualifications, and work location. For positions open to candidates in multiple geographical locations, the base salary range is reflective of the labor market across",
    "score": 53
   },
   {
@@ -2949,175 +2018,21 @@
    "score": 53
   },
   {
-   "key": "ashby:supabase:2e718684-4f75-4a99-8d6b-3b6bd44e4228",
-   "company": "Supabase",
-   "title": "Multigres Engineer",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/2e718684-4f75-4a99-8d6b-3b6bd44e4228",
-   "postedAt": "2025-06-04",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [],
-   "years": null,
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. We're looking for an engineer to help build the future of distributed Postgres. You'll work on Multigres, our open-source distributed database system that brings horizontal scaling to Postgres. In this role, you'll architect and implement critical distributed database infrastructure including sharding, consensus protocols, and materialization systems. You'll collaborate closely with our Postgres, networking, and infrastructure teams to push the boundaries of what's possible wi",
-   "score": 50
-  },
-  {
-   "key": "ashby:supabase:985abb8d-cb2b-4f32-97d7-497e9f89e3ce",
-   "company": "Supabase",
-   "title": "Senior Developer Relations, Twitter Brand Rep",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/985abb8d-cb2b-4f32-97d7-497e9f89e3ce",
-   "postedAt": "2026-11-04",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Developers decide what to build with by listening to people they trust, much of it on Twitter, where Supabase's community, launches, and competitors are all discussed in public. - You have an existing, engaged Twitter following. - You have senior experience in DevRel, developer advocacy, or a similar developer-facing role. - You're credible with a technical audience and a strong writer with a distinctive voice. - Fully Remote Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Supabase was born-remote and open-so",
-   "score": 50
-  },
-  {
-   "key": "ashby:supabase:11beb619-0c25-4b11-9818-3f18e278c65b",
-   "company": "Supabase",
-   "title": "Performance Engineer - Benchmarking",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/11beb619-0c25-4b11-9818-3f18e278c65b",
-   "postedAt": "2026-07-28",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [],
-   "years": null,
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. We’re hiring experienced performance engineers to make performance measurement at Supabase rigorous, repeatable, and actionable by product teams. You’d join a new performance team as one of its first members, working alongside a deeply seasoned performance engineer, with the team growing to roughly six this year. - Deep experience in performance engineering, benchmarking, and profiling of complex distributed systems. - Fully Remote Once a year, the entire company gathers in a ",
-   "score": 50
-  },
-  {
-   "key": "lever:cin7:ef00f1ff-d6da-4b78-a8d5-dd033334d943",
-   "company": "Cin7",
-   "title": "Senior Software Engineer",
-   "location": "Pune, IN",
-   "where": "india-office",
-   "url": "https://jobs.lever.co/cin7/ef00f1ff-d6da-4b78-a8d5-dd033334d943",
-   "postedAt": "2026-11-04",
-   "source": "lever:cin7",
-   "tier": "W",
-   "stack": [
-    "full stack",
-    "javascript",
-    "full-stack"
-   ],
-   "otherStack": [
-    ".net",
-    "scala",
-    "c#"
-   ],
-   "years": "8+ years",
-   "snippet": "Cin7 India is proud of our culture and has been officially recognised with Great Place to Work® Certification™. We're looking for a highly experienced full stack Senior Software Engineer who works AI-natively and can help push Cin7's engineering practices forward. This role is primarily focused on .NET development across different types of projects, including applications built with .NET Framework, .NET, and ASP.NET MVC, with frontend technologies, including JavaScript, HTML, and CSS. This position requires that you reside in Ahmedabad or Pune, India. What you'll do:: Collaborate with cross-fu",
-   "score": 49
-  },
-  {
-   "key": "lever:gohighlevel:4313ec17-52ae-46a7-8cad-ff9c53c7e826",
-   "company": "HighLevel",
-   "title": "Lead Engineer - Payments & Commerce Platform",
+   "key": "keka:wingify:123803",
+   "company": "Wingify (VWO)",
+   "title": "Senior Software Engineer - Client Services",
    "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/4313ec17-52ae-46a7-8cad-ff9c53c7e826",
-   "postedAt": "2026-09-05",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "go"
-   ],
-   "years": "8+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
-   "score": 45
-  },
-  {
-   "key": "lever:gohighlevel:30e5e3c1-c7e6-49fc-8598-2fd10b937ce0",
-   "company": "HighLevel",
-   "title": "Staff Engineer – Distributed Data Systems & Infrastructure",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/30e5e3c1-c7e6-49fc-8598-2fd10b937ce0",
-   "postedAt": "2026-10-19",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "9+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
-   "score": 45
-  },
-  {
-   "key": "ashby:SigNoz:19c0a105-ac7d-445c-bc31-0af3294c694d",
-   "company": "SigNoz",
-   "title": "Growth Engineer, Open Source",
-   "location": "India; India",
    "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/SigNoz/19c0a105-ac7d-445c-bc31-0af3294c694d",
-   "postedAt": "2026-11-28",
-   "source": "ashby:SigNoz",
+   "url": "https://wingify.keka.com/careers/jobdetails/123803",
+   "postedAt": "2026-03-24",
+   "source": "keka:wingify",
    "tier": "A",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "go",
-    "python"
-   ],
-   "years": "3 to 7 years",
-   "snippet": "WHY THIS ROLE EXISTS We are looking for an engineer who loves distribution, not a marketer. DISTRIBUTION - Ship and maintain one-click templates and marketplace listings: PaaS platforms (Coolify, Railway, Render), cloud marketplaces (AWS, GCP, Azure, DigitalOcean, Hetzner) and Artifact Hub. - Make SigNoz the default observability backend in other projects' examples: OpenTelemetry demos, framework and LLM-framework docs, docker-compose starters. - 3 to 7 years as a software, DevOps or developer relations engineer at a product company. - You are hands-on with Docker, Kubernetes and Helm, and you",
-   "score": 43
-  },
-  {
-   "key": "ashby:supabase:9073c0cd-2545-473a-b2ac-63e4615c69b5",
-   "company": "Supabase",
-   "title": "Platform Engineer, Managed Postgres",
-   "location": "Remote, AMER",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/supabase/9073c0cd-2545-473a-b2ac-63e4615c69b5",
-   "postedAt": "2026-10-09",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "go",
-    "scala"
-   ],
-   "years": "5+ years",
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. We are seeking a Platform Software Engineer with deep experience in distributed systems to help design, build, and maintain core platform services. You will work primarily in TypeScript and Go to deliver reliable, scalable, and secure systems that power Supabase at massive scale. - Design and implement distributed services and APIs that power the Supabase Platform. - Lead projects that improve scalability, reliability, and cost efficiency across existing systems. - Experienced",
-   "score": 43
-  },
-  {
-   "key": "ashby:supabase:c9f78e74-fb9d-4cd0-af0b-b1cec4632331",
-   "company": "Supabase",
-   "title": "OrioleDB Deployment Engineer ",
-   "location": "Remote, AMER",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/supabase/c9f78e74-fb9d-4cd0-af0b-b1cec4632331",
-   "postedAt": "2026-09-23",
-   "source": "ashby:supabase",
-   "tier": "W",
    "stack": [
     "javascript"
    ],
-   "otherStack": [
-    "go",
-    "rust"
-   ],
-   "years": "3+ years",
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Have 3+ years of experience with PostgreSQL and its ecosystem, including extensions and performance optimization. - Are an Infrastructure Expert with proven experience in management, tooling, and optimization. - Have experience building for multiple architectures, specifically Linux and Darwin/macOS aarch64 targets. - Are comfortable with polyglot environments, including builds for C/C++, Go, JavaScript, and Rust-based projects. - Have experience in async or globally distrib",
+   "otherStack": [],
+   "years": null,
+   "snippet": "We are looking for a Senior Software Engineer who is comfortable working with Vanilla JavaScript, HTML, and CSS to build and customize frontend solutions, debug complex client-side issues using browser developer tools, and handle DOM manipulation, event handling, and dynamic UI updates. The role also requires troubleshooting frontend issues across browsers and collaborating with cross-functional teams to solve real-world client scenarios while ensuring smooth and optimized user experiences. Creating new UI blocks using JavaScript, jQuery and CSS . Overriding existing styles safely. Preventing ",
    "score": 43
   },
   {
@@ -3233,439 +2148,6 @@
    "score": 39
   },
   {
-   "key": "ashby:plane:b62a4d81-db95-40e8-9570-1a8efd9ec0b5",
-   "company": "Plane",
-   "title": "GTM Engineer",
-   "location": "India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/plane/b62a4d81-db95-40e8-9570-1a8efd9ec0b5",
-   "postedAt": "2026-07-29",
-   "source": "ashby:plane",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Plane is the #1 work infrastructure in aerospace, defense, financial services, and other regulated industries: organizations whose requirements for control, auditability, and data residency rule most software out. Agents are only as good as the context they can see and the state they are allowed to change, so shared context, explicit state, durable history, and accountable action are not items on our roadmap. You own outbound end to end: ICP definition, enriched lists, sequences, sending infrastructure, and the reply routed to Sales with the context intact. Plane sells to engineering, product,",
-   "score": 35
-  },
-  {
-   "key": "ashby:kong:2f6e0958-59f5-4a4a-80a9-85aeb52d70fd",
-   "company": "Kong",
-   "title": "Software Engineer 2",
-   "location": "Bangalore, India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/kong/2f6e0958-59f5-4a4a-80a9-85aeb52d70fd",
-   "postedAt": "2026-12-07",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "go",
-    "golang"
-   ],
-   "years": "3+ years",
-   "snippet": "Build a CLI-first experience for Kong Konnect - Make and consistently raise the bar for world-class APIs for a company that helps the world build and run APIs - Assist in the hiring process and help grow and mentor the team. - 3+ years of experience in building high-performance software with Golang. - Hands-on experience with at least one of the major cloud platforms (AWS, Azure, or GCP). - Prior operations experience with Infrastructure-as-Code tools. - Experience building APIs, standardising APIs in large organisations, and creating API workflows.",
-   "score": 35
-  },
-  {
-   "key": "ashby:surveymonkey:e3b98140-a040-44f7-9af8-9a746636eb79",
-   "company": "SurveyMonkey (Ashby)",
-   "title": "Senior Database Engineer II - Data Platform",
-   "location": "Bengaluru; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/surveymonkey/e3b98140-a040-44f7-9af8-9a746636eb79",
-   "postedAt": "2026-11-04",
-   "source": "ashby:surveymonkey",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "python"
-   ],
-   "years": "8+ years",
-   "snippet": "We combine powerful capabilities with intuitive design, effectively serving every use case, from customer experience to employee engagement, market research to payment and registration forms. Trusted by millions—from startups to Fortune 500 companies—SurveyMonkey helps teams gather insights and information that inspire better decisions, create experiences people love, and drive business growth. - Administer production SQL Server environments, including performance tuning, indexing, query optimization, schema changes, and stored procedures - 8+ years as a SQL Server DBA in production, high-avai",
-   "score": 35
-  },
-  {
-   "key": "ashby:surveymonkey:0223e383-e784-413d-8797-1b249017afe2",
-   "company": "SurveyMonkey (Ashby)",
-   "title": "Senior Software Engineer II - Backend Development",
-   "location": "Bengaluru; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/surveymonkey/0223e383-e784-413d-8797-1b249017afe2",
-   "postedAt": "2026-11-13",
-   "source": "ashby:surveymonkey",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "python",
-    "java",
-    "php"
-   ],
-   "years": "8+ years",
-   "snippet": "We combine powerful capabilities with intuitive design, effectively serving every use case, from customer experience to employee engagement, market research to payment and registration forms. Trusted by millions—from startups to Fortune 500 companies—SurveyMonkey helps teams gather insights and information that inspire better decisions, create experiences people love, and drive business growth. We’re looking for an experienced backend engineer who is passionate about solving challenging technical problems and building reliable, scalable solutions. - 8+ years of professional experience in backe",
-   "score": 35
-  },
-  {
-   "key": "ashby:surveymonkey:d79bcb8f-b451-45c5-a7a0-92f6d6948690",
-   "company": "SurveyMonkey (Ashby)",
-   "title": "Senior Systems Engineer II - Platform Operations",
-   "location": "Bengaluru; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/surveymonkey/d79bcb8f-b451-45c5-a7a0-92f6d6948690",
-   "postedAt": "2026-11-19",
-   "source": "ashby:surveymonkey",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "python",
-    "go"
-   ],
-   "years": "8+ years",
-   "snippet": "We combine powerful capabilities with intuitive design, effectively serving every use case, from customer experience to employee engagement, market research to payment and registration forms. Trusted by millions—from startups to Fortune 500 companies—SurveyMonkey helps teams gather insights and information that inspire better decisions, create experiences people love, and drive business growth. - 8+ years in SRE, DevOps, or cloud infrastructure - Deep AWS experience across compute, networking, IAM, load balancing, and DNS - Production experience operating OpenSearch or Elasticsearch at scale, ",
-   "score": 35
-  },
-  {
-   "key": "ashby:surveymonkey:3d831156-a26e-4add-9a91-123e15e19303",
-   "company": "SurveyMonkey (Ashby)",
-   "title": "Senior Systems Engineer I - Platform Operations",
-   "location": "Bengaluru; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/surveymonkey/3d831156-a26e-4add-9a91-123e15e19303",
-   "postedAt": "2026-11-19",
-   "source": "ashby:surveymonkey",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "python"
-   ],
-   "years": "5-7 years",
-   "snippet": "We combine powerful capabilities with intuitive design, effectively serving every use case, from customer experience to employee engagement, market research to payment and registration forms. Trusted by millions—from startups to Fortune 500 companies—SurveyMonkey helps teams gather insights and information that inspire better decisions, create experiences people love, and drive business growth. - 5-7 years in SRE, DevOps, or cloud infrastructure - Hands-on AWS experience across compute, networking, IAM, and DNS - Hands-on experience operating OpenSearch or Elasticsearch in production - Product",
-   "score": 35
-  },
-  {
-   "key": "lever:Sprinto:a5f26631-6667-4de5-b5d6-944959deeabf",
-   "company": "Sprinto",
-   "title": "Senior Staff Engineer",
-   "location": "Remote (India); Bengaluru",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/Sprinto/a5f26631-6667-4de5-b5d6-944959deeabf",
-   "postedAt": "2026-08-11",
-   "source": "lever:Sprinto",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "10+ years",
-   "snippet": "Sprinto is an Autonomous Trust Platform that centralizes trust requirements across security frameworks, vendors, and customers. Backed by top-tier investors such as Accel, Elevation, and Blume Ventures, we’ve raised$31.8M in funding to fuel our mission. Being remote means we rely less on proximity and more on trust. At several hundred connectors, partial failures are normal, and a connector returning nothing because Okta is down must never look like a control genuinely failing. Passing, failing and unknown are three different states, and that distinction has to survive all the way to the inter",
-   "score": 35
-  },
-  {
-   "key": "ashby:railway:d93c8794-6058-4295-83a0-092b05664f34",
-   "company": "Railway",
-   "title": "Senior Infra Engineer: Baremetal Orchestration",
-   "location": "Global; USA",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/Railway/d93c8794-6058-4295-83a0-092b05664f34",
-   "postedAt": "2026-05-08",
-   "source": "ashby:railway",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "golang",
-    "rust",
-    "scala",
-    "go"
-   ],
-   "years": null,
-   "snippet": "- Write Engineering Requirement Documents to take something from idea, to defined tasks, to implementation, to monitoring its success This is a high impact, high agency role with direct effect on company culture, trajectory, and outcome. - A strong understanding of distributed systems and what it takes to operate them. - Hands-on experience with bare metal provisioning, configuration management, and the unglamorous-but-critical work of getting hardware production-ready You understand that developer experience inside the company matters as much as the product outside it - The tact to implement ",
-   "score": 35
-  },
-  {
-   "key": "ashby:supabase:3b5d54ca-741b-45ac-bd3f-31605a0d3541",
-   "company": "Supabase",
-   "title": "AI Platform Engineer",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541",
-   "postedAt": "2026-07-31",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. Supabase is building an AI-native internal operating system: a common way of working across the company where AI carries a meaningful share of the operational load rather than sitting alongside it as an assistant. Agents are risk-tiered from read-only internal data through to external-facing output, with review depth, evaluation requirements and human approval scaling by tier. Golden suites with behavioral assertions rather than intuition, judge criteria with a written rubric,",
-   "score": 35
-  },
-  {
-   "key": "ashby:supabase:f035bda1-b5d3-4c5b-8736-b9c335fe1c3b",
-   "company": "Supabase",
-   "title": "Multigres Deployment Engineer",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/f035bda1-b5d3-4c5b-8736-b9c335fe1c3b",
-   "postedAt": "2026-11-19",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "go"
-   ],
-   "years": null,
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. We're looking for an engineer to own the deployment and operational infrastructure of Multigres, our distributed Postgres platform. - Build and maintain the Multigres Operator - Maintain our Go-based Kubernetes operator that orchestrates distributed Postgres deployments - Manage storage and networking layers - Work with CSI drivers, persistent volumes, and cross-cloud networking to ensure data reliability and connectivity - Collaborate across teams - Work with database enginee",
-   "score": 35
-  },
-  {
-   "key": "ashby:supabase:463d8cd7-3092-44eb-b80e-8d21008e569e",
-   "company": "Supabase",
-   "title": "Storage Platform Engineer",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e",
-   "postedAt": "2026-11-19",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "go",
-    "rust"
-   ],
-   "years": "7+ years",
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Lead the architecture of Supabase's NVMe-oF storage platform, including evaluating and deciding between adopting existing software-defined storage and building on SPDK MUST HAVE: - Have 7+ years of software engineering experience, including significant time building and operating storage systems in production - Have built or operated distributed or software-defined block storage (for example Ceph RBD, Lightbits, Simplyblock, Portworx, LINSTOR/DRBD, or an in-house system) - H",
-   "score": 35
-  },
-  {
-   "key": "ashby:supabase:621516b5-4d8f-4ee9-8287-2da12e63d023",
-   "company": "Supabase",
-   "title": "OrioleDB Developer ",
-   "location": "Remote, AMER",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/supabase/621516b5-4d8f-4ee9-8287-2da12e63d023",
-   "postedAt": "2026-05-19",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [],
-   "years": "8+ years",
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. This role requires strong working overlap with Americas time zones due to production support and on-call responsibilities. Design and implement new capabilities in OrioleDB — for example, native index access methods (GiST, GIN, HNSW for pgvector), disaster recovery tooling, and other storage-engine-level features that expand what OrioleDB can do. This happens through PostgreSQL's open development process: the pgsql-hackers mailing list, public code review, and commitfests. - A",
-   "score": 35
-  },
-  {
-   "key": "ashby:supabase:950e8ffc-79a5-4626-b1dd-115fcbcddad0",
-   "company": "Supabase",
-   "title": "Data API Engineer",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0",
-   "postedAt": "2026-10-24",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "3 years",
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Strong Haskell skills with at least 3 years of experience. - Experience using the C language. - Strong experience with providing technical support to users with varying levels of technical expertise. - Experience with debugging applications under the Linux operating system. - Fully Remote Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Supabase was born-remote and open-source-first. We beli",
-   "score": 35
-  },
-  {
-   "key": "ashby:supabase:98ef6a11-9898-4960-9931-1264285849f3",
-   "company": "Supabase",
-   "title": "Performance Engineer - Performance Analysis & Tuning",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/98ef6a11-9898-4960-9931-1264285849f3",
-   "postedAt": "2026-07-28",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": null,
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. We're hiring experienced performance engineers to find and land performance wins across the Supabase stack — from the query optimiser to block device level, and across the network paths and cloud infrastructure that connect our distributed platform. The methodologies you develop and tooling you build exist to multiply that delivery. You'd join a new performance team as one of its first members, working alongside a deeply seasoned performance engineer, with the team growing to ",
-   "score": 35
-  },
-  {
-   "key": "ashby:supabase:5d09daeb-2d7e-42de-9151-81a1341195c4",
-   "company": "Supabase",
-   "title": "Cloud Platform Engineer",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/5d09daeb-2d7e-42de-9151-81a1341195c4",
-   "postedAt": "2026-10-09",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "go",
-    "rust"
-   ],
-   "years": "5+ years",
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Building reusable infrastructure and building blocks using Infrastructure as Code (IaC), enabling teams to provision and manage infrastructure safely and consistently. - Owning resource governance and visibility: management tagging, a trustworthy inventory of what exists and who owns it, and consistent cross-account billing data. - Have 5+ years of experience in cloud governance, platform engineering, and/or operations, have operated production systems at scale, and carried ",
-   "score": 35
-  },
-  {
-   "key": "ashby:supabase:fab1525f-3d89-4d1c-9094-84d21647415e",
-   "company": "Supabase",
-   "title": "FinOps Engineer ",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/fab1525f-3d89-4d1c-9094-84d21647415e",
-   "postedAt": "2026-09-16",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Have experience with, or are comfortable picking up, Linear and Notion as the system of record for tracking and documenting FinOps work. - Experience with a dedicated cloud cost management platform (e.g. CloudZero, Vantage, or similar) is a plus, not required. - Have prior experience in a FinOps, cloud cost management, or cloud governance role. - Fully Remote Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highli",
-   "score": 35
-  },
-  {
-   "key": "ashby:supabase:6f7656fc-9983-48be-bbd3-8b40e0e3027a",
-   "company": "Supabase",
-   "title": "Container Engineer",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/6f7656fc-9983-48be-bbd3-8b40e0e3027a",
-   "postedAt": "2026-10-26",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "go"
-   ],
-   "years": "5+ years",
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. Software engineering — designing and building the platform's automation, controllers, and internal tooling as production code, including solutions that don't come pre-shaped by an existing tool. - Build and maintain the platform's automation, controllers, operators, and internal tooling — writing production code and shipping it, not just wiring together existing tools. - Have 5+ years in platform engineering, container/Kubernetes platform operations, SRE, or production infrast",
-   "score": 35
-  },
-  {
-   "key": "ashby:supabase:7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259",
-   "company": "Supabase",
-   "title": "Software Engineer - Turso",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259",
-   "postedAt": "2026-10-21",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "rust"
-   ],
-   "years": null,
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Have experience working with remote teams and Open Source communities. - Have a passion and experience for correct systems that work, and have the experience in the tools to make that happen: Deterministic Simulation Testing, formal verification methods, fuzz and differential testing, etc. - Have experience deploying, operating and debugging large scale software systems in production in cloud environments such as AWS & Kubernetes - Have experience improving the observability",
-   "score": 35
-  },
-  {
-   "key": "ashby:supabase:d0d03493-8266-4cbc-ae78-cef4195e171d",
-   "company": "Supabase",
-   "title": "Software Engineer - Pipelines",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
-   "postedAt": "2026-12-01",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "rust"
-   ],
-   "years": null,
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. You’ll help make that experience faster and more dependable, while exploring new use cases and shaping where the product goes next. This role is ideal for someone who enjoys both deep systems work and building a product, wants to understand why systems are fast or slow, and communicates clearly in an async, globally distributed team. - Have experience with databases and data-intensive systems, including Postgres internals or logical replication. - Have experience building dist",
-   "score": 35
-  },
-  {
-   "key": "ashby:supabase:58bdebab-b544-41df-8c25-de6c7ba60723",
-   "company": "Supabase",
-   "title": "Software Engineer, Observability - Logging (Japan, Singapore)",
-   "location": "Remote, APAC",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723",
-   "postedAt": "2026-12-04",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "elixir",
-    "scala"
-   ],
-   "years": null,
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. Experience with these helps, and Elixir is a nice to have. - Experience building and running production backend or distributed systems. - Experience with data-heavy systems, ingestion pipelines, databases, or related infrastructure. - Clear communication and the ability to work well on a distributed team. - Direct experience building observability, telemetry, or multi-tenant data platforms. - Fully Remote Once a year, the entire company gathers in a new city for a week of conn",
-   "score": 35
-  },
-  {
-   "key": "ashby:kong:0aed67cc-b0ec-4cc9-aa85-68be426bde2a",
-   "company": "Kong",
-   "title": "Senior Software Engineer, Metering & Billing",
-   "location": "Hungary; Hungary",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/kong/0aed67cc-b0ec-4cc9-aa85-68be426bde2a",
-   "postedAt": "2026-10-26",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [
-    "node.js"
-   ],
-   "otherStack": [
-    "scala",
-    "go"
-   ],
-   "years": "5+ years",
-   "snippet": "On the Konnect Metering & Billing team at Kong, you’ll design, build, and maintain the backend services behind two products: usage metering and billing, and AI Cost Management (Tokenomics), which gives customers visibility and control over what their AI usage costs. As a Backend Engineer, you’ll work closely with Engineering and Product to build scalable services and APIs that process millions of events per second and have a direct, measurable impact on our customers. - Architect backend systems that process millions of events per second in real time. - Work with Product and Engineering to def",
-   "score": 33
-  },
-  {
-   "key": "ashby:kong:15112014-f3c5-4f1d-bc3d-8a20e6f8a80d",
-   "company": "Kong",
-   "title": "Senior Software Engineer, Metering & Billing",
-   "location": "Hungary; Hungary",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/kong/15112014-f3c5-4f1d-bc3d-8a20e6f8a80d",
-   "postedAt": "2026-10-26",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [
-    "node.js"
-   ],
-   "otherStack": [
-    "scala",
-    "go"
-   ],
-   "years": "5+ years",
-   "snippet": "On the Konnect Metering & Billing team at Kong, you’ll design, build, and maintain the backend services behind two products: usage metering and billing, and AI Cost Management (Tokenomics), which gives customers visibility and control over what their AI usage costs. As a Backend Engineer, you’ll work closely with Engineering and Product to build scalable services and APIs that process millions of events per second and have a direct, measurable impact on our customers. - Architect backend systems that process millions of events per second in real time. - Work with Product and Engineering to def",
-   "score": 33
-  },
-  {
-   "key": "ashby:kong:129fbff8-7534-4206-8fbb-c900940be6c4",
-   "company": "Kong",
-   "title": "Staff Software Engineer, Metering and Billing",
-   "location": "Hungary; Hungary",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/kong/129fbff8-7534-4206-8fbb-c900940be6c4",
-   "postedAt": "2026-10-26",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [
-    "node.js"
-   ],
-   "otherStack": [
-    "scala",
-    "go"
-   ],
-   "years": "5+ years",
-   "snippet": "On the Konnect Metering & Billing team at Kong, you’ll design, build, and maintain the backend services behind two products: usage metering and billing, and AI Cost Management (Tokenomics), which gives customers visibility and control over what their AI usage costs. As a Backend Engineer, you’ll work closely with Engineering and Product to build scalable services and APIs that process millions of events per second and have a direct, measurable impact on our customers. - Architect backend systems that process millions of events per second in real time. - Work with Product and Engineering to def",
-   "score": 33
-  },
-  {
    "key": "greenhouse:bitwarden:7886191003",
    "company": "Bitwarden",
    "title": "Lead Software Engineer (Priv Controls)",
@@ -3732,27 +2214,6 @@
    "score": 33
   },
   {
-   "key": "lever:cin7:f670df86-54a9-4fd5-9997-87926b3547b0",
-   "company": "Cin7",
-   "title": "Intermediate Software Engineer",
-   "location": "Pune, IN",
-   "where": "india-office",
-   "url": "https://jobs.lever.co/cin7/f670df86-54a9-4fd5-9997-87926b3547b0",
-   "postedAt": "2026-11-03",
-   "source": "lever:cin7",
-   "tier": "W",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    ".net",
-    "c#"
-   ],
-   "years": "2–4 years",
-   "snippet": "Cin7 India is proud of our culture and has been officially recognised with Great Place to Work® Certification™. This role focuses on .NET development across .NET Framework, .NET, and ASP.NET MVC applications, with frontend work using JavaScript, HTML, and CSS. This position requires that you reside in Ahmedabad or Pune, India. Use AI coding assistants and agentic tools such as GitHub Copilot, Claude Code, or Cursor as part of your daily workflow for code generation, debugging, test writing, and code review, while maintaining full ownership of the code you ship. Collaborate with product manager",
-   "score": 33
-  },
-  {
    "key": "greenhouse:simpplr:6253942004",
    "company": "Simpplr",
    "title": "Architect",
@@ -3774,29 +2235,6 @@
    ],
    "years": "10+ years",
    "snippet": "It brings people, trusted knowledge, apps, and agents into a coherent digital experience. Architect /Sr Architect Location- Gurgaon About Simpplr Simpplr is an AI-native employee experience platform. The role Lead the architecture and delivery of the data platform, enterprise context graph, and backend services that power Magnus. Microservices and distributed systems. Build reliable services on AWS with explicit consistency and failure-handling strategies, including idempotent consumers, retries, backpressure, and safe recovery. What we need from you 10+ years of hands-on software engineering ",
-   "score": 31
-  },
-  {
-   "key": "ashby:sarvam:86ae80f8-b7eb-43a4-afde-fef58e77e23e",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 2",
-   "location": "Delhi; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e",
-   "postedAt": "2026-12-08",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [
-    "full-stack",
-    "langchain"
-   ],
-   "otherStack": [
-    "python",
-    "go",
-    "rust"
-   ],
-   "years": "3–6 years",
-   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. Backend Engineers on this team are builders, not maintainers. You will design and implement the core system infrastructure that powers Sarvam's 'atoms': MCP servers, on-prem deployment tooling, document ingestion pipelines, agentic backends, and A",
    "score": 31
   },
   {
@@ -3823,207 +2261,116 @@
    "score": 31
   },
   {
-   "key": "greenhouse:fingerprint:6188236004",
-   "company": "Fingerprint",
-   "title": "Senior Data Platform Engineer",
-   "location": "Remote; Remote",
-   "where": "remote-unclear",
-   "url": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6188236004",
-   "postedAt": "2026-09-16",
-   "source": "greenhouse:fingerprint",
-   "tier": "A",
+   "key": "workday:postman/wd108/careers:/job/Bangalore-India/Senior-Engineer--Search_JR1000017",
+   "company": "Postman",
+   "title": "Senior Engineer, Search",
+   "location": "Bangalore, India",
+   "where": "india-office",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Senior-Engineer--Search_JR1000017",
+   "postedAt": null,
+   "source": "workday:postman/wd108/careers",
+   "tier": "W",
    "stack": [],
-   "otherStack": [
-    "scala",
-    "python",
-    "go"
-   ],
+   "otherStack": [],
    "years": null,
-   "snippet": "Fingerprint is a globally dispersed, 100% remote company. We were named on the 2026 Forbes Best Startup Employers list and ranked #803 on the 2026 Inc. 5000 list of America’s fastest-growing private companies. We have raised $77M and are backed by Craft Ventures ( Tesla, Facebook, Airbnb ), Nexus Venture Partners ( Postman , Apollo.io, MinIO , Druva) and Uncorrelated Ventures ( Redis, Rollbar, Gradle ). Senior Data Platform Engineer Remote Fingerprint empowers enterprises to detect and stop online fraud with the world’s most accurate device intelligence. Fingerprint is a globally dispersed, 10",
-   "score": 30
+   "snippet": "",
+   "score": 25
   },
   {
-   "key": "greenhouse:fingerprint:6188234004",
-   "company": "Fingerprint",
-   "title": "Senior Engineer, Identification",
-   "location": "Remote; Remote",
-   "where": "remote-unclear",
-   "url": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6188234004",
-   "postedAt": "2026-09-16",
-   "source": "greenhouse:fingerprint",
-   "tier": "A",
+   "key": "workday:postman/wd108/careers:/job/Hyderabad-India/Software-Engineer_JR1000067",
+   "company": "Postman",
+   "title": "Software Engineer",
+   "location": "Hyderabad, India | Bangalore, India",
+   "where": "india-office",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Hyderabad-India/Software-Engineer_JR1000067",
+   "postedAt": null,
+   "source": "workday:postman/wd108/careers",
+   "tier": "W",
    "stack": [],
-   "otherStack": [
-    "go",
-    "scala"
-   ],
-   "years": "5+ years",
-   "snippet": "Fingerprint is a globally dispersed, 100% remote company. We were named on the 2026 Forbes Best Startup Employers list and ranked #803 on the 2026 Inc. 5000 list of America’s fastest-growing private companies. We have raised $77M and are backed by Craft Ventures ( Tesla, Facebook, Airbnb ), Nexus Venture Partners ( Postman , Apollo.io, MinIO , Druva) and Uncorrelated Ventures ( Redis, Rollbar, Gradle ). About the role We are seeking an experienced Senior Software Engineer to help build and operate the end-to-end fraud detection systems behind our Identification APIs. Your primary responsibilit",
-   "score": 30
-  },
-  {
-   "key": "greenhouse:fingerprint:6188228004",
-   "company": "Fingerprint",
-   "title": "Senior Infrastructure Engineer",
-   "location": "Remote; Remote",
-   "where": "remote-unclear",
-   "url": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6188228004",
-   "postedAt": "2026-09-18",
-   "source": "greenhouse:fingerprint",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "go",
-    "python"
-   ],
-   "years": "8-12 years",
-   "snippet": "Fingerprint is a globally dispersed, 100% remote company. We were named on the 2026 Forbes Best Startup Employers list and ranked #803 on the 2026 Inc. 5000 list of America’s fastest-growing private companies. We have raised $77M and are backed by Craft Ventures ( Tesla, Facebook, Airbnb ), Nexus Venture Partners ( Postman , Apollo.io, MinIO , Druva) and Uncorrelated Ventures ( Redis, Rollbar, Gradle ). Fingerprint is a globally dispersed, 100% remote company. We were named on the 2026 Forbes Best Startup Employers list and ranked #803 on the 2026 Inc. 5000 list of America's fastest-growing pr",
-   "score": 30
-  },
-  {
-   "key": "greenhouse:fingerprint:6188157004",
-   "company": "Fingerprint",
-   "title": "Software Architect",
-   "location": "Remote; Remote",
-   "where": "remote-unclear",
-   "url": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6188157004",
-   "postedAt": "2026-09-14",
-   "source": "greenhouse:fingerprint",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "go"
-   ],
-   "years": "10+ years",
-   "snippet": "Fingerprint is a globally dispersed, 100% remote company. We were named on the 2026 Forbes Best Startup Employers list and ranked #803 on the 2026 Inc. 5000 list of America’s fastest-growing private companies. We have raised $77M and are backed by Craft Ventures ( Tesla, Facebook, Airbnb ), Nexus Venture Partners ( Postman , Apollo.io, MinIO , Druva) and Uncorrelated Ventures ( Redis, Rollbar, Gradle ). Fingerprint is a globally dispersed, 100% remote company. We were named on the 2026 Forbes Best Startup Employers list and ranked #803 on the 2026 Inc. 5000 list of America’s fastest-growing pr",
-   "score": 30
-  },
-  {
-   "key": "recruitee:tether:2779562",
-   "company": "Tether (Holepunch)",
-   "title": "AI Research Engineer (Model Compression & Quantization)",
-   "location": "Remote job; Lugano; Switzerland",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-zurich",
-   "postedAt": "2026-10-12",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
+   "otherStack": [],
    "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. You will apply and advance compression techniques such as quantization, knowledge distillation, and pruning to streamline complex multimodal architectures that integrate text, images, and audio. Leverage knowledge distillation to transfer capabilities from larger teacher models to smaller student models, enabling efficient multimodal reasoning across text, image, and audio inputs. Analyze trade-offs between model efficiency (size, latency, memory) and accuracy across quantization, distillation, and pruning",
-   "score": 30
+   "snippet": "",
+   "score": 25
   },
   {
-   "key": "recruitee:tether:2762204",
-   "company": "Tether (Holepunch)",
-   "title": "AI Research Engineer (Kernel & Inference Research) - 100% Remote Worldwide",
-   "location": "Remote job; Andorra la Vella; Andorra",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/ai-research-engineer-kernel-inference-optimization-100-remoteworldwide",
-   "postedAt": "2026-09-28",
-   "source": "recruitee:tether",
-   "tier": "A",
+   "key": "workday:postman/wd108/careers:/job/Hyderabad-India/Senior-Engineer--IAM_JR1000041",
+   "company": "Postman",
+   "title": "Senior Engineer, IAM",
+   "location": "Hyderabad, India",
+   "where": "india-office",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Hyderabad-India/Senior-Engineer--IAM_JR1000041",
+   "postedAt": null,
+   "source": "workday:postman/wd108/careers",
+   "tier": "W",
    "stack": [],
-   "otherStack": [
-    "scala"
-   ],
+   "otherStack": [],
    "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Document experimental results and compare outcomes against established benchmarks. Develop and evaluate mathematical and statistical approaches to model optimization, translating theoretical insights into practical improvements in inference performance. Strong mathematical and quantitative foundations, particularly in quantization theory (QAT/PTQ), numerical analysis, quantization error analysis, probability, statistics, and mathematical transformations such as orthogonal and Hadamard transforms. Must have",
-   "score": 30
+   "snippet": "",
+   "score": 25
   },
   {
-   "key": "recruitee:tether:2637660",
-   "company": "Tether (Holepunch)",
-   "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
-   "location": "Remote job; Brussels; Belgium",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/ai-research-engineer-pre-training-llm-multi-modal-7",
-   "postedAt": "2026-06-11",
-   "source": "recruitee:tether",
-   "tier": "A",
+   "key": "workday:postman/wd108/careers:/job/Bangalore-India/Staff-Engineer---Fabric-Gateway_JR1000146",
+   "company": "Postman",
+   "title": "Staff Engineer - Fabric Gateway",
+   "location": "Bangalore, India",
+   "where": "india-office",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Staff-Engineer---Fabric-Gateway_JR1000146",
+   "postedAt": null,
+   "source": "workday:postman/wd108/careers",
+   "tier": "W",
    "stack": [],
-   "otherStack": [
-    "scala"
-   ],
+   "otherStack": [],
    "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Your mission is to explore and implement novel techniques and algorithms that lead to groundbreaking advancements: multi-modal data curation and alignment, strengthening baselines, and identifying and resolving existing pre-training bottlenecks to push the limits of cross-modal AI performance. Responsibilities Large-Scale Pre-Training: Conduct foundational pre-training for LLMs and Multi-Modal models (integrating text, vision, audio, or other modalities) on large, distributed servers equipped with multi-no",
-   "score": 30
+   "snippet": "",
+   "score": 25
   },
   {
-   "key": "recruitee:tether:2637659",
-   "company": "Tether (Holepunch)",
-   "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
-   "location": "Remote job; Dubai; United Arab Emirates",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/ai-research-engineer-pre-training-llm-multi-modal-6",
-   "postedAt": "2026-06-11",
-   "source": "recruitee:tether",
-   "tier": "A",
+   "key": "workday:postman/wd108/careers:/job/Bangalore-India/Senior-Engineer--API-Access-and-Sharing-Platform_JR1000103",
+   "company": "Postman",
+   "title": "Senior Engineer, API Access and Sharing Platform",
+   "location": "Bangalore, India",
+   "where": "india-office",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Senior-Engineer--API-Access-and-Sharing-Platform_JR1000103",
+   "postedAt": null,
+   "source": "workday:postman/wd108/careers",
+   "tier": "W",
    "stack": [],
-   "otherStack": [
-    "scala"
-   ],
+   "otherStack": [],
    "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Your mission is to explore and implement novel techniques and algorithms that lead to groundbreaking advancements: multi-modal data curation and alignment, strengthening baselines, and identifying and resolving existing pre-training bottlenecks to push the limits of cross-modal AI performance. Responsibilities Large-Scale Pre-Training: Conduct foundational pre-training for LLMs and Multi-Modal models (integrating text, vision, audio, or other modalities) on large, distributed servers equipped with multi-no",
-   "score": 30
+   "snippet": "",
+   "score": 25
   },
   {
-   "key": "recruitee:tether:2609039",
-   "company": "Tether (Holepunch)",
-   "title": "AI Research Engineer (Model Compression & Quantization)",
-   "location": "Remote job; Brussels; Belgium",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-15",
-   "postedAt": "2026-05-19",
-   "source": "recruitee:tether",
-   "tier": "A",
+   "key": "workday:postman/wd108/careers:/job/Bangalore-India/Senior-Engineer---AI_JR1000054",
+   "company": "Postman",
+   "title": "Senior Engineer - AI",
+   "location": "Bangalore, India",
+   "where": "india-office",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Senior-Engineer---AI_JR1000054",
+   "postedAt": null,
+   "source": "workday:postman/wd108/careers",
+   "tier": "W",
    "stack": [],
-   "otherStack": [
-    "scala"
-   ],
+   "otherStack": [],
    "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. You will apply and advance compression techniques such as quantization, knowledge distillation, and pruning to streamline complex multimodal architectures that integrate text, images, and audio. Leverage knowledge distillation to transfer capabilities from larger teacher models to smaller student models, enabling efficient multimodal reasoning across text, image, and audio inputs. Analyze trade-offs between model efficiency (size, latency, memory) and accuracy across quantization, distillation, and pruning",
-   "score": 30
+   "snippet": "",
+   "score": 25
   },
   {
-   "key": "recruitee:tether:2609038",
-   "company": "Tether (Holepunch)",
-   "title": "AI Research Engineer (Model Compression & Quantization)",
-   "location": "Remote job; Abu Dhabi; United Arab Emirates",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-14",
-   "postedAt": "2026-05-19",
-   "source": "recruitee:tether",
-   "tier": "A",
+   "key": "workday:postman/wd108/careers:/job/Bangalore-India/Staff-Engineer---Observability-Platform_JR1000032",
+   "company": "Postman",
+   "title": "Staff Engineer – Observability Platform",
+   "location": "Bangalore, India",
+   "where": "india-office",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Staff-Engineer---Observability-Platform_JR1000032",
+   "postedAt": null,
+   "source": "workday:postman/wd108/careers",
+   "tier": "W",
    "stack": [],
-   "otherStack": [
-    "scala"
-   ],
+   "otherStack": [],
    "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. You will apply and advance compression techniques such as quantization, knowledge distillation, and pruning to streamline complex multimodal architectures that integrate text, images, and audio. Leverage knowledge distillation to transfer capabilities from larger teacher models to smaller student models, enabling efficient multimodal reasoning across text, image, and audio inputs. Analyze trade-offs between model efficiency (size, latency, memory) and accuracy across quantization, distillation, and pruning",
-   "score": 30
-  },
-  {
-   "key": "recruitee:tether:2608765",
-   "company": "Tether (Holepunch)",
-   "title": "AI Research Engineer (Model Compression & Quantization)",
-   "location": "Remote job; Dubai; United Arab Emirates",
-   "where": "remote-unclear",
-   "url": "https://tether.recruitee.com/o/ai-research-engineer-model-compression-quantization-8",
-   "postedAt": "2026-05-19",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": null,
-   "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. You will apply and advance compression techniques such as quantization, knowledge distillation, and pruning to streamline complex multimodal architectures that integrate text, images, and audio. Leverage knowledge distillation to transfer capabilities from larger teacher models to smaller student models, enabling efficient multimodal reasoning across text, image, and audio inputs. Analyze trade-offs between model efficiency (size, latency, memory) and accuracy across quantization, distillation, and pruning",
-   "score": 30
+   "snippet": "",
+   "score": 25
   },
   {
    "key": "ashby:composio:74cf1b48-86e9-4454-8c4e-cb2038ed0049",
@@ -4043,27 +2390,6 @@
    ],
    "years": null,
    "snippet": "We raised a $25M Series A from Lightspeed https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/ with some incredible angels like Guillermo Rauch (CEO of Vercel), Dharmesh Shah (CTO of Hubspot), Gokul Rajaram. Beginning of this year we 3x our ARR, our customers range from your friends in the YC batch to Wabi, Glean, Zoom and many more. - turn enterprise onboarding from a services engagement into a repeatable product experience \"MUST HAVES\" if you are very good, nothing is a must per-se - you can separate one-off customer requests from primitives that sho",
-   "score": 23
-  },
-  {
-   "key": "ashby:composio:a4046674-59ee-41fd-9045-2a7058a467e1",
-   "company": "Composio",
-   "title": "Member Technical Staff - Applied AI Engineer (US Timing) ",
-   "location": "Bangalore; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/composio/a4046674-59ee-41fd-9045-2a7058a467e1",
-   "postedAt": "2026-09-07",
-   "source": "ashby:composio",
-   "tier": "B",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": "2–4 years",
-   "snippet": "EXPERIENCE: 2–4 years TYPE: Full-time FOCUS: Applied AI Customer-facing WORK HOURS: US Timings LOCATION: Bengaluru We raised a $25M Series A from Lightspeed, with angel investors including Guillermo Rauch (CEO of Vercel), Dharmesh Shah (CTO of HubSpot), and Gokul Rajaram. • The frontier: support is one of the richest applied AI environments — an agent has to gather context, reason across systems, use tools, take bounded action, verify the outcome, and communicate clearly. • The observability, memory, and feedback loops that let these agents improve from real support cases without repeating mis",
    "score": 23
   },
   {
@@ -4089,30 +2415,6 @@
    "score": 23
   },
   {
-   "key": "greenhouse:hackerrank:7693789",
-   "company": "HackerRank",
-   "title": "Senior Backend Engineer",
-   "location": "Hybrid in Bangalore, India; Hybrid in Bengaluru, India ",
-   "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/7693789",
-   "postedAt": "2026-03-20",
-   "source": "greenhouse:hackerrank",
-   "tier": "B",
-   "stack": [
-    "node.js"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "ruby",
-    "go",
-    "java"
-   ],
-   "years": "3-6 years",
-   "snippet": "We move with urgency and believe great outcomes come from high standards. We're looking for a Senior Backend Software Development Engineer who can drive the technical direction of critical backend systems and lead the delivery of high-impact, platform-level initiatives. You will own the architecture and evolution of core backend services, mentor engineers across teams, and be a key technical decision-maker ensuring our platform remains fast, reliable, and scalable as we grow our global user base. What you will do Architect, design, and lead the implementation of complex backend systems and ser",
-   "score": 23
-  },
-  {
    "key": "ashby:tekion:1bfeaceb-4027-4dd4-bf4e-b69b7c959c8d",
    "company": "Tekion",
    "title": "Senior Software Engineer",
@@ -4120,94 +2422,6 @@
    "where": "india-office",
    "url": "https://jobs.ashbyhq.com/Tekion/1bfeaceb-4027-4dd4-bf4e-b69b7c959c8d",
    "postedAt": "2026-07-17",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "scala",
-    "java",
-    "python"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • 5–7 years of experience in",
-   "score": 23
-  },
-  {
-   "key": "ashby:tekion:f0fd8cec-5fc4-4e0a-8b82-46fda8b76561",
-   "company": "Tekion",
-   "title": "Senior Software Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/f0fd8cec-5fc4-4e0a-8b82-46fda8b76561",
-   "postedAt": "2026-11-02",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "scala",
-    "java",
-    "python"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. - 5–7 years of experience in",
-   "score": 23
-  },
-  {
-   "key": "ashby:tekion:bb2f31d9-c9fc-4207-bbea-6965e246fbc5",
-   "company": "Tekion",
-   "title": "Senior Software Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/bb2f31d9-c9fc-4207-bbea-6965e246fbc5",
-   "postedAt": "2026-08-14",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "scala",
-    "java",
-    "python"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. - 5–7 years of experience in",
-   "score": 23
-  },
-  {
-   "key": "ashby:tekion:848d4bd4-b9b9-4faa-9478-21121b9aa7fa",
-   "company": "Tekion",
-   "title": "Senior Software Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/848d4bd4-b9b9-4faa-9478-21121b9aa7fa",
-   "postedAt": "2026-09-16",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "scala",
-    "java",
-    "python"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. - 5–7 years of experience in",
-   "score": 23
-  },
-  {
-   "key": "ashby:tekion:e31d0f58-7f3c-4897-9e0d-6a0a6ba60fba",
-   "company": "Tekion",
-   "title": "Senior Software Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/e31d0f58-7f3c-4897-9e0d-6a0a6ba60fba",
-   "postedAt": "2026-09-17",
    "source": "ashby:tekion",
    "tier": "B",
    "stack": [
@@ -4260,27 +2474,6 @@
    ],
    "years": null,
    "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. We are hiring Backend Engineers for our API team, responsible for exposing and managing a family of ML models — ASR, TTS, LLM, Vision, and more — over high-performance APIs. • Architect low-latency, fault-tolerant, and secure backend systems for r",
-   "score": 23
-  },
-  {
-   "key": "ashby:sarvam:87d5a5af-ea7d-4b94-a0fa-81dc64e54907",
-   "company": "Sarvam AI",
-   "title": "Strategic Deployment Engineer",
-   "location": "Delhi; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/87d5a5af-ea7d-4b94-a0fa-81dc64e54907",
-   "postedAt": "2026-04-17",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": "3–6 years",
-   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. You will operate with autonomy and carry real accountability: for the system, for the relationship, and for outcomes. • Drive client-side adoption through documentation, training, and operational handover where required • 3–6 years in software or ",
    "score": 23
   },
   {
@@ -4426,49 +2619,6 @@
    "score": 23
   },
   {
-   "key": "ashby:sarvam:fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 2, API Platform",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
-   "postedAt": "2026-10-29",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "python",
-    "go"
-   ],
-   "years": "3+ years",
-   "snippet": "- The Python→Go rewrite: building services in Go alongside the existing Python stack, without compromising reliability - 3+ years building production backend systems - Experience building low-latency, multi-tenant backend services - Hands-on experience with streaming systems: SSE or WebSockets, long-lived connections, backpressure - Experience serving or integrating LLMs in production, especially OpenAI-compatible APIs - Experience building metering, billing, or usage-based pricing infrastructure Sarvam is a fast-moving, high talent-density team building full-stack AI for India, working on pro",
-   "score": 23
-  },
-  {
-   "key": "ashby:sarvam:327d0c5d-b58f-4ed3-8df7-555b7ee39a91",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 3, AI & Application Security",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91",
-   "postedAt": "2026-12-02",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "python",
-    "go",
-    "java"
-   ],
-   "years": "3–6 years",
-   "snippet": "Experience 3–6 years in application security or security engineering, with real development experience. For the AI-leaning requisition, an ML or LLM engineering background fine-tuning, RAG, agents - is preferred over classic pentest experience alone. Must-have skills - RAG and data-access enforcement at retrieval - the answer must respect the permission, not just the query. - Python and one of Go, TypeScript or Java. Hard requirements ",
-   "score": 23
-  },
-  {
    "key": "ashby:ema:eb62df31-0370-447f-8cc6-707e79cbc9fa",
    "company": "Ema",
    "title": "Software Engineer, Backend - India",
@@ -4491,62 +2641,6 @@
    "score": 23
   },
   {
-   "key": "ashby:sophos:350696b5-da25-4f67-ac53-9683865dcb6b",
-   "company": "Sophos",
-   "title": "AI & Automation Engineer",
-   "location": "Romania; Romania",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/sophos/350696b5-da25-4f67-ac53-9683865dcb6b",
-   "postedAt": "2026-11-05",
-   "source": "ashby:sophos",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "python"
-   ],
-   "years": "7+ years",
-   "snippet": "You will remain hands-on while shaping technical approach, resolving ambiguous requirements, and building capabilities other engineers can reuse. - Define reusable architecture for agents, retrieval-augmented generation (RAG), and tool integrations; choose deterministic or model-driven approaches based on evidence, risk, and cost. - Design consistent controls for least-privilege access, sensitive data, prompt injection, output validation, and analyst approval of high-impact response actions. - Own reliability and measurable outcomes across related workflows, using investigation quality, analys",
-   "score": 20
-  },
-  {
-   "key": "ashby:elevenlabs:9aca205e-b2bc-405b-85d6-3d2aadbe49b1",
-   "company": "ElevenLabs",
-   "title": "IT Engineer",
-   "location": "Remote",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1",
-   "postedAt": "2026-10-21",
-   "source": "ashby:elevenlabs",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": null,
-   "snippet": "We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. - ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. IOI medalists and ex-founders. - Social travel: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. - Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún REQUIREMEN",
-   "score": 20
-  },
-  {
-   "key": "ashby:exa:ab53a8dd-ff37-459b-b834-be3b7a840d3d",
-   "company": "Exa",
-   "title": "Principal Field Engineer, US Remote",
-   "location": "Remote",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/exa/ab53a8dd-ff37-459b-b834-be3b7a840d3d",
-   "postedAt": "2026-11-06",
-   "source": "ashby:exa",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "go"
-   ],
-   "years": "4+ years",
-   "snippet": "We raised a $250M Series C to build the search engine for AIs. Led by a16z, with existing investors Benchmark, Lightspeed, and YC doubling down, the round brings Exa's valuation to $2.2 billion. We are rapidly building the most intelligent search engine in history. REQUIREMENTS - Several years of hands-on programming experience. - 4+ years in a technical customer-facing role (solutions architect, sales engineer, developer advocate or similar), ideally at an AI-native, API or developer-first company This is a remote role based in the US, with travel to events, customers and our San Francisco HQ",
-   "score": 20
-  },
-  {
    "key": "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21",
    "company": "Mindtickle",
    "title": "SDE-III",
@@ -4561,790 +2655,6 @@
    "years": null,
    "snippet": "",
    "score": 15
-  },
-  {
-   "key": "ashby:sarvam:b0ece9d4-b18a-4847-aa25-7b7b05982961",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 3, Governance, Risk and Compliance",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/b0ece9d4-b18a-4847-aa25-7b7b05982961",
-   "postedAt": "2026-12-02",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [],
-   "years": "5+ years",
-   "snippet": "The second is privacy-leaning and grows into the Data Protection Officer that DPDP requires. Together they turn Sarvam's security posture into evidence a bank, a ministry or an EU buyer can accept. Experience 5+ years in information-security GRC, audit or privacy at a technology company. Must-have skills - Compliance management: mapping SOC 2, ISO 27001, ISO 42001 and DPDP requirements to controls and tracking gaps. - Risk assessment and a living risk register with treatment plans and approvals. - ISO 42001 or NIST AI RMF exposure. Hard requirements ",
-   "score": 15
-  },
-  {
-   "key": "ashby:kong:ebffb0f9-dbdd-4e65-a1ea-efe5add8a1cb",
-   "company": "Kong",
-   "title": "Software Engineer AI Gateway",
-   "location": "Milan, Italy; Italy",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/kong/ebffb0f9-dbdd-4e65-a1ea-efe5add8a1cb",
-   "postedAt": "2026-06-17",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "rust",
-    "go",
-    "scala"
-   ],
-   "years": "3+ years",
-   "snippet": "- Work with product management and other engineering teams to turn customer requirements into reliable, documented product features. - 3+ years of programming in server-side applications and components, in a language such as Rust or Go. - Experience building and debugging applications that are highly scalable, distributed, reliable and resilient. - Collaboration: You have excellent verbal and written communication skills and are comfortable working with a remotely distributed team. - Hands-on experience with NGINX and OpenResty. €63,750 – €78,750",
-   "score": 10
-  },
-  {
-   "key": "ashby:kong:8fb34850-c2c7-48fe-9f95-b8e114977ddc",
-   "company": "Kong",
-   "title": "Senior Software Engineer (Security Champion), Runtimes",
-   "location": "Milan, Italy; Italy",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/kong/8fb34850-c2c7-48fe-9f95-b8e114977ddc",
-   "postedAt": "2026-10-14",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "rust",
-    "java",
-    "python",
-    "go"
-   ],
-   "years": "5+ years",
-   "snippet": "- 5+ years building production software, with 2+ years in a dedicated security role (AppSec, vulnerability research, or pentesting); - Practical threat-modeling experience; - Experience with Lua; €77,180 – €95,340 • Offers Equity • Offers Bonus",
-   "score": 10
-  },
-  {
-   "key": "ashby:kong:185f8e98-b9b5-4196-bf2c-d7c5cc84ec09",
-   "company": "Kong",
-   "title": "Senior Software Engineer, Control Plane",
-   "location": "Milan, Italy; Italy",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/kong/185f8e98-b9b5-4196-bf2c-d7c5cc84ec09",
-   "postedAt": "2026-10-23",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "golang"
-   ],
-   "years": null,
-   "snippet": "This role is at the heart of delivering a world-class developer experience, ensuring our platform is not just powerful, but also intuitive and reliable at enterprise scale. - Influence the technical roadmap for our cloud-native components, advocating for best practices in a distributed systems environment. - Significant professional experience writing and deploying production services in Golang. - Deep understanding of distributed systems, microservices architecture, and API design principles. - Hands-on experience with Kubernetes (K8s) and the cloud-native ecosystem. - Ownership: A proactive,",
-   "score": 10
-  },
-  {
-   "key": "ashby:kong:5e66a1eb-2709-4cb5-b446-f8e5a33d5544",
-   "company": "Kong",
-   "title": "Senior Software Engineer, AI Gateway",
-   "location": "Milan, Italy; Italy",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/kong/5e66a1eb-2709-4cb5-b446-f8e5a33d5544",
-   "postedAt": "2026-10-26",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "rust",
-    "scala",
-    "go"
-   ],
-   "years": "5+ years",
-   "snippet": "- Work with product management and other engineering teams to turn customer requirements into reliable, documented product features. - 5+ years of programming in server-side applications and components, in a language such as Rust or Go. - Experience building and debugging applications that are highly scalable, distributed, reliable and resilient. - Experience with LLMs and AI infrastructure, such as LLM provider APIs, agent frameworks, model serving, MCP and other agentic AI protocols. - Collaboration: You communicate clearly in writing and work effectively with a remotely distributed team. - ",
-   "score": 10
-  },
-  {
-   "key": "ashby:kong:89265243-4f58-42bb-9488-9713c0eb108e",
-   "company": "Kong",
-   "title": "Software Engineer, AI Gateway",
-   "location": "Milan, Italy; Italy",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/kong/89265243-4f58-42bb-9488-9713c0eb108e",
-   "postedAt": "2026-10-23",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "rust",
-    "go",
-    "scala"
-   ],
-   "years": "3+ years",
-   "snippet": "- Work with product management and other engineering teams to turn customer requirements into reliable, documented product features. - 3+ years of programming in server-side applications and components, in a language such as Rust or Go. - Experience building and debugging applications that are highly scalable, distributed, reliable and resilient. - Collaboration: You have excellent verbal and written communication skills and are comfortable working with a remotely distributed team. - Hands-on experience with NGINX and OpenResty. €63,750 – €78,750 • Offers Equity • Offers Bonus",
-   "score": 10
-  },
-  {
-   "key": "ashby:kong:5b396e19-e312-401b-97f3-018ea6d15980",
-   "company": "Kong",
-   "title": "Senior Software Engineer - Kubernetes",
-   "location": "Milan, Italy; Italy",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/kong/5b396e19-e312-401b-97f3-018ea6d15980",
-   "postedAt": "2026-11-12",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "golang"
-   ],
-   "years": "5+ years",
-   "snippet": "If you're passionate about distributed systems, cloud-native technologies, and high-performance APIs, we’d love to hear from you! - Collaborating with cross-functional teams (engineering, product, DevOps) to build new features and enhance existing functionality. - Optimizing performance for high-throughput, low-latency distributed systems. - 5+ years of software engineering experience, with a strong focus on backend development. - Proficiency in Golang (or strong experience in another modern programming language with the ability to ramp up in Golang). - Experience designing and building high-p",
-   "score": 10
-  },
-  {
-   "key": "ashby:surveymonkey:175b3cd5-64ca-4f3d-9e64-8b3e473fcea3",
-   "company": "SurveyMonkey (Ashby)",
-   "title": "Senior Software Engineer II - Backend",
-   "location": "Heredia; Costa Rica",
-   "where": "remote-unclear",
-   "url": "https://jobs.ashbyhq.com/surveymonkey/175b3cd5-64ca-4f3d-9e64-8b3e473fcea3",
-   "postedAt": "2026-11-16",
-   "source": "ashby:surveymonkey",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "php",
-    "python"
-   ],
-   "years": "8+ years",
-   "snippet": "We combine powerful capabilities with intuitive design, effectively serving every use case, from customer experience to employee engagement, market research to payment and registration forms. Trusted by millions—from startups to Fortune 500 companies—SurveyMonkey helps teams gather insights and information that inspire better decisions, create experiences people love, and drive business growth. - Scale Globally: Drive growth by optimizing SEO, internationalization, and the content authoring experience. - Proven Expertise: 8+ years of professional experience shipping high-quality production cod",
-   "score": 10
-  },
-  {
-   "key": "greenhouse:bitwarden:8002606003",
-   "company": "Bitwarden",
-   "title": "Lead Software Engineer - (Web Platform)",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/8002606003/?gh_jid=8002606003",
-   "postedAt": "2026-09-25",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "8-10 years",
-   "snippet": "Occasionally review & approve bug fixes submitted by the user community WHAT YOU BRING TO BITWARDEN 8-10 years of expertise in modern web application build and packaging pipelines, including strong demonstrated experience with managing and updating nx, webpack, Vite, npm, and pnpm. Extensive experience with cross-platform web application development - understanding how to work within and support Electron environments and browser extensions and the limitations and nuances of their APIs. Experience on a Platform team, where other teams are your customers, and you are responsible for ensuring tha",
-   "score": 10
-  },
-  {
-   "key": "ashby:kong:c394bebf-d83e-47d9-acd1-78cfebd0affc",
-   "company": "Kong",
-   "title": "Software Engineer 2, Managed Gateways",
-   "location": "Bangalore, India; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/kong/c394bebf-d83e-47d9-acd1-78cfebd0affc",
-   "postedAt": "2026-09-21",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "golang"
-   ],
-   "years": "5+ years",
-   "snippet": "You’ll work on distributed systems, multi-cloud networking, and API infrastructure that form the backbone of modern digital businesses. - Design, develop, and operate highly available distributed systems for Managed Gateways, ensuring resilience to regional and zonal outages. - Assist in the hiring process and help grow and mentor engineers on the team. - 5+ years of experience building high-performance software, ideally in infrastructure or platform engineering. - Strong experience with Golang - Deep understanding of distributed systems, networking (L4/L7, DNS, TLS/SSL, HTTP), and cloud-nativ",
-   "score": 0
-  },
-  {
-   "key": "ashby:kong:1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
-   "company": "Kong",
-   "title": "Software Engineer 2, Managed Gateways",
-   "location": "Bangalore, India; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/kong/1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
-   "postedAt": "2026-03-02",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "golang"
-   ],
-   "years": "5+ years",
-   "snippet": "You’ll work on distributed systems, multi-cloud networking, and API infrastructure that form the backbone of modern digital businesses. - Design, develop, and operate highly available distributed systems for Managed Gateways, ensuring resilience to regional and zonal outages. - Assist in the hiring process and help grow and mentor engineers on the team. - 5+ years of experience building high-performance software, ideally in infrastructure or platform engineering. - Strong experience with Golang - Deep understanding of distributed systems, networking (L4/L7, DNS, TLS/SSL, HTTP), and cloud-nativ",
-   "score": 0
-  },
-  {
-   "key": "ashby:kong:7784ccd4-fe19-40bb-a781-d0226beb4b03",
-   "company": "Kong",
-   "title": "Staff Software Engineer, Managed Gateways",
-   "location": "Bangalore, India; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/kong/7784ccd4-fe19-40bb-a781-d0226beb4b03",
-   "postedAt": "2026-12-01",
-   "source": "ashby:kong",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "golang"
-   ],
-   "years": "8+ years",
-   "snippet": "Behind that experience is a distributed platform responsible for provisioning, fleet management, software lifecycle, zero-downtime upgrades, observability, security and multi-region operations across globally distributed cloud infrastructure. The problems you'll solve span software engineering, distributed systems, cloud infrastructure and site reliability engineering, requiring a systems mindset and a passion for building platforms that are reliable, scalable and simple to operate. You'll be equally comfortable diving deep into production issues, designing resilient distributed systems and in",
-   "score": 0
-  },
-  {
-   "key": "greenhouse:hackerrank:8273522",
-   "company": "HackerRank",
-   "title": "Deep Learning Research Engineer",
-   "location": "Hybrid in Bangalore, India; Hybrid in Bengaluru, India ",
-   "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8273522",
-   "postedAt": "2026-10-14",
-   "source": "greenhouse:hackerrank",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "2–3 years",
-   "snippet": "We move with urgency and believe great outcomes come from high standards. LoRA, QLoRA etc.), and Knowledge Distillation. 2–3 years of experience in Deep Learning, Machine Learning, or Applied AI Research. Strong foundations in Linear Algebra, Probability, Statistics, Optimization, and Deep Learning algorithms. Proficient in frameworks like PyTorch/JAX, with hands-on model development experience. Familiarity with distributed computing, GPU acceleration, and scalable ML infrastructure. Strong understanding of experimental design, model evaluation, benchmarking, and statistical validation. Experi",
-   "score": 0
-  },
-  {
-   "key": "greenhouse:hackerrank:8358510",
-   "company": "HackerRank",
-   "title": "Senior Deep Learning Research Engineer ",
-   "location": "Hybrid in Bangalore, India; Hybrid in Bengaluru, India ",
-   "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8358510",
-   "postedAt": "2026-11-12",
-   "source": "greenhouse:hackerrank",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "3-7 years",
-   "snippet": "We move with urgency and believe great outcomes come from high standards. LoRA, QLoRA etc.), and Knowledge Distillation. 3-7 years of experience in Deep Learning, Machine Learning, or Applied AI Research. Strong foundations in Linear Algebra, Probability, Statistics, Optimization, and Deep Learning algorithms. Proficient in frameworks like PyTorch/JAX, with hands-on model development experience. Familiarity with distributed computing, GPU acceleration, and scalable ML infrastructure. Strong understanding of experimental design, model evaluation, benchmarking, and statistical validation. Experi",
-   "score": 0
-  },
-  {
-   "key": "greenhouse:hackerrank:7907492",
-   "company": "HackerRank",
-   "title": "Senior DevRel Engineer  ",
-   "location": "Hybrid in Bangalore, India; Hybrid in Bengaluru, India ",
-   "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/7907492",
-   "postedAt": "2026-05-11",
-   "source": "greenhouse:hackerrank",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": null,
-   "snippet": "We move with urgency and believe great outcomes come from high standards. Hands-on experience writing code, building sample apps, or shipping technical projects that demonstrate your ability to teach by example. Strong technical foundation with experience in at least one mainstream programming language and technology stack. Even better if you have Experience contributing to or building for developer ecosystems. You care deeply about developer experience, customer impact, and raising the bar in technical hiring.",
-   "score": 0
-  },
-  {
-   "key": "lever:mindtickle:864ac315-d7c5-4cd5-ab44-0e33d08f48f1",
-   "company": "Mindtickle",
-   "title": "AI Product Engineer",
-   "location": "Pune, Maharashtra; Bengaluru, Karnataka",
-   "where": "india-office",
-   "url": "https://jobs.lever.co/mindtickle/864ac315-d7c5-4cd5-ab44-0e33d08f48f1",
-   "postedAt": "2026-09-09",
-   "source": "lever:mindtickle",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": "5+ years",
-   "snippet": "Role Profile This is a high-impact, hands-on engineering role requiring a convergence of three distinct skill sets: Software Engineering (50%): Building scalable middleware, API integrations, and production-grade applications that connect our data stack to business tools (CRM, Marketing Automation, Support/Ticketing). AI Logic & Agent Implementation Architect \"Agentic\" workflows where LLMs are granted permission to perform tasks Implement advanced RAG to ground AI outputs in company documentation, historical data, and strategic context. Ensure rigorous evaluation and guardrails for non-determi",
-   "score": 0
-  },
-  {
-   "key": "lever:mindtickle:d62b36db-b088-48c7-a606-4ed458e30208",
-   "company": "Mindtickle",
-   "title": "Security and Automation Engineer",
-   "location": "Pune, Maharashtra",
-   "where": "india-office",
-   "url": "https://jobs.lever.co/mindtickle/d62b36db-b088-48c7-a606-4ed458e30208",
-   "postedAt": "2026-08-21",
-   "source": "lever:mindtickle",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "python"
-   ],
-   "years": "1-3 years",
-   "snippet": "Mindtickle was also recognized as AI-Based Sales Solution of the Year by the 2025 AI Breakthrough Awards and has received Stevie Awards for Technology Innovation and Customer Support Excellence. You'll automate evidence collection and control checks for our compliance frameworks, automate identity and endpoint security tasks, and build internal security tooling that the Information Security Specialists and Privacy & Compliance Specialist rely on. What You'll Drive: Automate evidence collection, control checks, and reporting for SOC 2, ISO, and privacy frameworks so compliance is continuous rat",
-   "score": 0
-  },
-  {
-   "key": "lever:mindtickle:3ce036e8-d4f9-4086-bec4-186676ea109e",
-   "company": "Mindtickle",
-   "title": "SME Engineer IT",
-   "location": "Pune, Maharashtra",
-   "where": "india-office",
-   "url": "https://jobs.lever.co/mindtickle/3ce036e8-d4f9-4086-bec4-186676ea109e",
-   "postedAt": "2026-07-17",
-   "source": "lever:mindtickle",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "4 to 8 years",
-   "snippet": "Mindtickle was also recognized as AI-Based Sales Solution of the Year by the 2025 AI Breakthrough Awards and has received Stevie Awards for Technology Innovation and Customer Support Excellence. Job Snapshot We're looking for an experienced SME IT Engineer to join our growing infrastructure team in Pune. Architect, tune, and administer our core collaboration suites, including global configurations within Google Workspace and Microsoft 365. Experience: 4 to 8 years of progressive, deep technical experience in IT infrastructure, system engineering, and workplace operations. Productivity Suites: ",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:c9eca2e7-075a-4e1e-9697-61f521d48316",
-   "company": "Tekion",
-   "title": "Architect, Software Engineering - Integration ",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/c9eca2e7-075a-4e1e-9697-61f521d48316",
-   "postedAt": "2026-03-10",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "java"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. - Collaborate with developme",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:582cc5d3-641b-4601-8ce6-25330986b039",
-   "company": "Tekion",
-   "title": "Senior IT Systems Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/582cc5d3-641b-4601-8ce6-25330986b039",
-   "postedAt": "2026-06-29",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. Required Supervision Operate",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:fc8b32fd-7fa6-4a41-a7b8-85bcae2624bd",
-   "company": "Tekion",
-   "title": "Lead Software Engineer - Backend",
-   "location": "Chennai Regional Office; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/fc8b32fd-7fa6-4a41-a7b8-85bcae2624bd",
-   "postedAt": "2026-11-19",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. Balances hands-on developmen",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:3daf1c55-8409-4a24-970a-a3e26e879bd7",
-   "company": "Tekion",
-   "title": "Staff Software Engineer - AI Engineer ",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/3daf1c55-8409-4a24-970a-a3e26e879bd7",
-   "postedAt": "2026-07-09",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "python",
-    "java",
-    "scala",
-    "go"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. Positively disrupting an ind",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:fa14c866-8b81-4f56-8035-c46f97da4ec9",
-   "company": "Tekion",
-   "title": "Senior Software Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/fa14c866-8b81-4f56-8035-c46f97da4ec9",
-   "postedAt": "2026-07-17",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "java"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. - 5–7 years of experience in",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:29e3d70d-2e3d-40ed-a754-95140df64871",
-   "company": "Tekion",
-   "title": "Staff Software Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/29e3d70d-2e3d-40ed-a754-95140df64871",
-   "postedAt": "2026-07-17",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "java",
-    "scala"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. Skills & Qualifications • Ba",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:c35f494e-f9e8-47e6-98b7-1099d872b50e",
-   "company": "Tekion",
-   "title": "Staff Software Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/c35f494e-f9e8-47e6-98b7-1099d872b50e",
-   "postedAt": "2026-09-16",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • Partners with product mana",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:3e6314d9-b1a0-4d41-81e1-c05c2b4e5cd7",
-   "company": "Tekion",
-   "title": "Staff Software Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/3e6314d9-b1a0-4d41-81e1-c05c2b4e5cd7",
-   "postedAt": "2026-08-14",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. - Partners with product mana",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:fc001a2f-b2fa-4d59-adbf-1aa7da763fde",
-   "company": "Tekion",
-   "title": "Staff Software Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/fc001a2f-b2fa-4d59-adbf-1aa7da763fde",
-   "postedAt": "2026-10-06",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. - Partners with product mana",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:09a746fc-4eb2-4976-a74c-71d15412e5d3",
-   "company": "Tekion",
-   "title": "Database Engineer II",
-   "location": "Chennai Regional Office; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/09a746fc-4eb2-4976-a74c-71d15412e5d3",
-   "postedAt": "2026-09-30",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "python"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. - 4–6 years of experience in",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:4a07b528-b1c0-4668-ab76-81c02f9cb8bb",
-   "company": "Tekion",
-   "title": "Staff Software Engineer - Backend ",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/4a07b528-b1c0-4668-ab76-81c02f9cb8bb",
-   "postedAt": "2026-09-11",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "java"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. - Understanding the user per",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:1a4c0148-6fc1-4672-b6e6-ff1cb9ef6395",
-   "company": "Tekion",
-   "title": "Senior Database Engineer",
-   "location": "Chennai Regional Office; Chennai Regional Office; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/1a4c0148-6fc1-4672-b6e6-ff1cb9ef6395",
-   "postedAt": "2026-11-26",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • Collaborate with software ",
-   "score": 0
-  },
-  {
-   "key": "ashby:tekion:0a9ec273-1b66-4b41-a831-79f664a64192",
-   "company": "Tekion",
-   "title": "Staff Software Engineer",
-   "location": "Bangalore HQ; Chennai Regional Office; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/0a9ec273-1b66-4b41-a831-79f664a64192",
-   "postedAt": "2026-12-03",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "50 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • Partners with product mana",
-   "score": 0
-  },
-  {
-   "key": "ashby:sarvam:d2d593e6-be5a-4431-b1fa-86f18d1c7edf",
-   "company": "Sarvam AI",
-   "title": "Deployment Engineer",
-   "location": "Bengaluru; Delhi; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/d2d593e6-be5a-4431-b1fa-86f18d1c7edf",
-   "postedAt": "2026-12-03",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "python"
-   ],
-   "years": "3 to 12 years",
-   "snippet": "LOCATION - New Delhi or Bengaluru EXPERIENCE - 3 to 12 years, level set by experience TRAVEL - About 25 to 40% to customer sites • Install Sarvam's products at customer sites on single servers and on existing Kubernetes or OpenShift clusters, • Run upgrades, apply fixes and handle support for live sites, remotely where possible and on-site where not. • Set up the support model: rotation, response targets, remote access standards and site health reporting. • Strong Linux administration: networking, DNS, TLS and certificates, NTP, storage, systemd, logs and permissions. • Containers and registri",
-   "score": 0
-  },
-  {
-   "key": "ashby:sarvam:1dd07b8b-0c0b-422a-8ff4-c99bdc5add68",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 3, Infrastructure Security (DevSecOps)",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/1dd07b8b-0c0b-422a-8ff4-c99bdc5add68",
-   "postedAt": "2026-10-26",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "python",
-    "go"
-   ],
-   "years": "5–9 years",
-   "snippet": "The CPU Infrastructure team runs everything outside the GPU fleet: Kubernetes across Azure, AWS, GCP and Indian sovereign clouds, the network between them, Cloudflare, identity, secrets, observability, cost and the delivery pipeline every product ships through. Requirements • 5–9 years in DevOps, platform or security engineering, with at least 2 in a bank, fintech, payments company or other regulated environment • Nice to have: Vault, SPIFFE / SPIRE, Falco or Tetragon, Cloudflare WAF, incident response lead experience, multi-cloud experience",
-   "score": 0
-  },
-  {
-   "key": "ashby:sarvam:98a3eeee-68b8-4555-bdc6-3dd683980343",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 3, Data Infrastructure",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343",
-   "postedAt": "2026-11-11",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "go",
-    "python"
-   ],
-   "years": "2–5 years",
-   "snippet": "We are hiring a Software Engineer / Senior Software Engineer (2–5 years of experience) to own this platform end to end. - Make the platform self-serve: a registry of every dataset with its owner, schema, freshness and access; provisioning and permissions as code. - 2–5 years of experience building, shipping and running large-scale, data-intensive systems in production, ideally at a startup where you owned things and were on call for them. - Experience with large-scale messaging systems like Kafka or RabbitMQ: partitions, consumer groups, delivery guarantees, backpressure. - Kafka in depth: MSK",
-   "score": 0
-  },
-  {
-   "key": "ashby:sarvam:15f54391-eff9-4775-9846-76449ec615b4",
-   "company": "Sarvam AI",
-   "title": "Staff Engineer, Security Architecture",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/15f54391-eff9-4775-9846-76449ec615b4",
-   "postedAt": "2026-12-02",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "python"
-   ],
-   "years": "10+ years",
-   "snippet": "Experience 10+ years in security engineering, of which at least 5 in product or application security architecture and at least 2 securing ML/LLM systems — RAG, agents, model serving or training pipelines — in production. Must-have skills - Agent and tool trust: who can invoke tools, what data they reach, and when approval is required. - Security requirements, release gates, and the evidence each gate needs. Hard requirements ",
-   "score": 0
-  },
-  {
-   "key": "ashby:sarvam:717a3d3c-29b0-4d3e-b8f3-6cec938c0c87",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 2, IT Security",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/717a3d3c-29b0-4d3e-b8f3-6cec938c0c87",
-   "postedAt": "2026-12-02",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "python"
-   ],
-   "years": "5+ years",
-   "snippet": "This role owns identity, device trust and email security for a distributed, Mac-first workforce, working hand in hand with IT Operations. Works day to day with the IT Operations team — helpdesk, device provisioning, MDM and SaaS administration. Experience 5+ years in IT security or corporate security engineering, at least 2 of them owning identity or endpoint security for a company of 150–500 people. Must-have skills - Internal network and remote access: zero-trust access, segmentation and office Wi-Fi. - Experience producing ISO 27001 or SOC 2 control evidence for IT controls. Hard requiremen",
-   "score": 0
-  },
-  {
-   "key": "ashby:ema:748c829c-cb1d-48cf-90da-780593e89bea",
-   "company": "Ema",
-   "title": "Platform Engineer",
-   "location": "India - Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/ema/748c829c-cb1d-48cf-90da-780593e89bea",
-   "postedAt": "2026-06-19",
-   "source": "ashby:ema",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "golang",
-    "python"
-   ],
-   "years": "5+ years",
-   "snippet": "Our AI Employees take on the busy work across the employee experience, from recruiting, onboarding and benefits to IT support, invoice processing and payroll, so people can spend their time on work that needs them. You are an experienced Platform Engineer who owns backend infrastructure end to end. You design multi-tenant, microservices-based systems that other engineering teams build on, and you make deliberate architectural tradeoffs around consistency, latency, scale, and cost. You are comfortable going deep — service mesh internals, database internals, distributed-systems failure modes — a",
-   "score": 0
-  },
-  {
-   "key": "ashby:ema:47efaac2-be84-47e0-9193-1110d8ab9bd1",
-   "company": "Ema",
-   "title": "Engineering Leader",
-   "location": "India - Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/ema/47efaac2-be84-47e0-9193-1110d8ab9bd1",
-   "postedAt": "2026-04-30",
-   "source": "ashby:ema",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "12+ years",
-   "snippet": "Our AI Employees take on the busy work across the employee experience, from recruiting, onboarding and benefits to IT support, invoice processing and payroll, so people can spend their time on work that needs them. As the owner of multiple product lines, you will balance roadmap priorities across Voice, BPO operations, and WFM (work force management) — ensuring each product evolves cohesively while meeting distinct customer needs. - Architect and build multi-tenant systems that serve enterprise customers across geographies with strict data residency, isolation, and compliance requirements. - R",
-   "score": 0
-  },
-  {
-   "key": "ashby:ema:cde6e40f-d9b4-4f8f-848a-8d85b171d578",
-   "company": "Ema",
-   "title": "Senior Infrastructure Engineer",
-   "location": "India - Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/ema/cde6e40f-d9b4-4f8f-848a-8d85b171d578",
-   "postedAt": "2026-06-19",
-   "source": "ashby:ema",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala",
-    "golang",
-    "python"
-   ],
-   "years": "5+ years",
-   "snippet": "Our AI Employees take on the busy work across the employee experience, from recruiting, onboarding and benefits to IT support, invoice processing and payroll, so people can spend their time on work that needs them. You are an experienced Infrastructure Engineer Engineer who owns backend infrastructure end to end. You design multi-tenant, microservices-based systems that other engineering teams build on, and you make deliberate architectural tradeoffs around consistency, latency, scale, and cost. You are comfortable going deep — service mesh internals, database internals, distributed-systems fa",
-   "score": 0
-  },
-  {
-   "key": "keka:surveysparrow:87616",
-   "company": "SurveySparrow",
-   "title": "Implementation Engineer",
-   "location": "Chennai, India",
-   "where": "india-office",
-   "url": "https://surveysparrow.keka.com/careers/jobdetails/87616",
-   "postedAt": "2026-11-10",
-   "source": "keka:surveysparrow",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "3–6 years",
-   "snippet": "Role: Implementation Engineer Experience: 3–6 years Location: Chennai, WFO About the Role We are looking for an Implementation Engineer to lead the successful onboarding, configuration, integration, and go-live of our SaaS platform for customers. The role requires a combination of technical understanding, project management, customer-facing communication, and problem-solving skills . You will work closely with customers, Sales, Solutions Engineering, Product, Engineering, and Customer Success teams to translate business requirements into scalable technical implementations. Understand customer ",
-   "score": 0
-  },
-  {
-   "key": "lever:paytm:fcd36805-3d64-47dd-b72e-a7b96f9d794a",
-   "company": "Paytm",
-   "title": "Engineering Lead - DBA",
-   "location": "Noida, Uttar Pradesh",
-   "where": "india-office",
-   "url": "https://jobs.lever.co/paytm/fcd36805-3d64-47dd-b72e-a7b96f9d794a",
-   "postedAt": "2026-08-07",
-   "source": "lever:paytm",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "6–10 years",
-   "snippet": "About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology. This role combines hands-on database administration and optimization with strategic ownership of database reliability, automation, and cloud adoption. Ensure compliance & security standards—encryption, auditing, and regulatory requirements. Requir",
-   "score": 0
-  },
-  {
-   "key": "lever:paytm:7e33e30e-af1e-4f21-ae0c-b91881731bb7",
-   "company": "Paytm",
-   "title": "Forward Deployed Engineer",
-   "location": "Bangalore, Karnataka; Noida, Uttar Pradesh",
-   "where": "india-office",
-   "url": "https://jobs.lever.co/paytm/7e33e30e-af1e-4f21-ae0c-b91881731bb7",
-   "postedAt": "2026-10-23",
-   "source": "lever:paytm",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [
-    "go"
-   ],
-   "years": null,
-   "snippet": "About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology. Our Forward Deployed team works directly with clients to take Pi Agents from first POC to production, measured on the business outcomes it delivers. You build and ship Pi Agents solutions that move a client's business outcome, from POC to stable p",
-   "score": 0
   }
  ]
 }
