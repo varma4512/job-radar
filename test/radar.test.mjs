@@ -26,6 +26,9 @@ test('location classes', () => {
   assert.equal(c('London, UK'), null);
   assert.equal(c('Remote; India; United States'), 'remote-india');
   assert.equal(c('EMEA - Remote'), null);
+  assert.equal(c('Remote - Colombia'), null);
+  assert.equal(c('Remote job; Dubai; United Arab Emirates'), null);
+  assert.equal(c('Remote job'), 'remote-unclear');
 });
 
 test('title filter', () => {
@@ -63,6 +66,12 @@ test('boards need our stack, a fitting location and freshness', () => {
   assert.equal(evaluate({ ...job, text: 'Elixir and Phoenix' }, board, profile, now), null);
   assert.equal(evaluate({ ...job, location: 'USA' }, board, profile, now), null);
   assert.equal(evaluate({ ...job, postedAt: now - 30 * 86400000 }, board, profile, now), null);
+  const ats = { kind: 'ats', name: 'Y', ats: 'greenhouse', slug: 'y', tier: 'A' };
+  const india = { ...job, location: 'Remote - India' };
+  assert.ok(evaluate(india, ats, profile, now));
+  assert.equal(evaluate({ ...india, text: 'Node.js, 2+ years of experience' }, ats, profile, now), null, 'junior');
+  assert.equal(evaluate({ ...india, text: 'Go and Kafka. '.repeat(40) }, ats, profile, now), null, 'long description without our stack');
+  assert.ok(evaluate({ ...india, text: '' }, ats, profile, now), 'no description: keep');
 });
 
 test('end to end with fixtures: new, then nothing new, then closed', async () => {
