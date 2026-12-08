@@ -63,7 +63,11 @@ export function classifyLocation(locText = '', remoteFlag = false, profile = P) 
   if (global && remoteWord) return 'remote-global';
   if (india) return 'india-office';
   if (global) return 'remote-global';
-  if (remoteWord && !foreign) return 'remote-unclear';
+  if (remoteWord && !foreign) {
+    // "Remote" alone is unclear; "Remote - Colombia" or "Remote job; Dubai" names a place that is not India.
+    const rest = t.replace(/remote|work from home|wfh|distributed|job|jobs|100%|first|only|anywhere|[^a-z]+/g, ' ').trim();
+    return rest ? null : 'remote-unclear';
+  }
   return null; // foreign-only, or an office abroad
 }
 
@@ -219,12 +223,38 @@ const adapters = {
     }
     return out;
   },
+  async workday(c) {
+    // slug = "<tenant>/<wdN>/<site>", e.g. "postman/wd108/careers". List only (no descriptions).
+    const [tenant, wd, site] = c.slug.split('/');
+    const base = `https://${tenant}.${wd}.myworkdayjobs.com`;
+    const out = [];
+    for (let offset = 0; offset < 400; offset += 20) {
+      const d = await http(`${base}/wday/cxs/${tenant}/${site}/jobs`, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ appliedFacets: {}, limit: 20, offset, searchText: '' }),
+      });
+      for (const j of d.jobPostings || []) {
+        out.push({
+          id: j.externalPath, title: j.title, location: j.locationsText || '', remote: /remote/i.test(j.locationsText || ''),
+          url: `${base}/${site}${j.externalPath}`, postedAt: undefined, text: '',
+        });
+      }
+      if (!d.jobPostings || d.jobPostings.length < 20 || out.length >= (d.total || 0)) break;
+    }
+    return out;
+  },
   async keka(c) {
     const origin = `https://${c.slug}.keka.com`;
-    const shell = await http(`${origin}/careers`, { json: false });
-    const m = shell.match(/\/ats\/documents\/([0-9a-f-]{36})\/careerportal\//i);
-    if (!m) throw new Error('keka: careers page has no embedjobs identifier');
-    const d = await http(`${origin}/careers/api/embedjobs/default/active/${m[1].toLowerCase()}`);
+    let d;
+    try {
+      d = await http(`${origin}/careers/api/jobs/default/active`);
+    } catch {
+      const shell = await http(`${origin}/careers`, { json: false });
+      const m = shell.match(/\/ats\/documents\/([0-9a-f-]{36})\/careerportal\//i);
+      if (!m) throw new Error('keka: no job list endpoint and no embedjobs identifier');
+      d = await http(`${origin}/careers/api/embedjobs/default/active/${m[1].toLowerCase()}`);
+    }
     return (Array.isArray(d) ? d : []).map((j) => ({
       id: j.id,
       title: j.title,
@@ -301,6 +331,9 @@ export function evaluate(job, source, profile = P, now = Date.now()) {
   const where = classifyLocation(job.location, job.remote, profile);
   if (!where) return null;
   const sig = stackSignal(`${job.title}\n${job.text || ''}`, profile);
+  const minYears = sig.years ? Number(sig.years.match(/\d+/)[0]) : null;
+  if (minYears !== null && minYears < profile.minYears) return null;
+  if (source.kind === 'ats' && !sig.mine.length && (job.text || '').length > 300) return null;
   if (source.kind === 'board') {
     // Boards carry every remote job on earth: keep only fresh ones with our stack and India-eligible locations.
     if (!sig.mine.length) return null;
@@ -363,7 +396,13 @@ async function main() {
   // de-duplicate (same company + title + url can appear on several boards)
   const byKey = new Map();
   for (const j of matching) if (!byKey.has(j.key)) byKey.set(j.key, j);
-  const current = [...byKey.values()].sort((a, b) => b.score - a.score);
+  const byTitle = new Map();
+  for (const j of [...byKey.values()].sort((a, b) => b.score - a.score)) {
+    const k = `${j.company}|${j.title}`.toLowerCase();
+    if (!byTitle.has(k)) byTitle.set(k, j);
+    else if (!byTitle.get(k).location.includes(j.location)) byTitle.get(k).location += ` | ${j.location}`;
+  }
+  const current = [...byTitle.values()];
 
   const fresh = [];
   for (const j of current) {
