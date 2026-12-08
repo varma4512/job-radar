@@ -1,0 +1,30 @@
+{
+  "_note": "Filters for Bhavin Varma (Senior Node.js backend, ~8 yrs, Ahmedabad). Each list is joined into a case-insensitive regex. Loose on purpose: the Claude scan makes the final call.",
+  "title": {
+    "include": ["engineer", "developer", "\\bsde\\b", "\\bswe\\b", "programmer", "architect", "tech(nical)? lead", "member of technical staff", "\\bmts\\b"],
+    "exclude": [
+      "intern", "trainee", "graduate", "fresher", "junior", "\\bjr\\.?\\b",
+      "sales", "account (executive|manager)", "recruit", "marketing", "designer", "\\bdesign\\b",
+      "\\bqa\\b", "sdet", "\\btest", "quality", "support", "customer", "success",
+      "solutions? (engineer|architect|consultant)", "pre-?sales", "sales engineer",
+      "android", "\\bios\\b", "mobile", "react native", "front[- ]?end", "\\bui\\b",
+      "machine learning", "\\bml\\b", "data scien", "data engineer", "analyst", "\\bai researcher",
+      "devops", "\\bsre\\b", "site reliability", "network", "security (engineer|analyst)", "\\bsoc\\b",
+      "embedded", "firmware", "hardware", "silicon", "robotics", "autonomy",
+      "manager", "director", "\\bvp\\b", "vice president", "head of",
+      "salesforce", "\\bsap\\b", "servicenow", "unity", "game developer"
+    ],
+    "otherLanguages": ["java(?!script)", "golang", "\\bgo\\b(?!-)", "python", "ruby", "rails", "\\bphp\\b", "\\.net", "c#", "c\\+\\+", "scala", "kotlin", "rust", "elixir", "haskell", "clojure"]
+  },
+  "stack": {
+    "mine": ["node\\.?js", "\\bnode\\b", "typescript", "javascript", "nestjs", "express\\.?js", "\\bexpress\\b", "full[- ]?stack", "langchain", "langgraph"],
+    "other": ["java(?!script)", "golang", "\\bgo\\b(?!-)", "python", "ruby on rails", "\\bruby\\b", "\\bphp\\b", "\\.net", "\\bc#", "scala", "kotlin", "\\brust\\b", "elixir"]
+  },
+  "location": {
+    "home": ["ahmedabad", "gandhinagar", "gift city", "gujarat"],
+    "india": ["india", "\\bind\\b", "bengaluru", "bangalore", "hyderabad", "pune", "mumbai", "chennai", "gurugram", "gurgaon", "noida", "delhi", "kolkata", "kochi", "cochin", "jaipur", "indore", "coimbatore", "chandigarh", "trivandrum", "thiruvananthapuram"],
+    "global": ["anywhere", "worldwide", "world wide", "global", "\\bapac\\b", "\\bapj\\b", "asia", "\\bist\\b", "utc\\s*\\+\\s*5"],
+    "foreign": ["\\bus\\b", "\\busa\\b", "united states", "u\\.s\\.", "canada", "\\buk\\b", "united kingdom", "england", "london", "europe", "\\beu\\b", "emea", "latam", "latin america", "americas", "north america", "mexico", "brazil", "argentina", "germany", "france", "spain", "portugal", "poland", "netherlands", "ireland", "israel", "australia", "new zealand", "singapore", "philippines", "japan", "new york", "san francisco", "seattle", "austin", "toronto", "berlin", "paris", "amsterdam", "\\best\\b", "\\bpst\\b", "\\bcet\\b"]
+  },
+  "boardMaxAgeDays": 10
+}
