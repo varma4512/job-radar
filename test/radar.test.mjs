@@ -247,3 +247,10 @@ test('Kirtan title band and more foreign places', () => {
   assert.ok(titleNamesForeignPlace('Senior Software Engineer (Colombia)', profile));
   assert.ok(titleNamesForeignPlace('Senior Software Engineer (Chile)', kirtan));
 });
+
+test('companies.json: Deel left to the scan, Rocket.Chat allowed to be empty', async () => {
+  const c = JSON.parse(await readFile(path.join(ROOT, 'companies.json'), 'utf8'));
+  assert.ok(!c.companies.some((x) => x.name === 'Deel'));
+  assert.ok(c.notCovered.some((x) => x.name === 'Deel'));
+  assert.equal(c.companies.find((x) => x.name === 'Rocket.Chat').allowEmpty, true);
+});
