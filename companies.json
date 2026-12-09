@@ -1,13 +1,6 @@
 {
-  "_note": "One entry per board. ats: greenhouse | lever | ashby | workable | recruitee | smartrecruiters | keka | workday (slug tenant/wdN/site). tier: A = remote-India / Ahmedabad target, B = India product company (relocation), W = already on the tracker's watch list. A wrong slug shows up as an error in out/health.json; fix or remove it.",
+  "_note": "One entry per board. ats: greenhouse | lever | ashby | workable | recruitee | smartrecruiters | keka | workday (slug tenant/wdN/site). tier: A = remote-India / Ahmedabad target, B = India product company (relocation), W = already on the tracker's watch list. A wrong slug shows up as an error in out/health.json; fix or remove it. allowEmpty: true = a board with 0 jobs is expected (no warning). notCovered: companies with no public feed, left to the Claude scan.",
   "companies": [
-    {
-      "name": "Deel",
-      "ats": "ashby",
-      "slug": "Deel",
-      "tier": "A",
-      "why": "Node.js + Postgres backend, hiring remotely in India"
-    },
     {
       "name": "Wingify (VWO)",
       "ats": "keka",
@@ -237,7 +230,8 @@
       "ats": "greenhouse",
       "slug": "rocketchat",
       "tier": "W",
-      "why": "Watch list"
+      "why": "Watch list. Greenhouse board loads but had 0 open roles on 10 Dec 2026 (careers page lists none), so 0 jobs is not an error",
+      "allowEmpty": true
     },
     {
       "name": "Celigo",
@@ -423,6 +417,12 @@
     {
       "name": "Himalayas",
       "type": "himalayas"
+    }
+  ],
+  "notCovered": [
+    {
+      "name": "Deel",
+      "why": "Removed 10 Dec 2026: Deel now lists jobs only on deel.com/careers (its Ashby board is empty, no public feed). The Claude scan checks Deel through Companies to watch."
     }
   ]
 }

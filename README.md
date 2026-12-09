@@ -1,6 +1,6 @@
 # job-radar
 
-A small Node.js fetcher that runs on GitHub Actions 3 times a day, reads the
+A small Node.js fetcher that runs on GitHub Actions every 3 hours, reads the
 **live** public job feeds of ~60 companies plus 5 remote job boards **once**,
 then filters them separately for each person in `profiles/` (Bhavin and
 Kirtan), and writes only the **new** jobs to `out/<id>/new.json`. The
@@ -64,7 +64,7 @@ Local test: `npm test` (offline, uses fixtures). Try one company live:
   experience, 6 months either way).
 - Add a person: copy a profile to `profiles/<newid>.json` and change `id`.
   Their first run is a baseline (every match listed as new once).
-- Schedule: `.github/workflows/radar.yml` (runs 07:35, 13:35, 19:35 IST).
+- Schedule: `.github/workflows/radar.yml` (every 3 hours at :13 IST, starting 01:13).
 
 GitHub pauses scheduled workflows in a repo with no activity for 60 days; the
 commits this workflow makes keep it active, but check the Actions tab if

@@ -498,7 +498,7 @@ async function runProfile(profile, fetched, now, write) {
     if (jobs) {
       h.total = jobs.length;
       h.matched = matchedBySource[source.name] || 0;
-      if (!jobs.length) h.warning = 'loaded but has 0 jobs: check the slug, or the company may post elsewhere';
+      if (!jobs.length && !source.allowEmpty) h.warning = 'loaded but has 0 jobs: check the slug, or the company may post elsewhere';
     } else h.error = error;
     return h;
   }).sort((a, b) => Number(a.ok) - Number(b.ok) || Number(!a.warning) - Number(!b.warning) || a.name.localeCompare(b.name));
