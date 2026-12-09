@@ -2,14 +2,16 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtemp, writeFile, readFile, copyFile, mkdir } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { classifyLocation, titleFits, stackSignal, htmlToText, fixtureName, evaluate, _internal } from '../radar.mjs';
+import { classifyLocation, titleFits, stackSignal, htmlToText, fixtureName, evaluate, yearsAsked, residencyLimited, titleNamesForeignPlace, _internal } from '../radar.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
-const profile = JSON.parse(await readFile(path.join(ROOT, 'profile.json'), 'utf8'));
+const profile = JSON.parse(await readFile(path.join(ROOT, 'profiles/bhavin.json'), 'utf8'));
+const kirtan = JSON.parse(await readFile(path.join(ROOT, 'profiles/kirtan.json'), 'utf8'));
 _internal.setProfile(profile);
 
 test('location classes', () => {
@@ -74,15 +76,57 @@ test('boards need our stack, a fitting location and freshness', () => {
   assert.ok(evaluate({ ...india, text: '' }, ats, profile, now), 'no description: keep');
 });
 
+test('years asked: experience only, company history ignored', () => {
+  assert.deepEqual(yearsAsked('We need 5+ years of experience in Node.js'), { min: 5, max: null, text: '5+ years' });
+  assert.deepEqual(yearsAsked('3-5 years of hands-on backend work'), { min: 3, max: 5, text: '3-5 years' });
+  assert.equal(yearsAsked('For 60 years we have helped families. 7+ years of experience required.').min, 7);
+  assert.equal(yearsAsked('Founded 10 years ago in Austin.'), null);
+});
+
+test('Kirtan: SDE II band with 6 months either way', () => {
+  const now = Date.parse('2026-12-10T00:00:00Z'); // about 3.7 years since 04/2023
+  const ats = { kind: 'ats', name: 'Y', ats: 'greenhouse', slug: 'y', tier: 'A' };
+  const job = { id: 1, title: 'Software Engineer II - Backend', location: 'Remote - India', remote: true, url: 'u', text: '' };
+  const fits = (text, title = job.title) => !!evaluate({ ...job, title, text }, ats, kirtan, now);
+  assert.ok(fits('3+ years of experience with Node.js'));
+  assert.ok(fits('4+ years of experience with TypeScript and React'));
+  assert.ok(fits('2-4 years of experience building Node.js APIs'));
+  assert.ok(!fits('5+ years of experience with Node.js'), 'too senior');
+  assert.ok(!fits('1-3 years of experience with Node.js'), 'too junior');
+  assert.ok(fits('Build RAG pipelines and AI agents in TypeScript', 'AI Engineer'));
+  assert.ok(!fits('Node.js', 'Staff Software Engineer'));
+  assert.ok(!fits('Node.js', 'SDE 3 - Backend'));
+  assert.ok(!fits('Node.js', 'Tech Lead - Full Stack'));
+  assert.ok(fits('Node.js and React, 3+ years of experience', 'Full Stack Developer'));
+  assert.ok(!evaluate({ ...job, text: '3+ years of experience with Node.js' }, ats, profile, now), 'same role is too junior for Bhavin');
+});
+
+test('board posts limited to other countries are dropped', () => {
+  const now = Date.parse('2026-12-08T00:00:00Z');
+  const board = { kind: 'board', name: 'WWR', type: 'wwr' };
+  const job = { id: 1, title: 'Senior Backend Engineer', location: 'Anywhere in the World', remote: true, url: 'u', postedAt: now - 86400000, text: 'Node.js and Postgres. 6+ years of experience.' };
+  assert.ok(evaluate(job, board, profile, now));
+  assert.equal(evaluate({ ...job, title: 'Senior Software Engineer (Mexico)' }, board, profile, now), null);
+  assert.equal(evaluate({ ...job, title: 'Senior Software Developer, Agentic AI - Canada' }, board, profile, now), null);
+  assert.equal(evaluate({ ...job, text: job.text + ' Candidates must be based in the US.' }, board, profile, now), null);
+  assert.equal(evaluate({ ...job, text: job.text + ' You must be authorized to work in the United States.' }, board, profile, now), null);
+  assert.ok(residencyLimited('This is a US-only role'));
+  assert.ok(!residencyLimited('We hire anywhere, including India and the US.'));
+  assert.ok(!titleNamesForeignPlace('Senior Engineer (India / APAC)', profile));
+});
+
 test('end to end with fixtures: new, then nothing new, then closed', async () => {
   const dir = await mkdtemp(path.join(os.tmpdir(), 'radar-'));
   const fx = path.join(dir, 'fx');
   await mkdir(fx);
-  for (const f of ['radar.mjs', 'profile.json']) await copyFile(path.join(ROOT, f), path.join(dir, f));
+  await mkdir(path.join(dir, 'profiles'));
+  await copyFile(path.join(ROOT, 'radar.mjs'), path.join(dir, 'radar.mjs'));
+  for (const f of ['bhavin.json', 'kirtan.json']) await copyFile(path.join(ROOT, 'profiles', f), path.join(dir, 'profiles', f));
   await writeFile(path.join(dir, 'companies.json'), JSON.stringify({
     companies: [
       { name: 'Twilio', ats: 'greenhouse', slug: 'twilio', tier: 'A' },
       { name: 'Dream Sports', ats: 'lever', slug: 'dreamsports', tier: 'B' },
+      { name: 'Mid Co', ats: 'lever', slug: 'midco', tier: 'A' },
       { name: 'Deel', ats: 'ashby', slug: 'Deel', tier: 'A' },
       { name: 'Zenara', ats: 'workable', slug: 'zenara-health', tier: 'W' },
       { name: 'Tether', ats: 'recruitee', slug: 'tether', tier: 'A' },
@@ -105,6 +149,9 @@ test('end to end with fixtures: new, then nothing new, then closed', async () =>
   ] });
   await put('https://api.lever.co/v0/postings/dreamsports?mode=json', [
     { id: 'd1', text: 'SDE 3 - Full Stack Developer', categories: { location: 'Mumbai' }, workplaceType: 'onsite', hostedUrl: 'https://lv/d1', createdAt: Date.now(), descriptionPlain: '6+ years of Node.js/NestJS', lists: [] },
+  ]);
+  await put('https://api.lever.co/v0/postings/midco?mode=json', [
+    { id: 'm1', text: 'Software Engineer II (Node.js / React)', categories: { location: 'Remote - India' }, workplaceType: 'remote', hostedUrl: 'https://lv/m1', createdAt: Date.now(), descriptionPlain: '3-5 years of experience with Node.js, TypeScript and React. Build RAG features.', lists: [] },
   ]);
   await put('https://api.ashbyhq.com/posting-api/job-board/Deel?includeCompensation=true', { jobs: [
     { id: 'a1', title: 'Senior Backend Engineer (AI focus)', location: 'India', isRemote: true, workplaceType: 'Remote', jobUrl: 'https://ab/a1', publishedAt: recent, descriptionPlain: '8+ years backend. JavaScript, Node.js and PostgreSQL.', isListed: true },
@@ -130,10 +177,13 @@ test('end to end with fixtures: new, then nothing new, then closed', async () =>
   await put('https://himalayas.app/jobs/api?limit=100&offset=0', { jobs: [
     { title: 'Senior Full Stack Engineer', companyName: 'Delta', locationRestrictions: ['India'], pubDate: Math.floor(Date.now() / 1000) - 3600, applicationLink: 'https://hm/1', guid: 'hm1', description: 'TypeScript Node', categories: [] },
   ] });
+  await put('https://himalayas.app/jobs/api?limit=100&offset=1', { jobs: [] });
 
   const run = () => execFileSync('node', ['radar.mjs'], { cwd: dir, env: { ...process.env, RADAR_FIXTURES: fx } }).toString();
   run();
-  const first = JSON.parse(await readFile(path.join(dir, 'out/new.json'), 'utf8'));
+  const first = JSON.parse(await readFile(path.join(dir, 'out/bhavin/new.json'), 'utf8'));
+  const legacy = JSON.parse(await readFile(path.join(dir, 'out/new.json'), 'utf8'));
+  assert.equal(legacy.newCount, first.newCount, 'old out/ path still written for Bhavin');
   const titles = first.jobs.map((j) => `${j.company}|${j.title}`).sort();
   assert.deepEqual(titles, [
     'Acme|Senior Node.js Engineer',
@@ -148,21 +198,52 @@ test('end to end with fixtures: new, then nothing new, then closed', async () =>
     'Zenara|Senior Software Engineer, AI-Native',
   ]);
   assert.equal(first.baseline, true);
-  const health = JSON.parse(await readFile(path.join(dir, 'out/health.json'), 'utf8'));
+  const health = JSON.parse(await readFile(path.join(dir, 'out/bhavin/health.json'), 'utf8'));
   assert.equal(health.sources.filter((s) => !s.ok).map((s) => s.name).join(), 'Broken');
+  assert.equal(health.sources.find((s) => s.name === 'Dream Sports').warning, undefined);
+  const k1 = JSON.parse(await readFile(path.join(dir, 'out/kirtan/new.json'), 'utf8'));
+  const kt = k1.jobs.map((j) => `${j.company}|${j.title}`);
+  assert.ok(kt.includes('Mid Co|Software Engineer II (Node.js / React)'), 'mid-level full-stack role reaches Kirtan');
+  assert.ok(!kt.includes('Twilio|Staff, Software Engineer (L4)'), 'staff 8+ yrs role is not for Kirtan');
+  assert.ok(!kt.some((t) => t.startsWith('Dream Sports')), '6+ yrs SDE 3 is too senior for Kirtan');
+  assert.ok(!first.jobs.some((j) => j.company === 'Mid Co'), '3-5 yrs role is too junior for Bhavin');
+  assert.ok(existsSync(path.join(dir, 'state/kirtan/seen.json')) && existsSync(path.join(dir, 'state/bhavin/seen.json')));
   const deel = first.jobs.find((j) => j.company === 'Deel');
   assert.equal(deel.where, 'remote-india');
   assert.ok(deel.stack.includes('node.js'));
   assert.equal(first.jobs[0].where.startsWith('remote'), true, 'remote jobs rank first');
 
   run();
-  const second = JSON.parse(await readFile(path.join(dir, 'out/new.json'), 'utf8'));
+  const second = JSON.parse(await readFile(path.join(dir, 'out/bhavin/new.json'), 'utf8'));
   assert.equal(second.newCount, 0);
   assert.equal(second.baseline, false);
 
   // Twilio drops its job; the board itself still loads, so the job is closed.
   await put('https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true', { jobs: [] });
   run();
-  const closed = JSON.parse(await readFile(path.join(dir, 'out/closed.json'), 'utf8'));
+  const closed = JSON.parse(await readFile(path.join(dir, 'out/bhavin/closed.json'), 'utf8'));
   assert.deepEqual(closed.jobs.map((j) => j.title), ['Staff, Software Engineer (L4)']);
+  const h3 = JSON.parse(await readFile(path.join(dir, 'out/bhavin/health.json'), 'utf8'));
+  assert.match(h3.sources.find((s) => s.name === 'Twilio').warning, /0 jobs/);
+
+  // A board post that only ages past boardMaxAgeDays is not reported as closed.
+  const old = new Date(Date.now() - 40 * 86400000).toUTCString();
+  await put('https://weworkremotely.com/categories/remote-back-end-programming-jobs.rss',
+    `<rss><channel><item><title>Gamma: Senior TypeScript Backend Engineer</title><region>Anywhere in the World</region><link>https://wwr/1</link><guid>https://wwr/1</guid><pubDate>${old}</pubDate><description><![CDATA[<p>Node.js</p>]]></description></item></channel></rss>`);
+  run();
+  const closed4 = JSON.parse(await readFile(path.join(dir, 'out/bhavin/closed.json'), 'utf8'));
+  assert.equal(closed4.jobs.length, 0, 'aged-out board post is still on the board, so not closed');
+  assert.match(await readFile(path.join(dir, 'out/commit-message.txt'), 'utf8'), /bhavin: \d+ new.*kirtan: \d+ new/);
+});
+
+test('Kirtan title band and more foreign places', () => {
+  const k = (t) => titleFits(t, kirtan);
+  assert.ok(!k('SDE-III'));
+  assert.ok(!k('Software Development Engineer III (Backend)'));
+  assert.ok(!k('Software Engineer 3'));
+  assert.ok(k('Software Development Engineer 2, API'));
+  assert.ok(k('SDE II - Full Stack'));
+  assert.ok(k('Senior Software Engineer - Node.js'), 'senior titles still pass; years decide');
+  assert.ok(titleNamesForeignPlace('Senior Software Engineer (Colombia)', profile));
+  assert.ok(titleNamesForeignPlace('Senior Software Engineer (Chile)', kirtan));
 });
