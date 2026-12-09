@@ -2,8 +2,10 @@ name: job-radar
 
 on:
   schedule:
-    # 07:35, 13:35 and 19:35 IST, ~40 minutes before each Claude job scan (08:17, 14:17, 20:17 IST)
-    - cron: '5 2,8,14 * * *'
+    # Every 3 hours at :43 UTC (07:13, 10:13, 13:13, 16:13, 19:13, 22:13, 01:13, 04:13 IST).
+    # The 07:13, 13:13 and 19:13 IST runs land ~1 hour before each Claude job scan (08:17, 14:17,
+    # 20:17 IST), so a delayed or dropped GitHub run still leaves a fresh one before the scan.
+    - cron: '43 1-22/3 * * *'
   workflow_dispatch: {}
 
 permissions:
