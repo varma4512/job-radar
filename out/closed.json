@@ -1,91 +1,13 @@
 {
- "generatedAt": "2026-12-09T14:23:28.780Z",
+ "profile": "bhavin",
+ "name": "Bhavin Varma",
+ "generatedAt": "2026-12-09T20:00:33.188Z",
  "baseline": false,
  "sources": 62,
  "failedSources": 0,
- "matchingNow": 122,
- "newCount": 7,
- "closedCount": 8,
- "jobs": [
-  {
-   "key": "lever:gohighlevel:e748460e-6da2-48f5-b927-30caf0d1634d",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08T17:41:25.695Z",
-   "company": "HighLevel",
-   "title": "Senior Software Development Engineer (Social Planner- AI)",
-   "url": "https://jobs.lever.co/gohighlevel/e748460e-6da2-48f5-b927-30caf0d1634d",
-   "source": "lever:gohighlevel",
-   "closedOn": "2026-12-09"
-  },
-  {
-   "key": "greenhouse:codalinc:5396649008",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08T17:41:25.695Z",
-   "company": "Codal",
-   "title": "Tech Lead - Full Stack",
-   "url": "http://codal.jobs?gh_jid=5396649008",
-   "source": "greenhouse:codalinc",
-   "closedOn": "2026-12-09"
-  },
-  {
-   "key": "ashby:supabase:9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08T17:41:25.695Z",
-   "company": "Supabase",
-   "title": "Software Engineer - Storage",
-   "url": "https://jobs.ashbyhq.com/supabase/9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
-   "source": "ashby:supabase",
-   "closedOn": "2026-12-09"
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08T17:41:25.695Z",
-   "company": "Clover Health",
-   "title": "Senior Software Engineer, Interoperability",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (full-stack)",
-   "closedOn": "2026-12-09"
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08T17:41:25.695Z",
-   "company": "Airbnb",
-   "title": "Staff Software Engineer, Cloud Infrastructure",
-   "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (full-stack)",
-   "closedOn": "2026-12-09"
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/rubrik-job-board-services-engineering-leader-professional-services",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08T17:41:25.695Z",
-   "company": "Rubrik Job Board",
-   "title": "Services Engineering Leader, Professional Services",
-   "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-services-engineering-leader-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely (full-stack)",
-   "closedOn": "2026-12-09"
-  },
-  {
-   "key": "keka:wingify:123803",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08T17:41:25.695Z",
-   "company": "Wingify (VWO)",
-   "title": "Senior Software Engineer - Client Services",
-   "url": "https://wingify.keka.com/careers/jobdetails/123803",
-   "source": "keka:wingify",
-   "closedOn": "2026-12-09"
-  },
-  {
-   "key": "ashby:sarvam:d71ec2a3-3de6-4380-95f6-41cfc2bbdbf2",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-08T17:41:25.695Z",
-   "company": "Sarvam AI",
-   "title": "Staff Engineer, Systems Engineering",
-   "url": "https://jobs.ashbyhq.com/sarvam/d71ec2a3-3de6-4380-95f6-41cfc2bbdbf2",
-   "source": "ashby:sarvam",
-   "closedOn": "2026-12-09"
-  }
- ]
+ "emptySources": 2,
+ "matchingNow": 109,
+ "newCount": 6,
+ "closedCount": 0,
+ "jobs": []
 }

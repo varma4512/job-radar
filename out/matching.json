@@ -1,11 +1,14 @@
 {
- "generatedAt": "2026-12-09T14:23:28.780Z",
+ "profile": "bhavin",
+ "name": "Bhavin Varma",
+ "generatedAt": "2026-12-09T20:00:33.188Z",
  "baseline": false,
  "sources": 62,
  "failedSources": 0,
- "matchingNow": 122,
- "newCount": 7,
- "closedCount": 8,
+ "emptySources": 2,
+ "matchingNow": 109,
+ "newCount": 6,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "greenhouse:twilio:8007449",
@@ -31,28 +34,6 @@
    "score": 94
   },
   {
-   "key": "ashby:zapier:b942f43e-6684-47f5-8caf-36af4cbfa7e8",
-   "company": "Zapier",
-   "title": "Sr. Backend Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8",
-   "postedAt": "2026-12-02",
-   "source": "ashby:zapier",
-   "tier": "A",
-   "stack": [
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [
-    "go",
-    "python"
-   ],
-   "years": "8+ years",
-   "snippet": "- Location: Remote, anywhere in India - Hours: India time zone, with at least two days a week of overlap with US partners We're hiring a Senior Software Engineer to join our Platform Experience team. Platform Experience is part of ZIP (Zapier Internal Platforms), the group that builds the foundations everyone else at Zapier builds on: how services get created, tested, deployed, watched and fixed. Our team, a small one based in India, owns Zapier's Internal Developer Platform: the tools, templates and automations that 200+ Zapier engineers use every day to build, ship and run services. Do you w",
-   "score": 86
-  },
-  {
    "key": "greenhouse:twilio:7966928",
    "company": "Twilio",
    "title": "Tech Lead /Sr. Principal Engineer (L6)",
@@ -73,6 +54,28 @@
    ],
    "years": "12+ years",
    "snippet": "We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Also, while we are a remote-first company, you may be asked to report in person on an a",
+   "score": 86
+  },
+  {
+   "key": "ashby:zapier:b942f43e-6684-47f5-8caf-36af4cbfa7e8",
+   "company": "Zapier",
+   "title": "Sr. Backend Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8",
+   "postedAt": "2026-12-02",
+   "source": "ashby:zapier",
+   "tier": "A",
+   "stack": [
+    "typescript",
+    "node.js"
+   ],
+   "otherStack": [
+    "go",
+    "python"
+   ],
+   "years": "8+ years",
+   "snippet": "- Location: Remote, anywhere in India - Hours: India time zone, with at least two days a week of overlap with US partners We're hiring a Senior Software Engineer to join our Platform Experience team. Platform Experience is part of ZIP (Zapier Internal Platforms), the group that builds the foundations everyone else at Zapier builds on: how services get created, tested, deployed, watched and fixed. Our team, a small one based in India, owns Zapier's Internal Developer Platform: the tools, templates and automations that 200+ Zapier engineers use every day to build, ship and run services. Do you w",
    "score": 86
   },
   {
@@ -345,27 +348,27 @@
    "score": 79
   },
   {
-   "key": "greenhouse:coinbase:8325213",
-   "company": "Coinbase",
-   "title": "Senior Software Engineer - Data Platform",
-   "location": "Remote - India; Remote - India",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/aida-recruitment/jobs/middle-webui-engineer-react-node-ci-cd-_india",
+   "company": "AIDA Recruitment",
+   "title": "Middle WebUI Engineer (React+Node+CI/CD)_India",
+   "location": "India",
    "where": "remote-india",
-   "url": "https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213",
-   "postedAt": "2026-10-27",
-   "source": "greenhouse:coinbase",
-   "tier": "A",
+   "url": "https://himalayas.app/companies/aida-recruitment/jobs/middle-webui-engineer-react-node-ci-cd-_india?utm_source=api",
+   "postedAt": "2026-12-09",
+   "source": "Himalayas",
+   "tier": "board",
    "stack": [
-    "full stack"
+    "node",
+    "full-stack",
+    "node.js",
+    "javascript",
+    "typescript",
+    "nodejs"
    ],
-   "otherStack": [
-    "scala",
-    "python",
-    "go",
-    "java"
-   ],
-   "years": "5+ years",
-   "snippet": "Coinbase is a remote-first, but not remote-only company. The Data Platform team builds and operates systems that centralize all of Coinbase's internal and third-party data, so teams across the company can access, process, and transform it for analytics, machine learning, and end-user experiences. Required Skills and Experience: 5+ years of experience in software engineering, including senior-level ownership. Strong Python, Go, or Java backend development skills. Hands-on experience with data systems or data pipelines. #LI-REMOTE Pay Transparency Notice: The target annual base salary for this p",
-   "score": 78
+   "otherStack": [],
+   "years": "4+ years",
+   "snippet": "Front-End-Developer Web-UI-Engineering UI-Engineer React-Developer Frontend-Engineer Semi-Senior-Full-Stack-Engineer-(React-Node.Js) Full-Stack-Developer-React-Node.Js Full-Stack-Developer-(JavaScript-React-Node.Js) We are currently looking for a Middle WebUI Engineer (React + Node + CI/CD) in India for our client — a global IT consulting and digital services company specializing in software development, cloud solutions, data analytics, and AI. Requirements: Possessing 4+ years of experience by developing highly available enterprise web applications with state of the art Front End web technolo",
+   "score": 79
   },
   {
    "key": "recruitee:tether:2841880",
@@ -422,6 +425,29 @@
    "otherStack": [],
    "years": null,
    "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. About the job QV.AC is a general purpose AI assistant that runs locally on your devices. No cloud dependency, no data harvesting, and no one else's servers between you and your assistant. We're building the AI assistant people actually own. You lead the teams that build QV.AC's features and app experience on top of our local AI stack, each with its own lead. Product Partnership - Work alongside QV.AC's product managers to turn vision and roadmap into scoped, buildable work.- Push back when scope and realit",
+   "score": 78
+  },
+  {
+   "key": "greenhouse:coinbase:8325213",
+   "company": "Coinbase",
+   "title": "Senior Software Engineer - Data Platform",
+   "location": "Remote - India; Remote - India",
+   "where": "remote-india",
+   "url": "https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213",
+   "postedAt": "2026-10-27",
+   "source": "greenhouse:coinbase",
+   "tier": "A",
+   "stack": [
+    "full stack"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "go",
+    "java"
+   ],
+   "years": "5+ years",
+   "snippet": "Coinbase is a remote-first, but not remote-only company. The Data Platform team builds and operates systems that centralize all of Coinbase's internal and third-party data, so teams across the company can access, process, and transform it for analytics, machine learning, and end-user experiences. Required Skills and Experience: 5+ years of experience in software engineering, including senior-level ownership. Strong Python, Go, or Java backend development skills. Hands-on experience with data systems or data pipelines. #LI-REMOTE Pay Transparency Notice: The target annual base salary for this p",
    "score": 78
   },
   {
@@ -739,36 +765,9 @@
     "scala",
     "python"
    ],
-   "years": "7+ years",
+   "years": "7+ Years",
    "snippet": "We are a full-service consulting firm that was founded on the premise of delivering predictable outcomes and high-quality solutions to our clients. Our founders and team members have industry experience and have held senior positions in a wide variety of companies – from emerging startups to large Fortune 50 firms – and we have taken our combined experiences and developed a unique approach that is supported by the principles of deep expertise, integrity, transparency, and dependability. The Role: We’re seeking a skilled Lead Software Engineer to join our India-based engineering team. Experienc",
    "score": 71
-  },
-  {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans",
-   "company": "Upstart",
-   "title": "Senior Backend Software Engineer, Personal Loans",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-11-30",
-   "source": "We Work Remotely (back-end)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java",
-    "kotlin",
-    "go",
-    "ruby"
-   ],
-   "years": "6+ years",
-   "snippet": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Digital-first doesn’t mean distant. The Team: Unsecured Installments is one of Upstart's core lending products, helping borrowers access credit through a seamless, digitally native experience. The team owns critical parts of the borrower journey across offer generation, pricing, underwriting, funding, and borrower experience, while working closely with the broader lending platform that powers Upstart at scale. Recent ",
-   "score": 69
   },
   {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer",
@@ -810,7 +809,7 @@
     "full-stack"
    ],
    "otherStack": [],
-   "years": "60 years",
+   "years": null,
    "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve the authentication of the right user. Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. With the product now in cu",
    "score": 69
   },
@@ -905,54 +904,6 @@
    ],
    "years": null,
    "snippet": "Headquarters: Remote - USA Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. We are looking for a senior software engineer to make Counterpart Health's existing customer-facing platform agentic. You will work with engineers, data scientists, and healthcare professionals, with ownership across data pipelines, backend services, model behavior, and the user experience. You bring senior software engineering experience and can write, test, debug, and operate the application code behind an AI feature. Python and TypeScript ",
-   "score": 69
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada",
-   "company": "Clover Health",
-   "title": "Senior Software Developer, Agentic AI - Canada",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-11-30",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "typescript",
-    "javascript",
-    "langgraph",
-    "full-stack"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "Headquarters: Remote - Canada Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. We are looking for a senior software developer to make Counterpart Health's existing customer-facing platform agentic. You will work with engineers, data scientists, and healthcare professionals, with ownership across data pipelines, backend services, model behavior, and the user experience. You bring senior software engineering experience and can write, test, debug, and operate the application code behind an AI feature. Python and TypeScr",
-   "score": 69
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer",
-   "company": "BeyondTrust",
-   "title": "Sr Software Development Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-11-29",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full stack",
-    "typescript",
-    "full-stack"
-   ],
-   "otherStack": [
-    ".net",
-    "python",
-    "scala",
-    "c#"
-   ],
-   "years": null,
-   "snippet": "Headquarters: Remote Canada | Remote Unites States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. You will own how NHI Governance connects to the systems it governs — Microsoft Entra ID, AWS IAM, and vault and PAM platforms including BeyondTrust Password Safe — end to end: the integration code and workflow activities, the least-privilege permissions customers grant us, the setup experience that explains them, the screens that expose them, and the real test environments that prove it ",
    "score": 69
   },
   {
@@ -1128,156 +1079,6 @@
    "score": 66
   },
   {
-   "key": "greenhouse:fingerprint:6211375004",
-   "company": "Fingerprint",
-   "title": "Strategic Implementation Engineer - US",
-   "location": "Remote; Remote",
-   "where": "remote-unclear",
-   "url": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6211375004",
-   "postedAt": "2026-09-29",
-   "source": "greenhouse:fingerprint",
-   "tier": "A",
-   "stack": [
-    "javascript",
-    "node.js"
-   ],
-   "otherStack": [
-    "go",
-    "python",
-    "php",
-    "c#",
-    "java"
-   ],
-   "years": "10+ years",
-   "snippet": "Fingerprint is a globally dispersed, 100% remote company. We were named on the 2026 Forbes Best Startup Employers list and ranked #803 on the 2026 Inc. 5000 list of America’s fastest-growing private companies. We have raised $77M and are backed by Craft Ventures ( Tesla, Facebook, Airbnb ), Nexus Venture Partners ( Postman , Apollo.io, MinIO , Druva) and Uncorrelated Ventures ( Redis, Rollbar, Gradle ). Location Preference: Remote anywhere in the US About The Role: We are seeking an experienced and dynamic Strategic Implementation Engineer to join our Customer Success team. Customer Onboarding",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico",
-   "company": "Sezzle",
-   "title": "Senior Software Engineer (Mexico)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (back-end)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "golang",
-    "go",
-    "java",
-    "python"
-   ],
-   "years": "8+ years",
-   "snippet": "Headquarters: Mexico, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development ",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia",
-   "company": "Sezzle",
-   "title": "Senior Software Engineer (Colombia)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-colombia?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-12-08",
-   "source": "We Work Remotely (back-end)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "golang",
-    "go",
-    "java",
-    "python"
-   ],
-   "years": "8+ years",
-   "snippet": "Headquarters: Colombia, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior developmen",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile",
-   "company": "Sezzle",
-   "title": "Senior Software Engineer (Chile)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-chile?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-12-08",
-   "source": "We Work Remotely (back-end)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "golang",
-    "go",
-    "java",
-    "python"
-   ],
-   "years": "8+ years",
-   "snippet": "Headquarters: Chile, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development r",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil",
-   "company": "Sezzle",
-   "title": "Senior Software Engineer (Brazil)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-brazil?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-12-07",
-   "source": "We Work Remotely (back-end)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "golang",
-    "go",
-    "java",
-    "python"
-   ],
-   "years": "8+ years",
-   "snippet": "Headquarters: Brazil, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development ",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina",
-   "company": "Sezzle",
-   "title": "Senior Software Engineer (Argentina)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-argentina?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-12-07",
-   "source": "We Work Remotely (back-end)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "golang",
-    "go",
-    "java",
-    "python"
-   ],
-   "years": "8+ years",
-   "snippet": "Headquarters: Argentina, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior developme",
-   "score": 61
-  },
-  {
    "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
@@ -1302,25 +1103,6 @@
    "score": 61
   },
   {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads",
-   "company": "Pinterest",
-   "title": "Sr Software Engineer, EPD Ads",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-12-04",
-   "source": "We Work Remotely (back-end)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": "4 years",
-   "snippet": "Headquarters: San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI. We are l",
-   "score": 61
-  },
-  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability",
    "company": "Clover Health",
    "title": "Senior Software Developer, Interoperability",
@@ -1340,25 +1122,6 @@
    ],
    "years": "5+ years",
    "snippet": "Headquarters: Remote - Canada Clover is reinventing health insurance by working to keep people healthier. We value diversity — in backgrounds and in experiences. You will work with other developers, data scientists, and healthcare professionals and build tools to improve the health of real people. You should get in touch if: You have hands-on experience building production software with FHIR and HL7. You have been a Software developer for 5+ years and have experience in Python, Javascript, or Go. You have experience writing SQL queries in Postgres, MySQL, BigQuery, Snowflake, or other database",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences",
-   "company": "Mercury",
-   "title": "Software Engineer - AI Experiences",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [],
-   "years": "60 years",
-   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve authentication of the right user. Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. With the product now in custom",
    "score": 61
   },
   {
@@ -1593,7 +1356,7 @@
     "python",
     "go"
    ],
-   "years": "5+ years",
+   "years": null,
    "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Have 5+ years across infrastructure engineering, SRE, platform, or capacity engineering, ideally at SaaS or cloud infrastructure scale - Have production software engineering experience — you've owned and operated a service, not just a notebook. Comfortable in modern languages like TypeScript, Python, and Go - Have experience with Infrastructure as Code (Pulumi or Terraform) - Fully Remote Once a year, the entire company gathers in a new city for a week of connection, collabo",
    "score": 58
   },
@@ -1641,24 +1404,24 @@
    "score": 58
   },
   {
-   "key": "greenhouse:wikimedia:8432041",
-   "company": "Wikimedia",
-   "title": "Senior Software Engineer (Security)",
-   "location": "Remote",
-   "where": "remote-unclear",
-   "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8432041",
-   "postedAt": "2026-12-02",
-   "source": "greenhouse:wikimedia",
-   "tier": "A",
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1",
+   "company": "Tailscale",
+   "title": "Security Software Engineer",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-09",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
    "stack": [
-    "javascript"
+    "full-stack"
    ],
    "otherStack": [
-    "scala",
-    "php"
+    "go",
+    "scala"
    ],
-   "years": "5+ years",
-   "snippet": "You are a seasoned software engineer with experience building security features in large-scale systems. As a top 10 website, we must meet stringent performance standards while addressing new security challenges such as supporting modern authentication technologies, detecting and preventing platform abuse from bots, and planning and rolling out improvements to our security architecture by defending against emerging threats. Must be available for team meetings and synchronous collaboration from 15:00 UTC and 21:00 UTC. You are responsible for: Delivery and enablement - Consistently leads the tea",
+   "years": null,
+   "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. iOS, Android, web, Windows, macOS, Linux) ",
    "score": 53
   },
   {
@@ -1677,7 +1440,7 @@
    "otherStack": [
     "go"
    ],
-   "years": "5+ years",
+   "years": null,
    "snippet": "Headquarters: Remote-Friendly, United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. You don't need experience with them; we'll get you up to speed quickly. You're a strong generalist who picks up whatever the problem needs, across disciplines. What we're looking for 5+ years of manufacturing or process engineering on complex electromechanical or electronics hardware, such as vehicles, aerospace, consumer electronics or robotics, at a contract manufacturer or in-house. A track record that speaks for itself matters more than years. A s",
    "score": 53
   },
@@ -1700,6 +1463,29 @@
    ],
    "years": null,
    "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. You will work as part of the Product Growt",
+   "score": 53
+  },
+  {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering",
+   "company": "Twilio",
+   "title": "Architect, Software Engineering",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-08",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "java",
+    "go"
+   ],
+   "years": "15+ years",
+   "snippet": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experienc",
    "score": 53
   },
   {
@@ -1738,44 +1524,6 @@
    ],
    "years": null,
    "snippet": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. You will own your scope end to end: from raw requirements all the way through to large-scale production systems that satisfy legal invariants and unlock new possibilities. Key responsibilities Build and operate dedicated cloud infrastructure, storage, and data pipelines for specialized workloads that can't run on general-purpose systems Design architectures with excellent security, privacy, reli",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform",
-   "company": "Pinterest",
-   "title": "Sr. Staff Software Engineer, Notifications & Growth Platform",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-05",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "10+ years",
-   "snippet": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI. What you’ll do: Shape the technical vision and",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform",
-   "company": "Pinterest",
-   "title": "Sr. Staff Software Engineer, Data Product Platform",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-05",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [],
-   "years": "12+ years",
-   "snippet": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI. Set the strategic direction for world-class da",
    "score": 53
   },
   {
@@ -1835,42 +1583,6 @@
    "score": 53
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals",
-   "company": "Reddit",
-   "title": "Full-Stack Software Engineer, Signals",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-03",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Headquarters: Remote - United States Reddit is a community of communities. You’ll own features across the UI, APIs, data aggregation, and backend services and focus on helping advertisers understand how to integrate with Reddit Signals as well as understand whether an integration is working and how to fix it when something goes wrong. Responsibilities: Own Events Manager roadmap and features from requirements and design through implementation, launch, and production support. Build accessible, maintainable web experiences for conversion tracking setup, event activity, event testing, and trouble",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago",
-   "company": "Stripe",
-   "title": "Integration Engineer (Chicago)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-03",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [],
-   "years": "4 years",
-   "snippet": "Headquarters: Chicago, US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. What you’ll do Responsibilities Collaborate with Sales, Solution Architecture and Implementation teams to drive client engagement, customer wins, and revenue on behalf of the Professional Services team Plan and execute integration engineering end-to-end, from high-level architecture down to code Think on your feet and comfortable talking about technical concepts, and explaining how Stripe works, both from a product feature and API architecture perspective Educate our users and",
-   "score": 53
-  },
-  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer",
    "company": "BeyondTrust",
    "title": "Sr Software Engineer",
@@ -1888,26 +1600,6 @@
    ],
    "years": null,
    "snippet": "Headquarters: Remote United Kingdom BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. What You’ll Do Design, build, and maintain a highly performant and resilient customer-facing client solution Contribute to the design of systems and provide technical leadership for projects with increasing complexity Review functional and technical requirements to identify gaps, and limitations, propose simplifications and communicate ideas effectively with cross-functional teams Bridge the gap betwee",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform",
-   "company": "Maven Clinic",
-   "title": "Staff Software Engineer, Identity Platform",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-01",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "8 years",
-   "snippet": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Founded in 2014 by CEO Kate Ry",
    "score": 53
   },
   {
@@ -1950,28 +1642,8 @@
    "otherStack": [
     "rust"
    ],
-   "years": "8+ years",
+   "years": null,
    "snippet": "Headquarters: Remote Canada | Remote United States Diversity. What You’ll Do Design, build, and own our kernel-mode enforcement drivers: file-system, process and thread creation, handle operations, and registry access. Partner with the Linux and macOS enforcement engineers and the policy-backend team on the shared plane: policy semantics, cross-stack conformance, event schema, the common Rust agent. Read requirements to find gaps and risks, propose simplifications, and explain tradeoffs to technical and non-technical stakeholders. What You’ll Bring This is a Windows specialist role, so the dep",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada",
-   "company": "Clover Health",
-   "title": "Senior Software Developer - Canada",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-11-30",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "5+ years",
-   "snippet": "Headquarters: Remote - Canada This posting is for an existing vacancy. At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions. Understand the business context behind what you build — why it matters, who it serves, and how it connects to outcomes. Exercise agency: make informed technical and product decisions on y",
    "score": 53
   },
   {
@@ -2018,24 +1690,25 @@
    "score": 53
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai",
-   "company": "Customer.io",
-   "title": "Staff Software Engineer, Product/AI",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/customer-io-staff-software-engineer-product-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-11-29",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
+   "key": "ashby:SigNoz:19c0a105-ac7d-445c-bc31-0af3294c694d",
+   "company": "SigNoz",
+   "title": "Growth Engineer, Open Source",
+   "location": "India; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/SigNoz/19c0a105-ac7d-445c-bc31-0af3294c694d",
+   "postedAt": "2026-11-28",
+   "source": "ashby:SigNoz",
+   "tier": "A",
    "stack": [
-    "full-stack"
+    "typescript"
    ],
    "otherStack": [
-    "go"
+    "go",
+    "python"
    ],
    "years": null,
-   "snippet": "Headquarters: Americas Remote Hi, I'm Paul, VP of Engineering at Customer.io . We're looking for a staff product engineer — not a generalist who happens to touch frontend and backend, but someone who thinks like a product owner and ships like an engineer. Given the choice, you ship the thing that changes their experience, not the thing that's merely elegant. Participate in an on-call rotation as required, supporting the systems the team builds. What we're looking for A track record of leading complex work across teams or systems and delivering meaningful customer, business, or engineering outc",
-   "score": 53
+   "snippet": "WHY THIS ROLE EXISTS We are looking for an engineer who loves distribution, not a marketer. DISTRIBUTION - Ship and maintain one-click templates and marketplace listings: PaaS platforms (Coolify, Railway, Render), cloud marketplaces (AWS, GCP, Azure, DigitalOcean, Hetzner) and Artifact Hub. - Make SigNoz the default observability backend in other projects' examples: OpenTelemetry demos, framework and LLM-framework docs, docker-compose starters. - 3 to 7 years as a software, DevOps or developer relations engineer at a product company. - You are hands-on with Docker, Kubernetes and Helm, and you",
+   "score": 43
   },
   {
    "key": "greenhouse:celigo:8119133",
@@ -2240,6 +1913,29 @@
    "score": 31
   },
   {
+   "key": "ashby:sarvam:86ae80f8-b7eb-43a4-afde-fef58e77e23e",
+   "company": "Sarvam AI",
+   "title": "Software Development Engineer 2",
+   "location": "Delhi; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e",
+   "postedAt": "2026-12-08",
+   "source": "ashby:sarvam",
+   "tier": "B",
+   "stack": [
+    "full-stack",
+    "langchain"
+   ],
+   "otherStack": [
+    "python",
+    "go",
+    "rust"
+   ],
+   "years": null,
+   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. Backend Engineers on this team are builders, not maintainers. You will design and implement the core system infrastructure that powers Sarvam's 'atoms': MCP servers, on-prem deployment tooling, document ingestion pipelines, agentic backends, and A",
+   "score": 31
+  },
+  {
    "key": "ashby:sarvam:fcb15601-6440-41f7-aa79-b9992057a4b2",
    "company": "Sarvam AI",
    "title": "Platform Engineer, AI Infrastructure",
@@ -2434,7 +2130,7 @@
     "java",
     "python"
    ],
-   "years": "50 years",
+   "years": "5–7 years",
    "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • 5–7 years of experience in",
    "score": 23
   },
@@ -2454,7 +2150,7 @@
    "otherStack": [
     "scala"
    ],
-   "years": "50 years",
+   "years": "8–10 years",
    "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • Participates in the defini",
    "score": 23
   },
@@ -2476,6 +2172,27 @@
    ],
    "years": null,
    "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. We are hiring Backend Engineers for our API team, responsible for exposing and managing a family of ML models — ASR, TTS, LLM, Vision, and more — over high-performance APIs. • Architect low-latency, fault-tolerant, and secure backend systems for r",
+   "score": 23
+  },
+  {
+   "key": "ashby:sarvam:87d5a5af-ea7d-4b94-a0fa-81dc64e54907",
+   "company": "Sarvam AI",
+   "title": "Strategic Deployment Engineer",
+   "location": "Delhi; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/sarvam/87d5a5af-ea7d-4b94-a0fa-81dc64e54907",
+   "postedAt": "2026-04-17",
+   "source": "ashby:sarvam",
+   "tier": "B",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": null,
+   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. You will operate with autonomy and carry real accountability: for the system, for the relationship, and for outcomes. • Drive client-side adoption through documentation, training, and operational handover where required • 3–6 years in software or ",
    "score": 23
   },
   {
@@ -2534,7 +2251,7 @@
     "node"
    ],
    "otherStack": [],
-   "years": "5+ years",
+   "years": null,
    "snippet": "Sarvam serves multiple model families - small and large LLMs, Mixture-of-Experts, streaming Indic ASR, and multimodal - across a multi-node, multi-tenant fleet on H100 / H200 / B200. - 5+ years in ML systems, with 2+ years authoring production CUDA kernels. - Communication kernels - NCCL / NVSHMEM authoring, custom collectives, expert-parallel dispatch (DeepEP-style), AFD bipartite comms (StepMesh-style), KV transfer (DualPath / Mooncake). Strongly desired; dedicated comms-specialist headcount is expected later. - tcgen05, TMA, CTA-cluster launch and distributed shared memory, async pipelining",
    "score": 23
   },
@@ -2552,7 +2269,7 @@
     "node"
    ],
    "otherStack": [],
-   "years": "5+ years",
+   "years": null,
    "snippet": "Sarvam serves multiple model families - small and large LLMs, Mixture-of-Experts, Indic ASR & TTS, streaming models and multimodal models - across a multi-node, multi-tenant fleet of Hoppers and Blackwells. You will own Sarvam's production serving path for large distributed models end to end. You should be source-level fluent in at least one of SGLang, vLLM, NVIDIA Dynamo, or TensorRT-LLM - able to read and modify it where stock behavior does not fit our workloads - and you should operate and extend a distributed-serving stack at depth: disaggregated prefill-decode across nodes, distributed KV",
    "score": 23
   },

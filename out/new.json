@@ -1,163 +1,146 @@
 {
- "generatedAt": "2026-12-09T14:23:28.780Z",
+ "profile": "bhavin",
+ "name": "Bhavin Varma",
+ "generatedAt": "2026-12-09T20:00:33.188Z",
  "baseline": false,
  "sources": 62,
  "failedSources": 0,
- "matchingNow": 122,
- "newCount": 7,
- "closedCount": 8,
+ "emptySources": 2,
+ "matchingNow": 109,
+ "newCount": 6,
+ "closedCount": 0,
  "jobs": [
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer",
-   "company": "Tebra",
-   "title": "AI Senior Forward Deployed Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/aida-recruitment/jobs/middle-webui-engineer-react-node-ci-cd-_india",
+   "company": "AIDA Recruitment",
+   "title": "Middle WebUI Engineer (React+Node+CI/CD)_India",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/aida-recruitment/jobs/middle-webui-engineer-react-node-ci-cd-_india?utm_source=api",
    "postedAt": "2026-12-09",
-   "source": "We Work Remotely (full-stack)",
+   "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "typescript",
+    "node",
+    "full-stack",
     "node.js",
-    "express",
-    "full-stack"
-   ],
-   "otherStack": [
-    "python",
-    "scala"
-   ],
-   "years": "7+ years",
-   "snippet": "Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse. Ask why the work exists, then decide whether the right answer is an AI agent, traditional automation, a process change, or eliminating the process. Redesign how the work gets done end to end rather than automating the existing steps, and recommend against building when the case isn't there. Your Professional Qualifications 7+ years of software engineering experien",
-   "score": 69
-  },
-  {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico",
-   "company": "Sezzle",
-   "title": "Senior Software Engineer (Mexico)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (back-end)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "golang",
-    "go",
-    "java",
-    "python"
-   ],
-   "years": "8+ years",
-   "snippet": "Headquarters: Mexico, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development ",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability",
-   "company": "Clover Health",
-   "title": "Senior Software Developer, Interoperability",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
     "javascript",
-    "full-stack"
-   ],
-   "otherStack": [
-    "python",
-    "go"
-   ],
-   "years": "5+ years",
-   "snippet": "Headquarters: Remote - Canada Clover is reinventing health insurance by working to keep people healthier. We value diversity — in backgrounds and in experiences. You will work with other developers, data scientists, and healthcare professionals and build tools to improve the health of real people. You should get in touch if: You have hands-on experience building production software with FHIR and HL7. You have been a Software developer for 5+ years and have experience in Python, Javascript, or Go. You have experience writing SQL queries in Postgres, MySQL, BigQuery, Snowflake, or other database",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences",
-   "company": "Mercury",
-   "title": "Software Engineer - AI Experiences",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
+    "typescript",
+    "nodejs"
    ],
    "otherStack": [],
-   "years": "60 years",
-   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve authentication of the right user. Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. With the product now in custom",
-   "score": 61
+   "years": "4+ years",
+   "snippet": "Front-End-Developer Web-UI-Engineering UI-Engineer React-Developer Frontend-Engineer Semi-Senior-Full-Stack-Engineer-(React-Node.Js) Full-Stack-Developer-React-Node.Js Full-Stack-Developer-(JavaScript-React-Node.Js) We are currently looking for a Middle WebUI Engineer (React + Node + CI/CD) in India for our client — a global IT consulting and digital services company specializing in software development, cloud solutions, data analytics, and AI. Requirements: Possessing 4+ years of experience by developing highly available enterprise web applications with state of the art Front End web technolo",
+   "score": 79
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury",
-   "company": "Mercury",
-   "title": "Senior Software Engineer - Treasury",
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1",
+   "company": "Tailscale",
+   "title": "Security Software Engineer",
    "location": "Anywhere in the World",
    "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-09",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "go",
+    "scala"
+   ],
+   "years": null,
+   "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. iOS, Android, web, Windows, macOS, Linux) ",
+   "score": 53
+  },
+  {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering",
+   "company": "Twilio",
+   "title": "Architect, Software Engineering",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
    "postedAt": "2026-12-08",
    "source": "We Work Remotely (full-stack)",
    "tier": "board",
    "stack": [
-    "full-stack",
-    "full stack"
-   ],
-   "otherStack": [
-    "go"
-   ],
-   "years": "5+ years",
-   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In Renaissance Florence, wealthy merchants faced a dilemma: where could they safely store their gold without it sitting idle. This groundbreaking approach allowed depositors to earn tangible returns on their wealth, offering a sophisticated alternative to traditional, static storage. Mercury brings that same spirit to building an exceptional banking* experience for all. Treasury is a team of full-stack engineers that are building the end to end onboarding, portfolio recommendation, dashboard, ",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer",
-   "company": "Anthropic",
-   "title": "Manufacturing Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
     "full-stack"
    ],
    "otherStack": [
+    "scala",
+    "python",
+    "java",
     "go"
    ],
-   "years": "5+ years",
-   "snippet": "Headquarters: Remote-Friendly, United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. You don't need experience with them; we'll get you up to speed quickly. You're a strong generalist who picks up whatever the problem needs, across disciplines. What we're looking for 5+ years of manufacturing or process engineering on complex electromechanical or electronics hardware, such as vehicles, aerospace, consumer electronics or robotics, at a contract manufacturer or in-house. A track record that speaks for itself matters more than years. A s",
+   "years": "15+ years",
+   "snippet": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experienc",
    "score": 53
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer",
-   "company": "Tailscale",
-   "title": "Product Growth Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
+   "key": "ashby:SigNoz:19c0a105-ac7d-445c-bc31-0af3294c694d",
+   "company": "SigNoz",
+   "title": "Growth Engineer, Open Source",
+   "location": "India; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/SigNoz/19c0a105-ac7d-445c-bc31-0af3294c694d",
+   "postedAt": "2026-11-28",
+   "source": "ashby:SigNoz",
+   "tier": "A",
    "stack": [
-    "full-stack"
+    "typescript"
    ],
    "otherStack": [
-    "golang",
-    "scala"
+    "go",
+    "python"
    ],
    "years": null,
-   "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. You will work as part of the Product Growt",
-   "score": 53
+   "snippet": "WHY THIS ROLE EXISTS We are looking for an engineer who loves distribution, not a marketer. DISTRIBUTION - Ship and maintain one-click templates and marketplace listings: PaaS platforms (Coolify, Railway, Render), cloud marketplaces (AWS, GCP, Azure, DigitalOcean, Hetzner) and Artifact Hub. - Make SigNoz the default observability backend in other projects' examples: OpenTelemetry demos, framework and LLM-framework docs, docker-compose starters. - 3 to 7 years as a software, DevOps or developer relations engineer at a product company. - You are hands-on with Docker, Kubernetes and Helm, and you",
+   "score": 43
+  },
+  {
+   "key": "ashby:sarvam:86ae80f8-b7eb-43a4-afde-fef58e77e23e",
+   "company": "Sarvam AI",
+   "title": "Software Development Engineer 2",
+   "location": "Delhi; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e",
+   "postedAt": "2026-12-08",
+   "source": "ashby:sarvam",
+   "tier": "B",
+   "stack": [
+    "full-stack",
+    "langchain"
+   ],
+   "otherStack": [
+    "python",
+    "go",
+    "rust"
+   ],
+   "years": null,
+   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. Backend Engineers on this team are builders, not maintainers. You will design and implement the core system infrastructure that powers Sarvam's 'atoms': MCP servers, on-prem deployment tooling, document ingestion pipelines, agentic backends, and A",
+   "score": 31
+  },
+  {
+   "key": "ashby:sarvam:87d5a5af-ea7d-4b94-a0fa-81dc64e54907",
+   "company": "Sarvam AI",
+   "title": "Strategic Deployment Engineer",
+   "location": "Delhi; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/sarvam/87d5a5af-ea7d-4b94-a0fa-81dc64e54907",
+   "postedAt": "2026-04-17",
+   "source": "ashby:sarvam",
+   "tier": "B",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": null,
+   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. You will operate with autonomy and carry real accountability: for the system, for the relationship, and for outcomes. • Drive client-side adoption through documentation, training, and operational handover where required • 3–6 years in software or ",
+   "score": 23
   }
  ]
 }
