@@ -477,10 +477,14 @@ async function runProfile(profile, fetched, now, write) {
   }
   // A job is closed only when its board loaded fine and the job is no longer on it at all
   // (not when it merely stopped matching, e.g. a board post older than boardMaxAgeDays).
-  const okSources = new Map(fetched.filter((f) => f.jobs).map((f) => [sourceId(f.source), f.rawKeys]));
+  // Only complete company feeds (ATS) can say a job is closed. Boards are read in part (newest
+  // few hundred, an RSS window), so a job that slips past that window is not closed.
+  const okSources = new Map(fetched.filter((f) => f.jobs && f.source.kind === 'ats').map((f) => [sourceId(f.source), f.rawKeys]));
+  const boardsOk = new Set(fetched.filter((f) => f.jobs && f.source.kind === 'board').map((f) => sourceId(f.source)));
   const closed = [];
   for (const [key, v] of Object.entries(seen)) {
     const raw = okSources.get(v.source);
+    if (!raw && boardsOk.has(v.source) && current.some((j) => j.key === key)) v.lastSeen = runAt;
     if (raw) {
       if (raw.has(key)) {
         v.lastSeen = runAt;
