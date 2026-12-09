@@ -233,6 +233,12 @@ test('end to end with fixtures: new, then nothing new, then closed', async () =>
   run();
   const closed4 = JSON.parse(await readFile(path.join(dir, 'out/bhavin/closed.json'), 'utf8'));
   assert.equal(closed4.jobs.length, 0, 'aged-out board post is still on the board, so not closed');
+
+  // A board post that drops out of the feed entirely is not reported closed either (boards are read in part).
+  await put('https://weworkremotely.com/categories/remote-back-end-programming-jobs.rss', '<rss><channel></channel></rss>');
+  run();
+  const closed5 = JSON.parse(await readFile(path.join(dir, 'out/bhavin/closed.json'), 'utf8'));
+  assert.equal(closed5.jobs.length, 0, 'board jobs never count as closed');
   assert.match(await readFile(path.join(dir, 'out/commit-message.txt'), 'utf8'), /bhavin: \d+ new.*kirtan: \d+ new/);
 });
 
