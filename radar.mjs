@@ -1,17 +1,21 @@
 #!/usr/bin/env node
 // job-radar: reads public ATS job feeds and remote job boards, keeps the jobs
-// that fit the profile in profile.json, and writes only the NEW ones to
-// out/new.json for the Claude job scan to judge. Zero dependencies (Node 20+).
+// that fit each person's profile in profiles/, and writes only the NEW ones to
+// out/<profile>/new.json for the Claude job scan to judge. Zero dependencies (Node 20+).
 //
 //   node radar.mjs                 normal run (updates state/ and out/)
 //   node radar.mjs --dry-run       fetch and print, write nothing
 //   node radar.mjs --only "Deel"   one company or board (with --dry-run to test a slug)
+//   node radar.mjs --profile kirtan  one person's profile only (profiles/<id>.json)
+//
+// Every board is fetched once per run; each profile in profiles/ then judges the same
+// jobs and gets its own out/<id>/ files and state/<id>/seen.json memory.
 //
 // Endpoints are the vendors' documented public job-board APIs (no login, no
 // scraping of pages that forbid it). Keka endpoints follow career-ops
 // (MIT, github.com/santifer/career-ops, providers/keka.mjs).
 
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -20,6 +24,7 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
 const DRY = args.includes('--dry-run');
 const ONLY = args.includes('--only') ? args[args.indexOf('--only') + 1]?.toLowerCase() : null;
+const PROFILE_ONLY = args.includes('--profile') ? args[args.indexOf('--profile') + 1]?.toLowerCase() : null;
 const UA = 'job-radar/1.0 (personal job search; github actions)';
 const DAY = 86_400_000;
 
@@ -80,12 +85,58 @@ export function titleFits(title = '', profile = P) {
   return true;
 }
 
+// Years of experience asked: the first "N years" / "N-M years" / "N+ yrs" that reads as an
+// experience requirement (company history like "60 years of lending" is skipped).
+export function yearsAsked(text = '') {
+  const re = /(\d{1,2})(?:\.\d)?\s*\+?\s*(?:(?:-|–|to)\s*(\d{1,2})(?:\.\d)?\s*\+?\s*)?(?:years?|yrs?)\b/gi;
+  for (const m of String(text).matchAll(re)) {
+    const min = Number(m[1]);
+    const max = m[2] ? Number(m[2]) : null;
+    if (min > 20 || (max !== null && (max > 25 || max < min))) continue;
+    const around = text.slice(Math.max(0, m.index - 80), m.index + m[0].length + 80).toLowerCase();
+    if (!/experience|\bexp\b|hands[- ]on|professional|industry|working|of (backend|software|full|engineering|development)|building|developing/.test(around)) continue;
+    return { min, max, text: m[0].trim() };
+  }
+  return null;
+}
+
 export function stackSignal(text = '', profile = P) {
   const t = text.toLowerCase();
   const mine = [...new Set((t.match(new RegExp(profile.stack.mine.join('|'), 'gi')) || []).map((s) => s.toLowerCase()))];
   const other = [...new Set((t.match(new RegExp(profile.stack.other.join('|'), 'gi')) || []).map((s) => s.toLowerCase().trim()))];
-  const years = (t.match(/(\d{1,2})\s*\+?\s*(?:-|to|–)?\s*(?:\d{1,2}\s*)?\+?\s*years?/i) || [])[0];
-  return { mine, other, years: years || null };
+  const y = yearsAsked(text);
+  return { mine, other, years: y ? y.text : null, yearsMin: y ? y.min : null, yearsMax: y ? y.max : null };
+}
+
+export const experienceYears = (since, now = Date.now()) => (now - Date.parse(since)) / (365.25 * DAY);
+
+// Does the experience the post asks for suit this person?
+export function yearsFit(sig, profile = P, now = Date.now()) {
+  const y = profile.years || {};
+  if (sig.yearsMin === null) return true;
+  if (y.floor !== undefined && sig.yearsMin < y.floor) return false;
+  if (y.experienceSince) {
+    const mine = experienceYears(y.experienceSince, now);
+    const tol = y.toleranceYears ?? 0.5;
+    if (sig.yearsMin > mine + tol) return false;
+    if (sig.yearsMax !== null && sig.yearsMax < mine - tol) return false;
+  }
+  return true;
+}
+
+// A post that says the hire must live in another country, even though its board said "Anywhere".
+const RESIDENCY = new RegExp([
+  String.raw`\b(must|need to|needs to|required to|should|have to)\s+(be\s+)?(currently\s+)?(based|located|living|reside|residing|resident)\s+(in|within)\s+(the\s+)?(us|u\.s\.|usa|united states|canada|uk|united kingdom|europe|the eu|eu|latam|latin america|north america|the americas|americas|brazil|mexico|colombia|argentina)\b`,
+  String.raw`\b(us|u\.s\.|usa|canada|uk)[- ](based|only)\b`,
+  String.raw`\bauthori[sz]ed to work in the (us|u\.s\.|united states|uk|united kingdom|canada)\b`,
+  String.raw`\b(open|available) (only )?to (candidates|applicants) (in|from) (the\s+)?(us|u\.s\.|usa|united states|canada|uk|europe|latam|americas)\b`,
+].join('|'), 'i');
+export const residencyLimited = (text = '') => RESIDENCY.test(text);
+
+// "Senior Software Engineer (Mexico)" or "... - Canada": the title names a country that is not India.
+export function titleNamesForeignPlace(title = '', profile = P) {
+  const t = ` ${title.toLowerCase()} `;
+  return rx(profile.location.foreign).test(t) && !rx(profile.location.india).test(t) && !rx(profile.location.home).test(t) && !rx(profile.location.global).test(t);
 }
 
 // A short extract the scan can judge without opening the page.
@@ -296,9 +347,11 @@ const boards = {
     });
   },
   async himalayas() {
+    // The API returns at most 20 jobs a page whatever limit asks, so page by what came back.
     const out = [];
-    for (let offset = 0; offset < 300; offset += 100) {
+    for (let offset = 0, page = 0; offset < 300 && page < 20; page++) {
       const d = await http(`https://himalayas.app/jobs/api?limit=100&offset=${offset}`);
+      const got = (d.jobs || []).length;
       for (const j of d.jobs || []) {
         const restr = j.locationRestrictions || [];
         out.push({
@@ -307,7 +360,8 @@ const boards = {
           url: j.applicationLink || j.guid, postedAt: toMs(j.pubDate), text: `${(j.categories || []).join(' ')} ${htmlToText(j.description)}`,
         });
       }
-      if (!d.jobs || d.jobs.length < 100) break;
+      if (!got) break;
+      offset += got;
     }
     return out;
   },
@@ -326,13 +380,17 @@ async function pool(items, n, fn) {
   return results;
 }
 
+export const keyOf = (source, job) => `${source.ats || source.type}:${source.slug || source.name}:${job.id}`;
+export const sourceId = (source) => (source.kind === 'board' ? source.name : `${source.ats}:${source.slug}`);
+
 export function evaluate(job, source, profile = P, now = Date.now()) {
   if (!titleFits(job.title, profile)) return null;
+  if (titleNamesForeignPlace(job.title, profile)) return null;
   const where = classifyLocation(job.location, job.remote, profile);
   if (!where) return null;
   const sig = stackSignal(`${job.title}\n${job.text || ''}`, profile);
-  const minYears = sig.years ? Number(sig.years.match(/\d+/)[0]) : null;
-  if (minYears !== null && minYears < profile.minYears) return null;
+  if (!yearsFit(sig, profile, now)) return null;
+  if ((where === 'remote-global' || where === 'remote-unclear') && residencyLimited(job.text || '')) return null;
   if (source.kind === 'ats' && !sig.mine.length && (job.text || '').length > 300) return null;
   if (source.kind === 'board') {
     // Boards carry every remote job on earth: keep only fresh ones with our stack and India-eligible locations.
@@ -345,14 +403,14 @@ export function evaluate(job, source, profile = P, now = Date.now()) {
   score += Math.min(sig.mine.length, 3) * 8;
   if (sig.other.length && !sig.mine.length) score -= 15;
   return {
-    key: `${source.ats || source.type}:${source.slug || source.name}:${job.id}`,
+    key: keyOf(source, job),
     company: job.company || source.name,
     title: job.title,
     location: job.location || '(not stated)',
     where,
     url: job.url,
     postedAt: job.postedAt ? new Date(job.postedAt).toISOString().slice(0, 10) : null,
-    source: source.kind === 'board' ? source.name : `${source.ats}:${source.slug}`,
+    source: sourceId(source),
     tier: source.tier || 'board',
     stack: sig.mine,
     otherStack: sig.other,
@@ -362,38 +420,44 @@ export function evaluate(job, source, profile = P, now = Date.now()) {
   };
 }
 
-async function main() {
-  P = JSON.parse(await readFile(path.join(ROOT, 'profile.json'), 'utf8'));
-  const cfg = JSON.parse(await readFile(path.join(ROOT, 'companies.json'), 'utf8'));
-  const sources = [
-    ...cfg.companies.map((c) => ({ ...c, kind: 'ats' })),
-    ...cfg.boards.map((b) => ({ ...b, kind: 'board' })),
-  ].filter((s) => !ONLY || s.name.toLowerCase().includes(ONLY) || (s.slug || '').toLowerCase() === ONLY);
+async function readJson(f, fallback) {
+  return existsSync(f) ? JSON.parse(await readFile(f, 'utf8')) : fallback;
+}
 
-  const statePath = path.join(ROOT, 'state', 'seen.json');
-  const seen = existsSync(statePath) ? JSON.parse(await readFile(statePath, 'utf8')) : {};
-  const baseline = Object.keys(seen).length === 0;
-  const now = Date.now();
+export async function loadProfiles(root = ROOT) {
+  const dir = path.join(root, 'profiles');
+  const files = (await readdir(dir)).filter((f) => f.endsWith('.json')).sort();
+  const list = [];
+  for (const f of files) {
+    const p = JSON.parse(await readFile(path.join(dir, f), 'utf8'));
+    p.id = p.id || f.replace(/\.json$/, '');
+    if (!PROFILE_ONLY || p.id === PROFILE_ONLY) list.push(p);
+  }
+  if (!list.length) throw new Error('no profiles found in profiles/');
+  return list;
+}
+
+// One person's pass over the jobs fetched this run.
+async function runProfile(profile, fetched, now, write) {
   const today = new Date(now).toISOString().slice(0, 10);
   const runAt = new Date(now).toISOString();
+  const statePath = path.join(ROOT, 'state', profile.id, 'seen.json');
+  const legacyState = path.join(ROOT, 'state', 'seen.json');
+  let seen = await readJson(statePath, null);
+  if (!seen && profile.legacyOutput) seen = await readJson(legacyState, null); // first run after the split keeps the old memory
+  seen = seen || {};
+  const baseline = Object.keys(seen).length === 0;
 
-  const health = [];
   const matching = [];
-  const okSources = new Set();
-  await pool(sources, 6, async (s) => {
-    const t0 = Date.now();
-    try {
-      const jobs = s.kind === 'ats' ? await adapters[s.ats](s) : await boards[s.type](s);
-      const kept = jobs.map((j) => evaluate(j, s, P, now)).filter(Boolean);
-      matching.push(...kept);
-      okSources.add(s.kind === 'board' ? s.name : `${s.ats}:${s.slug}`);
-      health.push({ name: s.name, source: s.ats || s.type, ok: true, total: jobs.length, matched: kept.length, ms: Date.now() - t0 });
-    } catch (e) {
-      health.push({ name: s.name, source: s.ats || s.type, ok: false, error: String(e.message || e).slice(0, 200), ms: Date.now() - t0 });
-    }
-  });
+  const matchedBySource = {};
+  for (const { source, jobs } of fetched) {
+    if (!jobs) continue;
+    const kept = jobs.map((j) => evaluate(j, source, profile, now)).filter(Boolean);
+    matchedBySource[source.name] = kept.length;
+    matching.push(...kept);
+  }
 
-  // de-duplicate (same company + title + url can appear on several boards)
+  // de-duplicate (same company + title can appear on several boards)
   const byKey = new Map();
   for (const j of matching) if (!byKey.has(j.key)) byKey.set(j.key, j);
   const byTitle = new Map();
@@ -402,59 +466,112 @@ async function main() {
     if (!byTitle.has(k)) byTitle.set(k, j);
     else if (!byTitle.get(k).location.includes(j.location)) byTitle.get(k).location += ` | ${j.location}`;
   }
-  const current = [...byTitle.values()];
+  const current = [...byTitle.values()].sort((a, b) => b.score - a.score);
 
   const fresh = [];
   for (const j of current) {
     if (!seen[j.key]) {
       seen[j.key] = { firstSeen: today, lastSeen: runAt, company: j.company, title: j.title, url: j.url, source: j.source };
       fresh.push(j);
-    } else {
-      seen[j.key].lastSeen = runAt;
-      delete seen[j.key].closedOn;
     }
   }
-  // A job is closed when its source loaded fine but the job is gone.
+  // A job is closed only when its board loaded fine and the job is no longer on it at all
+  // (not when it merely stopped matching, e.g. a board post older than boardMaxAgeDays).
+  const okSources = new Map(fetched.filter((f) => f.jobs).map((f) => [sourceId(f.source), f.rawKeys]));
   const closed = [];
   for (const [key, v] of Object.entries(seen)) {
-    if (v.lastSeen !== runAt && okSources.has(v.source) && !v.closedOn) {
-      v.closedOn = today;
-      closed.push({ key, ...v });
+    const raw = okSources.get(v.source);
+    if (raw) {
+      if (raw.has(key)) {
+        v.lastSeen = runAt;
+        delete v.closedOn;
+      } else if (!v.closedOn) {
+        v.closedOn = today;
+        closed.push({ key, ...v });
+      }
     }
     if (now - Date.parse(v.lastSeen) > 60 * DAY) delete seen[key];
   }
 
-  health.sort((a, b) => Number(a.ok) - Number(b.ok) || a.name.localeCompare(b.name));
+  const health = fetched.map(({ source, jobs, error, ms }) => {
+    const h = { name: source.name, source: source.ats || source.type, ok: !!jobs, ms };
+    if (jobs) {
+      h.total = jobs.length;
+      h.matched = matchedBySource[source.name] || 0;
+      if (!jobs.length) h.warning = 'loaded but has 0 jobs: check the slug, or the company may post elsewhere';
+    } else h.error = error;
+    return h;
+  }).sort((a, b) => Number(a.ok) - Number(b.ok) || Number(!a.warning) - Number(!b.warning) || a.name.localeCompare(b.name));
   const failed = health.filter((h) => !h.ok);
-  const meta = { generatedAt: new Date(now).toISOString(), baseline, sources: health.length, failedSources: failed.length, matchingNow: current.length, newCount: fresh.length, closedCount: closed.length };
+  const empty = health.filter((h) => h.warning);
+  const meta = {
+    profile: profile.id, name: profile.name, generatedAt: runAt, baseline, sources: health.length,
+    failedSources: failed.length, emptySources: empty.length, matchingNow: current.length, newCount: fresh.length, closedCount: closed.length,
+  };
 
   const md = [
-    `# Job radar: ${meta.generatedAt}`,
+    `# Job radar for ${profile.name || profile.id}: ${meta.generatedAt}`,
     baseline ? '\n**First run (baseline):** every matching job is listed as new.\n' : '',
-    `New: ${fresh.length} · Matching now: ${current.length} · Closed since last run: ${closed.length} · Sources failing: ${failed.length}/${health.length}`,
+    `New: ${fresh.length} · Matching now: ${current.length} · Closed since last run: ${closed.length} · Sources failing: ${failed.length}/${health.length} · Loaded but empty: ${empty.length}`,
     '',
-    '| Score | Company | Role | Where | Stack | Posted | Link |',
-    '|---|---|---|---|---|---|---|',
-    ...fresh.map((j) => `| ${j.score} | ${j.company} | ${j.title.replace(/\|/g, '/')} | ${j.where} | ${j.stack.join(', ') || '-'} | ${j.postedAt || '-'} | [open](${j.url}) |`),
+    '| Score | Company | Role | Where | Stack | Years | Posted | Link |',
+    '|---|---|---|---|---|---|---|---|',
+    ...fresh.map((j) => `| ${j.score} | ${j.company} | ${j.title.replace(/\|/g, '/')} | ${j.where} | ${j.stack.join(', ') || '-'} | ${j.years || '-'} | ${j.postedAt || '-'} | [open](${j.url}) |`),
     '',
     failed.length ? '## Failing sources\n' + failed.map((f) => `- ${f.name} (${f.source}): ${f.error}`).join('\n') : '',
+    empty.length ? '\n## Loaded but empty (check the slug)\n' + empty.map((f) => `- ${f.name} (${f.source})`).join('\n') : '',
   ].join('\n');
 
-  if (DRY) {
+  if (!write) {
     console.log(md);
-    console.log(JSON.stringify(health, null, 1));
-    return;
+    return meta;
   }
-  await mkdir(path.join(ROOT, 'out'), { recursive: true });
-  await mkdir(path.join(ROOT, 'state'), { recursive: true });
-  const w = (f, d) => writeFile(path.join(ROOT, f), typeof d === 'string' ? d : JSON.stringify(d, null, 1) + '\n');
-  await w('out/new.json', { ...meta, jobs: fresh });
-  await w('out/matching.json', { ...meta, jobs: current });
-  await w('out/closed.json', { ...meta, jobs: closed });
-  await w('out/health.json', { ...meta, sources: health });
-  await w('out/summary.md', md + '\n');
-  await w('state/seen.json', seen);
+  const outDirs = [path.join(ROOT, 'out', profile.id)];
+  if (profile.legacyOutput) outDirs.push(path.join(ROOT, 'out')); // old path, kept until every reader uses out/<id>/
+  for (const dir of outDirs) {
+    await mkdir(dir, { recursive: true });
+    const w = (f, d) => writeFile(path.join(dir, f), typeof d === 'string' ? d : JSON.stringify(d, null, 1) + '\n');
+    await w('new.json', { ...meta, jobs: fresh });
+    await w('matching.json', { ...meta, jobs: current });
+    await w('closed.json', { ...meta, jobs: closed });
+    await w('health.json', { ...meta, sources: health });
+    await w('summary.md', md + '\n');
+  }
+  await mkdir(path.dirname(statePath), { recursive: true });
+  await writeFile(statePath, JSON.stringify(seen, null, 1) + '\n');
   console.log(md);
+  return meta;
+}
+
+async function main() {
+  const profiles = await loadProfiles();
+  P = profiles[0];
+  const cfg = JSON.parse(await readFile(path.join(ROOT, 'companies.json'), 'utf8'));
+  const sources = [
+    ...cfg.companies.map((c) => ({ ...c, kind: 'ats' })),
+    ...cfg.boards.map((b) => ({ ...b, kind: 'board' })),
+  ].filter((s) => !ONLY || s.name.toLowerCase().includes(ONLY) || (s.slug || '').toLowerCase() === ONLY);
+
+  // Fetch every board once; each profile then judges the same jobs.
+  const fetched = await pool(sources, 6, async (source) => {
+    const t0 = Date.now();
+    try {
+      const jobs = source.kind === 'ats' ? await adapters[source.ats](source) : await boards[source.type](source);
+      return { source, jobs, rawKeys: new Set(jobs.map((j) => keyOf(source, j))), ms: Date.now() - t0 };
+    } catch (e) {
+      return { source, jobs: null, error: String(e.message || e).slice(0, 200), ms: Date.now() - t0 };
+    }
+  });
+
+  const now = Date.now();
+  const metas = [];
+  for (const p of profiles) {
+    P = p;
+    metas.push(await runProfile(p, fetched, now, !DRY));
+  }
+  const commitMsg = metas.map((m) => `${m.profile}: ${m.newCount} new, ${m.matchingNow} matching`).join('; ')
+    + `; ${metas[0].failedSources} failing, ${metas[0].emptySources} empty`;
+  if (!DRY) await writeFile(path.join(ROOT, 'out', 'commit-message.txt'), `radar: ${commitMsg}\n`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
