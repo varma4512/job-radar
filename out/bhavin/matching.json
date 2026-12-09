@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-09T20:00:33.188Z",
+ "generatedAt": "2026-12-09T20:16:02.398Z",
  "baseline": false,
- "sources": 62,
+ "sources": 61,
  "failedSources": 0,
- "emptySources": 2,
- "matchingNow": 109,
- "newCount": 6,
- "closedCount": 0,
+ "emptySources": 0,
+ "matchingNow": 108,
+ "newCount": 0,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "greenhouse:twilio:8007449",
@@ -345,29 +345,6 @@
    ],
    "years": "8+ years",
    "snippet": "Cin7 India is proud of our culture and has been officially recognised with Great Place to Work® Certification™. We're looking for a highly experienced full stack Senior Software Engineer who works AI-natively and can help push Cin7's engineering practices forward. This role is primarily focused on .NET development across different types of projects, including applications built with .NET Framework, .NET, and ASP.NET MVC, with frontend technologies, including JavaScript, HTML, and CSS. This position requires that you reside in Ahmedabad or Pune, India. What you'll do:: Collaborate with cross-fu",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/aida-recruitment/jobs/middle-webui-engineer-react-node-ci-cd-_india",
-   "company": "AIDA Recruitment",
-   "title": "Middle WebUI Engineer (React+Node+CI/CD)_India",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/aida-recruitment/jobs/middle-webui-engineer-react-node-ci-cd-_india?utm_source=api",
-   "postedAt": "2026-12-09",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "node",
-    "full-stack",
-    "node.js",
-    "javascript",
-    "typescript",
-    "nodejs"
-   ],
-   "otherStack": [],
-   "years": "4+ years",
-   "snippet": "Front-End-Developer Web-UI-Engineering UI-Engineer React-Developer Frontend-Engineer Semi-Senior-Full-Stack-Engineer-(React-Node.Js) Full-Stack-Developer-React-Node.Js Full-Stack-Developer-(JavaScript-React-Node.Js) We are currently looking for a Middle WebUI Engineer (React + Node + CI/CD) in India for our client — a global IT consulting and digital services company specializing in software development, cloud solutions, data analytics, and AI. Requirements: Possessing 4+ years of experience by developing highly available enterprise web applications with state of the art Front End web technolo",
    "score": 79
   },
   {

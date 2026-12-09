@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-09T20:00:33.188Z",
- "baseline": true,
- "sources": 62,
+ "generatedAt": "2026-12-09T20:16:02.398Z",
+ "baseline": false,
+ "sources": 61,
  "failedSources": 0,
- "emptySources": 2,
- "matchingNow": 66,
- "newCount": 66,
- "closedCount": 0,
+ "emptySources": 0,
+ "matchingNow": 64,
+ "newCount": 0,
+ "closedCount": 2,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -326,30 +326,6 @@
    ],
    "years": "2–4 years",
    "snippet": "Cin7 India is proud of our culture and has been officially recognised with Great Place to Work® Certification™. This role focuses on .NET development across .NET Framework, .NET, and ASP.NET MVC applications, with frontend work using JavaScript, HTML, and CSS. This position requires that you reside in Ahmedabad or Pune, India. Use AI coding assistants and agentic tools such as GitHub Copilot, Claude Code, or Cursor as part of your daily workflow for code generation, debugging, test writing, and code review, while maintaining full ownership of the code you ship. Collaborate with product manager",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/aida-recruitment/jobs/middle-webui-engineer-react-node-ci-cd-_india",
-   "company": "AIDA Recruitment",
-   "title": "Middle WebUI Engineer (React+Node+CI/CD)_India",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/aida-recruitment/jobs/middle-webui-engineer-react-node-ci-cd-_india?utm_source=api",
-   "postedAt": "2026-12-09",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "react",
-    "node",
-    "full-stack",
-    "node.js",
-    "javascript",
-    "typescript",
-    "nodejs"
-   ],
-   "otherStack": [],
-   "years": "4+ years",
-   "snippet": "Front-End-Developer Web-UI-Engineering UI-Engineer React-Developer Frontend-Engineer Semi-Senior-Full-Stack-Engineer-(React-Node.Js) Full-Stack-Developer-React-Node.Js Full-Stack-Developer-(JavaScript-React-Node.Js) We are currently looking for a Middle WebUI Engineer (React + Node + CI/CD) in India for our client — a global IT consulting and digital services company specializing in software development, cloud solutions, data analytics, and AI. Requirements: Possessing 4+ years of experience by developing highly available enterprise web applications with state of the art Front End web technolo",
    "score": 79
   },
   {
@@ -780,27 +756,6 @@
    "years": null,
    "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Have experience working with remote teams and Open Source communities. - Have a passion and experience for correct systems that work, and have the experience in the tools to make that happen: Deterministic Simulation Testing, formal verification methods, fuzz and differential testing, etc. - Have experience deploying, operating and debugging large scale software systems in production in cloud environments such as AWS & Kubernetes - Have experience improving the observability",
    "score": 66
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/aida-recruitment/jobs/icims-integrations-developer-_india",
-   "company": "AIDA Recruitment",
-   "title": "iCIMS Integrations Developer _India",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/aida-recruitment/jobs/icims-integrations-developer-_india?utm_source=api",
-   "postedAt": "2026-12-09",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "python",
-    "java"
-   ],
-   "years": "2+ years",
-   "snippet": "ICIMS-Specialist Integration-Developer HRIS-Developer ATS-Developer Talent-Acquisition-Developer Integrations-Developer HCM-Integration-Developer HRIS-Integration-Developer Software-Integrations-Developer We are looking for a skilled iCIMS Developer with 2+ years of hands-on experience in developing and customizing iCIMS solutions for our client project. Key Responsibilities: Design, develop, and implement custom solutions within the iCIMS platform to meet business requirements. Customize workflows, forms, and templates within iCIMS to optimize user experience. Collaborate with stakeholders, i",
-   "score": 63
   },
   {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech",
