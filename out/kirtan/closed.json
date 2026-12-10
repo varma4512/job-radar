@@ -1,34 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-09T20:16:02.398Z",
+ "generatedAt": "2026-12-10T10:50:35.009Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 64,
- "newCount": 0,
- "closedCount": 2,
- "jobs": [
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/aida-recruitment/jobs/middle-webui-engineer-react-node-ci-cd-_india",
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09T20:00:33.188Z",
-   "company": "AIDA Recruitment",
-   "title": "Middle WebUI Engineer (React+Node+CI/CD)_India",
-   "url": "https://himalayas.app/companies/aida-recruitment/jobs/middle-webui-engineer-react-node-ci-cd-_india?utm_source=api",
-   "source": "Himalayas",
-   "closedOn": "2026-12-09"
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/aida-recruitment/jobs/icims-integrations-developer-_india",
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09T20:00:33.188Z",
-   "company": "AIDA Recruitment",
-   "title": "iCIMS Integrations Developer _India",
-   "url": "https://himalayas.app/companies/aida-recruitment/jobs/icims-integrations-developer-_india?utm_source=api",
-   "source": "Himalayas",
-   "closedOn": "2026-12-09"
-  }
- ]
+ "matchingNow": 66,
+ "newCount": 2,
+ "closedCount": 0,
+ "jobs": []
 }

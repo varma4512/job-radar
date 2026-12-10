@@ -1,13 +1,56 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-09T20:16:02.398Z",
+ "generatedAt": "2026-12-10T10:50:35.009Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 64,
- "newCount": 0,
- "closedCount": 2,
- "jobs": []
+ "matchingNow": 66,
+ "newCount": 2,
+ "closedCount": 0,
+ "jobs": [
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/marrina-decisions/jobs/remote-india-ai-engineer-saas-platform",
+   "company": "Marrina Decisions",
+   "title": "REMOTE (INDIA):   AI Engineer- SaaS Platform",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/marrina-decisions/jobs/remote-india-ai-engineer-saas-platform?utm_source=api",
+   "postedAt": "2026-12-10",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "llm",
+    "llms"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": "3–5 years",
+   "snippet": "AI-Engineer Machine-Learning-Engineer Python-Backend-Engineer Role Overview We are looking for an AI Engineer to maintain and enhance the AI-driven backbone of the Sootra platform. Collaborate with backend/frontend teams to keep microservice architecture aligned and maintainable. Required Skills Programming: Strong in Python, with experience in production-grade codebases. Architecture: Experience designing and maintaining microservice architectures. APIs: Strong experience with REST API design (auth, rate limiting, documentation). Cloud: AWS/GCP experience preferred (deployment, monitoring, sc",
+   "score": 71
+  },
+  {
+   "key": "ashby:supabase:b75ba81e-54cc-4393-a575-bc41776b0113",
+   "company": "Supabase",
+   "title": "Software Engineer - Spark (APAC)",
+   "location": "Remote, APAC",
+   "where": "remote-global",
+   "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
+   "postedAt": "2026-12-10",
+   "source": "ashby:supabase",
+   "tier": "W",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "rust",
+    "go"
+   ],
+   "years": null,
+   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. It exists because AI builders and platform partners need a database they can give to every prototype without the cost or the wait: sub-second provisioning, a footprint small enough to run inside a sandbox, and an upgrade path to full Supabase when an app graduates to production. - Own the developer experience end to end: the CLI, local tooling, and docs - Have substantial backend or full-stack experience with strong fluency in Rust, have shipped production Rust, and have built",
+   "score": 58
+  }
+ ]
 }

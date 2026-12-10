@@ -1,24 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-09T20:16:02.398Z",
+ "generatedAt": "2026-12-10T10:50:35.009Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 108,
- "newCount": 0,
- "closedCount": 1,
- "jobs": [
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/aida-recruitment/jobs/middle-webui-engineer-react-node-ci-cd-_india",
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09T20:00:33.188Z",
-   "company": "AIDA Recruitment",
-   "title": "Middle WebUI Engineer (React+Node+CI/CD)_India",
-   "url": "https://himalayas.app/companies/aida-recruitment/jobs/middle-webui-engineer-react-node-ci-cd-_india?utm_source=api",
-   "source": "Himalayas",
-   "closedOn": "2026-12-09"
-  }
- ]
+ "matchingNow": 107,
+ "newCount": 3,
+ "closedCount": 0,
+ "jobs": []
 }

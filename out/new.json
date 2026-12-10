@@ -1,13 +1,83 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-09T20:16:02.398Z",
+ "generatedAt": "2026-12-10T10:50:35.009Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 108,
- "newCount": 0,
- "closedCount": 1,
- "jobs": []
+ "matchingNow": 107,
+ "newCount": 3,
+ "closedCount": 0,
+ "jobs": [
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/nerdy/jobs/principal-software-engineer",
+   "company": "Nerdy",
+   "title": "Principal Software Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/nerdy/jobs/principal-software-engineer?utm_source=api",
+   "postedAt": "2026-12-10",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "typescript"
+   ],
+   "otherStack": [
+    "python",
+    "java",
+    "go",
+    "scala"
+   ],
+   "years": "10+ years",
+   "snippet": "We recruit the kind of technologists and operators you’d bet on as solo founders - people who turn ambiguous problems into shipping code, iterate faster than markets move, and compound their advantage with every data point. Entrepreneurial velocity Move at founder speed, prototype in hours, and measure in real user outcomes. Reward for contribution Pay rises with impact, not years. Is Apolitical You stay focused on mission-aligned outcomes, not distractions or unrelated causes. Nerdy ’s shareholder letters below explain our latest products and strategy: Q3-2026 Shareholder Update Q2-2026 Share",
+   "score": 71
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/chegg/jobs/lead-software-engineer",
+   "company": "Chegg",
+   "title": "Lead Software Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/chegg/jobs/lead-software-engineer?utm_source=api",
+   "postedAt": "2026-12-10",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "node.js"
+   ],
+   "otherStack": [
+    "scala",
+    "java",
+    "kotlin",
+    "python"
+   ],
+   "years": "7+ years",
+   "snippet": "Software-Engineer Backend-Engineer Full-Stack-Engineer Job Description Lead Software Engineer Location: Remote As Chegg Skills engineers, our software empowers students to move from \"learning\" to \"earning.\" We build the applications and systems that help students make life-changing career transitions into high-growth job opportunities. In this role, you will play a leading role in a fully remote team of diverse, motivated engineers who are rethinking what education can look like. We serve thousands of students and educators every year, and your work will directly shape how those students learn",
+   "score": 71
+  },
+  {
+   "key": "ashby:supabase:b75ba81e-54cc-4393-a575-bc41776b0113",
+   "company": "Supabase",
+   "title": "Software Engineer - Spark (APAC)",
+   "location": "Remote, APAC",
+   "where": "remote-global",
+   "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
+   "postedAt": "2026-12-10",
+   "source": "ashby:supabase",
+   "tier": "W",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "rust",
+    "go"
+   ],
+   "years": null,
+   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. It exists because AI builders and platform partners need a database they can give to every prototype without the cost or the wait: sub-second provisioning, a footprint small enough to run inside a sandbox, and an upgrade path to full Supabase when an app graduates to production. - Own the developer experience end to end: the CLI, local tooling, and docs - Have substantial backend or full-stack experience with strong fluency in Rust, have shipped production Rust, and have built",
+   "score": 58
+  }
+ ]
 }
