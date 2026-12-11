@@ -1,83 +1,82 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-10T10:50:35.009Z",
+ "generatedAt": "2026-12-11T06:49:40.807Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 107,
+ "matchingNow": 105,
  "newCount": 3,
  "closedCount": 0,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/nerdy/jobs/principal-software-engineer",
-   "company": "Nerdy",
-   "title": "Principal Software Engineer",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/blink-charging-inc/jobs/senior-software-engineer-ai",
+   "company": "Blink Charging Inc.",
+   "title": "Senior Software Engineer (AI)",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/nerdy/jobs/principal-software-engineer?utm_source=api",
-   "postedAt": "2026-12-10",
+   "url": "https://himalayas.app/companies/blink-charging-inc/jobs/senior-software-engineer-ai?utm_source=api",
+   "postedAt": "2026-12-11",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
     "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "python",
-    "java",
-    "go",
-    "scala"
-   ],
-   "years": "10+ years",
-   "snippet": "We recruit the kind of technologists and operators you’d bet on as solo founders - people who turn ambiguous problems into shipping code, iterate faster than markets move, and compound their advantage with every data point. Entrepreneurial velocity Move at founder speed, prototype in hours, and measure in real user outcomes. Reward for contribution Pay rises with impact, not years. Is Apolitical You stay focused on mission-aligned outcomes, not distractions or unrelated causes. Nerdy ’s shareholder letters below explain our latest products and strategy: Q3-2026 Shareholder Update Q2-2026 Share",
-   "score": 71
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/chegg/jobs/lead-software-engineer",
-   "company": "Chegg",
-   "title": "Lead Software Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/chegg/jobs/lead-software-engineer?utm_source=api",
-   "postedAt": "2026-12-10",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
+    "typescript",
     "node.js"
    ],
    "otherStack": [
-    "scala",
-    "java",
-    "kotlin",
-    "python"
+    "java"
    ],
-   "years": "7+ years",
-   "snippet": "Software-Engineer Backend-Engineer Full-Stack-Engineer Job Description Lead Software Engineer Location: Remote As Chegg Skills engineers, our software empowers students to move from \"learning\" to \"earning.\" We build the applications and systems that help students make life-changing career transitions into high-growth job opportunities. In this role, you will play a leading role in a fully remote team of diverse, motivated engineers who are rethinking what education can look like. We serve thousands of students and educators every year, and your work will directly shape how those students learn",
-   "score": 71
+   "years": "6-8years",
+   "snippet": "Why Blink: Industry Leader: We're at the forefront of the EV charging revolution, building critical infrastructure for a sustainable future Innovation-Driven: We continuously develop cutting-edge technology to improve the EV charging experience Growth Opportunity: Join a rapidly expanding company in one of the world's fastest-growing industries Mission That Matters: Every day, we're helping reduce carbon emissions and create a cleaner planet Position Overview : You will help lead the engineering practice for Blink's customer-facing product pod. Here's What You'll Do: Help define and run our AI",
+   "score": 79
   },
   {
-   "key": "ashby:supabase:b75ba81e-54cc-4393-a575-bc41776b0113",
-   "company": "Supabase",
-   "title": "Software Engineer - Spark (APAC)",
-   "location": "Remote, APAC",
+   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer",
+   "company": "Dropbox",
+   "title": "Senior Backend Product Software Engineer",
+   "location": "Anywhere in the World",
    "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
    "postedAt": "2026-12-10",
-   "source": "ashby:supabase",
-   "tier": "W",
+   "source": "We Work Remotely (back-end)",
+   "tier": "board",
    "stack": [
+    "full-stack",
+    "javascript"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "go",
+    "java",
+    "rust"
+   ],
+   "years": "9+ years",
+   "snippet": "Headquarters: Remote - Poland Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver exceptional user experiences. This year, Dropbox is on a mission to expedite the creation and implementation of AI-enable products by providing a comprehensive AI technology stack that facilitates speedy prototyping and reliable deployment of AI-driven functionalities. Excellent problem-solving skills and the ability to mak",
+   "score": 61
+  },
+  {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer",
+   "company": "6sense",
+   "title": "Sr. AI Engineer",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-10",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "langgraph",
     "full-stack"
    ],
    "otherStack": [
-    "rust",
-    "go"
+    "python"
    ],
-   "years": null,
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. It exists because AI builders and platform partners need a database they can give to every prototype without the cost or the wait: sub-second provisioning, a footprint small enough to run inside a sandbox, and an upgrade path to full Supabase when an app graduates to production. - Own the developer experience end to end: the CLI, local tooling, and docs - Have substantial backend or full-stack experience with strong fluency in Rust, have shipped production Rust, and have built",
-   "score": 58
+   "years": "5+ years",
+   "snippet": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Onboard external MCP clients, AI assistants, agent platforms, and partners. What You'll Bring 5+ years of experience building and operating production software systems, with strong distributed systems fundamentals including idempotency, fault tolerance, backpressure, and failure recovery. 2+ years of experience building production LLM-power",
+   "score": 61
   }
  ]
 }

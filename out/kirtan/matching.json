@@ -1,7 +1,7 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-10T10:50:35.009Z",
+ "generatedAt": "2026-12-11T06:49:40.807Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
@@ -60,6 +60,31 @@
    ],
    "years": "3 -6 years",
    "snippet": "Role: Senior Backend Engineer - Search & Recommendations Team: Commerce - Recommendations & Merchandising Experience: 3 -6 years building production systems at scale Location: Remote (India) Employment type: Full-time Role Overview We are looking for experienced Senior Software Engineers who can independently own the design, development, and delivery of scalable software solutions with minimal guidance. While both roles require strong software engineering fundamentals and technical leadership, each focuses on a distinct area: Track A – Backend & Search Engineering: Build and optimize high-thro",
+   "score": 94
+  },
+  {
+   "key": "greenhouse:twilio:8003041",
+   "company": "Twilio",
+   "title": "Software Engineer (L2), Applied Search",
+   "location": "Remote - India; Remote - India",
+   "where": "remote-india",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8003041",
+   "postedAt": "2026-12-10",
+   "source": "greenhouse:twilio",
+   "tier": "A",
+   "stack": [
+    "javascript",
+    "agentic",
+    "mcp",
+    "llms"
+   ],
+   "otherStack": [
+    "python",
+    "golang",
+    "java"
+   ],
+   "years": "2+ years",
+   "snippet": "We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Also, while we are a remote-first company, you may be asked to report in person on an a",
    "score": 94
   },
   {
@@ -329,24 +354,6 @@
    "score": 79
   },
   {
-   "key": "recruitee:tether:2797907",
-   "company": "Tether (Holepunch)",
-   "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
-   "location": "Remote job; Bangalore; India",
-   "where": "remote-india",
-   "url": "https://tether.recruitee.com/o/senior-nodejs-software-engineer-holepunch-100-remote-worldwide-17",
-   "postedAt": "2026-11-16",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "We are seeking a talented and motivated Node.js Software Engineer to join our dynamic team. Proven experience in Node.js development with production-scale applications. Experience creating and managing reusable npm modules. Deep interest or experience with P2P technologies or distributed systems. Comfort working in a remote, globally distributed team; good communication skills. Preferred Qualifications Experience with native Node.js extensions (C/C++), or binding JS to lower-level code.",
-   "score": 78
-  },
-  {
    "key": "recruitee:tether:2609045",
    "company": "Tether (Holepunch)",
    "title": "AI Research Engineer (Model Compression & Quantization)",
@@ -460,6 +467,32 @@
    "score": 74
   },
   {
+   "key": "lever:Sprinto:ee4bc6df-2ada-447e-a407-904a3ef0cb9a",
+   "company": "Sprinto",
+   "title": "Full-Stack Engineer - Remote",
+   "location": "Bengaluru",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/Sprinto/ee4bc6df-2ada-447e-a407-904a3ef0cb9a",
+   "postedAt": "2022-01-18",
+   "source": "lever:Sprinto",
+   "tier": "B",
+   "stack": [
+    "full-stack",
+    "full stack",
+    "javascript",
+    "next.js",
+    "react",
+    "node.js"
+   ],
+   "otherStack": [
+    "java",
+    "python"
+   ],
+   "years": "2 years",
+   "snippet": "The role requires hands-on experience and a willingness to contribute across various aspects of the development process. Exhibit a knack for rapidly acquiring new tools and languages as required, adapting to the evolving needs of projects. Draw from experiences to recognize the implications of programming choices, avoiding premature over-engineering that may hinder project timelines. Analyze situations to identify potential pitfalls and distinguish between fast/easy solutions and those with long-term consequences. JavaScript, Java, MongoDB, Python Requirements: Minimum of 2 years of hands-on p",
+   "score": 74
+  },
+  {
    "key": "ashby:supabase:3b5d54ca-741b-45ac-bd3f-31605a0d3541",
    "company": "Supabase",
    "title": "AI Platform Engineer",
@@ -528,27 +561,6 @@
    "years": null,
    "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - You're equally comfortable writing a video script and TypeScript REQUIREMENTS - Strong engineering skills, especially with JavaScript or TypeScript, Postgres, and modern frontend frameworks (React, Svelte, Vue, etc.) - Experience creating technical content (written or video) - Prior experience in DevRel or open source - Fully Remote Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Supabase w",
    "score": 74
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/marrina-decisions/jobs/remote-india-ai-engineer-saas-platform",
-   "company": "Marrina Decisions",
-   "title": "REMOTE (INDIA):   AI Engineer- SaaS Platform",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/marrina-decisions/jobs/remote-india-ai-engineer-saas-platform?utm_source=api",
-   "postedAt": "2026-12-10",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "llm",
-    "llms"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": "3–5 years",
-   "snippet": "AI-Engineer Machine-Learning-Engineer Python-Backend-Engineer Role Overview We are looking for an AI Engineer to maintain and enhance the AI-driven backbone of the Sootra platform. Collaborate with backend/frontend teams to keep microservice architecture aligned and maintainable. Required Skills Programming: Strong in Python, with experience in production-grade codebases. Architecture: Experience designing and maintaining microservice architectures. APIs: Strong experience with REST API design (auth, rate limiting, documentation). Cloud: AWS/GCP experience preferred (deployment, monitoring, sc",
-   "score": 71
   },
   {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-software-engineer-product",

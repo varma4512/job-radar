@@ -1,11 +1,11 @@
-# Job radar for Kirtan Prajapati: 2026-12-10T10:50:35.009Z
+# Job radar for Kirtan Prajapati: 2026-12-11T06:49:40.807Z
 
 New: 2 · Matching now: 66 · Closed since last run: 0 · Sources failing: 0/61 · Loaded but empty: 0
 
 | Score | Company | Role | Where | Stack | Years | Posted | Link |
 |---|---|---|---|---|---|---|---|
-| 71 | Marrina Decisions | REMOTE (INDIA):   AI Engineer- SaaS Platform | remote-india | llm, llms | 3–5 years | 2026-12-10 | [open](https://himalayas.app/companies/marrina-decisions/jobs/remote-india-ai-engineer-saas-platform?utm_source=api) |
-| 58 | Supabase | Software Engineer - Spark (APAC) | remote-global | full-stack | - | 2026-12-10 | [open](https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113) |
+| 94 | Twilio | Software Engineer (L2), Applied Search | remote-india | javascript, agentic, mcp, llms | 2+ years | 2026-12-10 | [open](https://job-boards.greenhouse.io/twilio/jobs/8003041) |
+| 74 | Sprinto | Full-Stack Engineer - Remote | remote-india | full-stack, full stack, javascript, next.js, react, node.js | 2 years | 2022-01-18 | [open](https://jobs.lever.co/Sprinto/ee4bc6df-2ada-447e-a407-904a3ef0cb9a) |
 
 
 

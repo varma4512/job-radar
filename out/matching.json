@@ -1,12 +1,12 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-10T10:50:35.009Z",
+ "generatedAt": "2026-12-11T06:49:40.807Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 107,
+ "matchingNow": 105,
  "newCount": 3,
  "closedCount": 0,
  "jobs": [
@@ -348,6 +348,28 @@
    "score": 79
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/blink-charging-inc/jobs/senior-software-engineer-ai",
+   "company": "Blink Charging Inc.",
+   "title": "Senior Software Engineer (AI)",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/blink-charging-inc/jobs/senior-software-engineer-ai?utm_source=api",
+   "postedAt": "2026-12-11",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "typescript",
+    "node.js"
+   ],
+   "otherStack": [
+    "java"
+   ],
+   "years": "6-8years",
+   "snippet": "Why Blink: Industry Leader: We're at the forefront of the EV charging revolution, building critical infrastructure for a sustainable future Innovation-Driven: We continuously develop cutting-edge technology to improve the EV charging experience Growth Opportunity: Join a rapidly expanding company in one of the world's fastest-growing industries Mission That Matters: Every day, we're helping reduce carbon emissions and create a cleaner planet Position Overview : You will help lead the engineering practice for Blink's customer-facing product pod. Here's What You'll Do: Help define and run our AI",
+   "score": 79
+  },
+  {
    "key": "recruitee:tether:2841880",
    "company": "Tether (Holepunch)",
    "title": "AI Research Engineer (Multi-Modal Agents)",
@@ -366,24 +388,6 @@
    ],
    "years": null,
    "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. Design and scale post-training and online reinforcement learning pipelines (SFT, multi-turn GRPO/PPO) across multi-node GPU infrastructure, covering asynchronous rollouts, reward design, deterministic/learned verifiers, and safeguards against reward hacking. Architect high-concurrency interactive sandboxes (VMs, containers, and emulators) with fast snapshotting, deterministic resets, and reproducible evaluation frameworks to measure multi-step task completion and visual grounding. Drive model efficiency an",
-   "score": 78
-  },
-  {
-   "key": "recruitee:tether:2797907",
-   "company": "Tether (Holepunch)",
-   "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
-   "location": "Remote job; Bangalore; India",
-   "where": "remote-india",
-   "url": "https://tether.recruitee.com/o/senior-nodejs-software-engineer-holepunch-100-remote-worldwide-17",
-   "postedAt": "2026-11-16",
-   "source": "recruitee:tether",
-   "tier": "A",
-   "stack": [
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "We are seeking a talented and motivated Node.js Software Engineer to join our dynamic team. Proven experience in Node.js development with production-scale applications. Experience creating and managing reusable npm modules. Deep interest or experience with P2P technologies or distributed systems. Comfort working in a remote, globally distributed team; good communication skills. Preferred Qualifications Experience with native Node.js extensions (C/C++), or binding JS to lower-level code.",
    "score": 78
   },
   {
@@ -747,54 +751,6 @@
    "score": 71
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/nerdy/jobs/principal-software-engineer",
-   "company": "Nerdy",
-   "title": "Principal Software Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/nerdy/jobs/principal-software-engineer?utm_source=api",
-   "postedAt": "2026-12-10",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "python",
-    "java",
-    "go",
-    "scala"
-   ],
-   "years": "10+ years",
-   "snippet": "We recruit the kind of technologists and operators you’d bet on as solo founders - people who turn ambiguous problems into shipping code, iterate faster than markets move, and compound their advantage with every data point. Entrepreneurial velocity Move at founder speed, prototype in hours, and measure in real user outcomes. Reward for contribution Pay rises with impact, not years. Is Apolitical You stay focused on mission-aligned outcomes, not distractions or unrelated causes. Nerdy ’s shareholder letters below explain our latest products and strategy: Q3-2026 Shareholder Update Q2-2026 Share",
-   "score": 71
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/chegg/jobs/lead-software-engineer",
-   "company": "Chegg",
-   "title": "Lead Software Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/chegg/jobs/lead-software-engineer?utm_source=api",
-   "postedAt": "2026-12-10",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "node.js"
-   ],
-   "otherStack": [
-    "scala",
-    "java",
-    "kotlin",
-    "python"
-   ],
-   "years": "7+ years",
-   "snippet": "Software-Engineer Backend-Engineer Full-Stack-Engineer Job Description Lead Software Engineer Location: Remote As Chegg Skills engineers, our software empowers students to move from \"learning\" to \"earning.\" We build the applications and systems that help students make life-changing career transitions into high-growth job opportunities. In this role, you will play a leading role in a fully remote team of diverse, motivated engineers who are rethinking what education can look like. We serve thousands of students and educators every year, and your work will directly shape how those students learn",
-   "score": 71
-  },
-  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer",
    "company": "Tebra",
    "title": "AI Senior Forward Deployed Engineer",
@@ -1104,6 +1060,31 @@
    "score": 66
   },
   {
+   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer",
+   "company": "Dropbox",
+   "title": "Senior Backend Product Software Engineer",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "postedAt": "2026-12-10",
+   "source": "We Work Remotely (back-end)",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "javascript"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "go",
+    "java",
+    "rust"
+   ],
+   "years": "9+ years",
+   "snippet": "Headquarters: Remote - Poland Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver exceptional user experiences. This year, Dropbox is on a mission to expedite the creation and implementation of AI-enable products by providing a comprehensive AI technology stack that facilitates speedy prototyping and reliable deployment of AI-driven functionalities. Excellent problem-solving skills and the ability to mak",
+   "score": 61
+  },
+  {
    "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
@@ -1125,6 +1106,27 @@
    ],
    "years": "8+ years",
    "snippet": "Headquarters: Mexico, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development ",
+   "score": 61
+  },
+  {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer",
+   "company": "6sense",
+   "title": "Sr. AI Engineer",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-10",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "langgraph",
+    "full-stack"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": "5+ years",
+   "snippet": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Onboard external MCP clients, AI assistants, agent platforms, and partners. What You'll Bring 5+ years of experience building and operating production software systems, with strong distributed systems fundamentals including idempotency, fault tolerance, backpressure, and failure recovery. 2+ years of experience building production LLM-power",
    "score": 61
   },
   {
@@ -1608,50 +1610,6 @@
    ],
    "years": null,
    "snippet": "Headquarters: Remote United Kingdom BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. What You’ll Do Design, build, and maintain a highly performant and resilient customer-facing client solution Contribute to the design of systems and provide technical leadership for projects with increasing complexity Review functional and technical requirements to identify gaps, and limitations, propose simplifications and communicate ideas effectively with cross-functional teams Bridge the gap betwee",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer",
-   "company": "Clover Health",
-   "title": "Senior Software Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-01",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "ruby",
-    "go",
-    "java"
-   ],
-   "years": "5+ years",
-   "snippet": "Headquarters: Remote - USA At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions. In this role, you will collaborate with developers, data scientists, healthcare professionals, and product managers to build tools that improve real-world health outcomes. You should get in touch if: You have 5+ years of experience",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint",
-   "company": "BeyondTrust",
-   "title": "Staff Software Development Engineer - Windows Endpoint",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-11-30",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "rust"
-   ],
-   "years": null,
-   "snippet": "Headquarters: Remote Canada | Remote United States Diversity. What You’ll Do Design, build, and own our kernel-mode enforcement drivers: file-system, process and thread creation, handle operations, and registry access. Partner with the Linux and macOS enforcement engineers and the policy-backend team on the shared plane: policy semantics, cross-stack conformance, event schema, the common Rust agent. Read requirements to find gaps and risks, propose simplifications, and explain tradeoffs to technical and non-technical stakeholders. What You’ll Bring This is a Windows specialist role, so the dep",
    "score": 53
   },
   {
