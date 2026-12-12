@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-12T00:51:14.002Z",
+ "generatedAt": "2026-12-12T16:05:37.732Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 107,
- "newCount": 5,
- "closedCount": 0,
+ "matchingNow": 105,
+ "newCount": 0,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "greenhouse:twilio:8007449",
@@ -345,32 +345,6 @@
    ],
    "years": "8+ years",
    "snippet": "Cin7 India is proud of our culture and has been officially recognised with Great Place to Work® Certification™. We're looking for a highly experienced full stack Senior Software Engineer who works AI-natively and can help push Cin7's engineering practices forward. This role is primarily focused on .NET development across different types of projects, including applications built with .NET Framework, .NET, and ASP.NET MVC, with frontend technologies, including JavaScript, HTML, and CSS. This position requires that you reside in Ahmedabad or Pune, India. What you'll do:: Collaborate with cross-fu",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/highlevel/jobs/software-development-engineer-iii-conversations",
-   "company": "HighLevel",
-   "title": "Software Development Engineer III - Conversations",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/highlevel/jobs/software-development-engineer-iii-conversations?utm_source=api",
-   "postedAt": "2026-12-11",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "fullstack",
-    "full stack",
-    "node.js",
-    "nestjs",
-    "full-stack",
-    "typescript",
-    "express"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "4+ years",
-   "snippet": "Software-Engineer Fullstack-Development Backend-Development Frontend-Development API-Engineering About HighLevel : HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and ov",
    "score": 79
   },
   {
@@ -1804,30 +1778,6 @@
    "otherStack": [],
    "years": "4-6 years",
    "snippet": "Ensure that our clients can be securely run across our different platforms and operating systems while providing a consistent development experience Triage, diagnose, and resolve bugs reported by our community and our customers Update and validate core dependencies to ensure a secure and stable supply chain WHAT YOU BRING A desire to join the Platform team mission to support our engineering teams Extensive experience around 4-6 years developing and supporting complex, cross-platform TypeScript clients Experience developing and maintaining Electron-based applications Experience with Vite, nx, a",
-   "score": 33
-  },
-  {
-   "key": "greenhouse:bitwarden:7886191003",
-   "company": "Bitwarden",
-   "title": "Staff Software Engineer ",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/7886191003/?gh_jid=7886191003",
-   "postedAt": "2026-08-24",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "go",
-    "c#",
-    ".net",
-    "rust"
-   ],
-   "years": "8+ years",
-   "snippet": "You'll own critical gateway services, terminal access protocols, and auditing/enforcement at the intersection of security, scalability, and user experience. WHAT YOU BRING TO BITWARDEN Overall Experience: 8+ years as a Lead Software Engineer with team lead experience paired with AI assisted development practices, including experience leading a team's technical direction, mentoring senior engineers and being accountable for outcomes you did not implement yourself. Quality: Experience with JEST or any other unit testing framework. Technical Stack: Strong proficiency and experience in AI-Led Deve",
    "score": 33
   },
   {

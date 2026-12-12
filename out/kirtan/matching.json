@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-12T00:51:14.002Z",
+ "generatedAt": "2026-12-12T16:05:37.732Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 67,
- "newCount": 4,
- "closedCount": 1,
+ "matchingNow": 66,
+ "newCount": 0,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -760,26 +760,6 @@
    "years": null,
    "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Have experience working with remote teams and Open Source communities. - Have a passion and experience for correct systems that work, and have the experience in the tools to make that happen: Deterministic Simulation Testing, formal verification methods, fuzz and differential testing, etc. - Have experience deploying, operating and debugging large scale software systems in production in cloud environments such as AWS & Kubernetes - Have experience improving the observability",
    "score": 66
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/pearson/jobs/advanced-specialist-content-developer-3977743729",
-   "company": "Pearson",
-   "title": "Advanced Specialist, Content Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/pearson/jobs/advanced-specialist-content-developer-3977743729?utm_source=api",
-   "postedAt": "2026-12-11",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "agentic"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": null,
-   "snippet": "AI-Content-Developer Prompt-Engineer AI-Solutions-Architect Learning-Experience-Designer Instructional-Designer This role aligns to industry-level titles such as Prompt Engineer, Agent Ops, or AI Solutions Architect. Primary Focus Lead the rapid creation of scalable Higher Education learning experiences using AI-enabled and agentic workflows. Apply advanced tooling, rapid prototyping and emerging technologies to transform learning design into high-quality, scalable content and interactive learning experiences Explore and validate next-generation approaches to AI-assisted learning – from adapti",
-   "score": 63
   },
   {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech",

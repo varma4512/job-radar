@@ -1,24 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-12T00:51:14.002Z",
+ "generatedAt": "2026-12-12T16:05:37.732Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 67,
- "newCount": 4,
- "closedCount": 1,
- "jobs": [
-  {
-   "key": "greenhouse:twilio:8003041",
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11T06:49:40.807Z",
-   "company": "Twilio",
-   "title": "Software Engineer (L2), Applied Search",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8003041",
-   "source": "greenhouse:twilio",
-   "closedOn": "2026-12-12"
-  }
- ]
+ "matchingNow": 66,
+ "newCount": 0,
+ "closedCount": 0,
+ "jobs": []
 }
