@@ -1,65 +1,95 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-11T06:49:40.807Z",
+ "generatedAt": "2026-12-12T00:51:14.002Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 66,
- "newCount": 2,
- "closedCount": 0,
+ "matchingNow": 67,
+ "newCount": 4,
+ "closedCount": 1,
  "jobs": [
   {
-   "key": "greenhouse:twilio:8003041",
-   "company": "Twilio",
-   "title": "Software Engineer (L2), Applied Search",
-   "location": "Remote - India; Remote - India",
-   "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8003041",
-   "postedAt": "2026-12-10",
-   "source": "greenhouse:twilio",
-   "tier": "A",
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
+   "company": "GitLab",
+   "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-11",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
    "stack": [
-    "javascript",
-    "agentic",
-    "mcp",
-    "llms"
+    "fullstack",
+    "typescript",
+    "node.js",
+    "full-stack"
    ],
-   "otherStack": [
-    "python",
-    "golang",
-    "java"
-   ],
-   "years": "2+ years",
-   "snippet": "We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Also, while we are a remote-first company, you may be asked to report in person on an a",
-   "score": 94
+   "otherStack": [],
+   "years": null,
+   "snippet": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. We're extracting it into a true software development kit (SDK): a set of well-versioned TypeScript packages that editor extensions, our web-based Duo Chat on GitLab.com, and even",
+   "score": 69
   },
   {
-   "key": "lever:Sprinto:ee4bc6df-2ada-447e-a407-904a3ef0cb9a",
-   "company": "Sprinto",
-   "title": "Full-Stack Engineer - Remote",
-   "location": "Bengaluru",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/pearson/jobs/advanced-specialist-content-developer-3977743729",
+   "company": "Pearson",
+   "title": "Advanced Specialist, Content Developer",
+   "location": "India",
    "where": "remote-india",
-   "url": "https://jobs.lever.co/Sprinto/ee4bc6df-2ada-447e-a407-904a3ef0cb9a",
-   "postedAt": "2022-01-18",
-   "source": "lever:Sprinto",
-   "tier": "B",
+   "url": "https://himalayas.app/companies/pearson/jobs/advanced-specialist-content-developer-3977743729?utm_source=api",
+   "postedAt": "2026-12-11",
+   "source": "Himalayas",
+   "tier": "board",
    "stack": [
-    "full-stack",
-    "full stack",
-    "javascript",
-    "next.js",
-    "react",
-    "node.js"
+    "agentic"
    ],
    "otherStack": [
-    "java",
+    "scala"
+   ],
+   "years": null,
+   "snippet": "AI-Content-Developer Prompt-Engineer AI-Solutions-Architect Learning-Experience-Designer Instructional-Designer This role aligns to industry-level titles such as Prompt Engineer, Agent Ops, or AI Solutions Architect. Primary Focus Lead the rapid creation of scalable Higher Education learning experiences using AI-enabled and agentic workflows. Apply advanced tooling, rapid prototyping and emerging technologies to transform learning design into high-quality, scalable content and interactive learning experiences Explore and validate next-generation approaches to AI-assisted learning – from adapti",
+   "score": 63
+  },
+  {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d",
+   "company": "Fivetran",
+   "title": "Sr. Analytics Engineer - R&D",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-11",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
     "python"
    ],
-   "years": "2 years",
-   "snippet": "The role requires hands-on experience and a willingness to contribute across various aspects of the development process. Exhibit a knack for rapidly acquiring new tools and languages as required, adapting to the evolving needs of projects. Draw from experiences to recognize the implications of programming choices, avoiding premature over-engineering that may hinder project timelines. Analyze situations to identify potential pitfalls and distinguish between fast/easy solutions and those with long-term consequences. JavaScript, Java, MongoDB, Python Requirements: Minimum of 2 years of hands-on p",
-   "score": 74
+   "years": null,
+   "snippet": "Headquarters: PHL - Remote From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. As we bring our teams and technology together, we’re building on the strengths of both companies while continuing to deliver the products and experiences our customers know and trust. This is a full-time remote position based in the Philippines. With Fivetran and dbt Labs now one company, there are open qu",
+   "score": 53
+  },
+  {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/anthropic-data-center-electrical-engineer",
+   "company": "Anthropic",
+   "title": "Data Center Electrical Engineer",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-electrical-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-11",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "go"
+   ],
+   "years": "3+ years",
+   "snippet": "Headquarters: Remote-Friendly (Travel Required), United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. You'll like it here if: You've delivered large sites and come away with a list of things you'd do differently. You can tell a requirement that protects people or uptime from one that's only habit. You don't need experience with them; we'll get you up to speed quickly. You'll work closely with our hardware and compute teams to turn accelerator requirements into electrical design criteria, and with supply chain to create options in a c",
+   "score": 53
   }
  ]
 }

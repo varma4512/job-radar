@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-11T06:49:40.807Z",
+ "generatedAt": "2026-12-12T00:51:14.002Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 66,
- "newCount": 2,
- "closedCount": 0,
+ "matchingNow": 67,
+ "newCount": 4,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -60,31 +60,6 @@
    ],
    "years": "3 -6 years",
    "snippet": "Role: Senior Backend Engineer - Search & Recommendations Team: Commerce - Recommendations & Merchandising Experience: 3 -6 years building production systems at scale Location: Remote (India) Employment type: Full-time Role Overview We are looking for experienced Senior Software Engineers who can independently own the design, development, and delivery of scalable software solutions with minimal guidance. While both roles require strong software engineering fundamentals and technical leadership, each focuses on a distinct area: Track A – Backend & Search Engineering: Build and optimize high-thro",
-   "score": 94
-  },
-  {
-   "key": "greenhouse:twilio:8003041",
-   "company": "Twilio",
-   "title": "Software Engineer (L2), Applied Search",
-   "location": "Remote - India; Remote - India",
-   "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8003041",
-   "postedAt": "2026-12-10",
-   "source": "greenhouse:twilio",
-   "tier": "A",
-   "stack": [
-    "javascript",
-    "agentic",
-    "mcp",
-    "llms"
-   ],
-   "otherStack": [
-    "python",
-    "golang",
-    "java"
-   ],
-   "years": "2+ years",
-   "snippet": "We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Also, while we are a remote-first company, you may be asked to report in person on an a",
    "score": 94
   },
   {
@@ -190,6 +165,7 @@
    "tier": "W",
    "stack": [
     "fullstack",
+    "agentic",
     "full stack",
     "node.js",
     "typescript",
@@ -201,7 +177,7 @@
     "scala"
    ],
    "years": "3+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. We build and maintain highly scalable backend systems and distributed services that operate with extremely low latency and high reliability. If you’re passionate about building scalable backend systems and solving engineering challenges at scale, you’ll find exciting opportuniti",
    "score": 84
   },
   {
@@ -563,6 +539,27 @@
    "score": 74
   },
   {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
+   "company": "GitLab",
+   "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-11",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "fullstack",
+    "typescript",
+    "node.js",
+    "full-stack"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. We're extracting it into a true software development kit (SDK): a set of well-versioned TypeScript packages that editor extensions, our web-based Duo Chat on GitLab.com, and even",
+   "score": 69
+  },
+  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-software-engineer-product",
    "company": "Mercury",
    "title": "Software Engineer - Product",
@@ -697,32 +694,6 @@
    "score": 69
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai",
-   "company": "Clover Health",
-   "title": "Senior Software Engineer, Agentic AI",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-01",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "agentic",
-    "rag",
-    "llm",
-    "typescript",
-    "javascript",
-    "langgraph",
-    "full-stack"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "Headquarters: Remote - USA Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. We are looking for a senior software engineer to make Counterpart Health's existing customer-facing platform agentic. You will work with engineers, data scientists, and healthcare professionals, with ownership across data pipelines, backend services, model behavior, and the user experience. You bring senior software engineering experience and can write, test, debug, and operate the application code behind an AI feature. Python and TypeScript ",
-   "score": 69
-  },
-  {
    "key": "ashby:railway:6ddcfe47-6cce-469b-ba6d-4f0e83440c9d",
    "company": "Railway",
    "title": "Senior Full-Stack Engineer - Product",
@@ -789,6 +760,26 @@
    "years": null,
    "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Have experience working with remote teams and Open Source communities. - Have a passion and experience for correct systems that work, and have the experience in the tools to make that happen: Deterministic Simulation Testing, formal verification methods, fuzz and differential testing, etc. - Have experience deploying, operating and debugging large scale software systems in production in cloud environments such as AWS & Kubernetes - Have experience improving the observability",
    "score": 66
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/pearson/jobs/advanced-specialist-content-developer-3977743729",
+   "company": "Pearson",
+   "title": "Advanced Specialist, Content Developer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/pearson/jobs/advanced-specialist-content-developer-3977743729?utm_source=api",
+   "postedAt": "2026-12-11",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "agentic"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": null,
+   "snippet": "AI-Content-Developer Prompt-Engineer AI-Solutions-Architect Learning-Experience-Designer Instructional-Designer This role aligns to industry-level titles such as Prompt Engineer, Agent Ops, or AI Solutions Architect. Primary Focus Lead the rapid creation of scalable Higher Education learning experiences using AI-enabled and agentic workflows. Apply advanced tooling, rapid prototyping and emerging technologies to transform learning design into high-quality, scalable content and interactive learning experiences Explore and validate next-generation approaches to AI-assisted learning – from adapti",
+   "score": 63
   },
   {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech",
@@ -984,6 +975,46 @@
    "score": 58
   },
   {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d",
+   "company": "Fivetran",
+   "title": "Sr. Analytics Engineer - R&D",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-11",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "Headquarters: PHL - Remote From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. As we bring our teams and technology together, we’re building on the strengths of both companies while continuing to deliver the products and experiences our customers know and trust. This is a full-time remote position based in the Philippines. With Fivetran and dbt Labs now one company, there are open qu",
+   "score": 53
+  },
+  {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/anthropic-data-center-electrical-engineer",
+   "company": "Anthropic",
+   "title": "Data Center Electrical Engineer",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-electrical-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-11",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "go"
+   ],
+   "years": "3+ years",
+   "snippet": "Headquarters: Remote-Friendly (Travel Required), United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. You'll like it here if: You've delivered large sites and come away with a list of things you'd do differently. You can tell a requirement that protects people or uptime from one that's only habit. You don't need experience with them; we'll get you up to speed quickly. You'll work closely with our hardware and compute teams to turn accelerator requirements into electrical design criteria, and with supply chain to create options in a c",
+   "score": 53
+  },
+  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1",
    "company": "Tailscale",
    "title": "Security Software Engineer",
@@ -1043,26 +1074,6 @@
    ],
    "years": null,
    "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. You will work as part of the Product Growt",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/everpure-designated-services-engineer-shift-friday-monday-7-00-pm-8-00-am-mountain-time",
-   "company": "Everpure",
-   "title": "Designated Services Engineer (Shift: Friday - Monday, 7:00 PM - 8:00 AM Mountain Time)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/everpure-designated-services-engineer-shift-friday-monday-7-00-pm-8-00-am-mountain-time?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-04",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "3 years",
-   "snippet": "Headquarters: Remote, Utah Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. WHAT YOU BRING Experience: A minimum of 3 years of experience in a professional enterprise level technical support role. Actual base pay within this range will depend on job-related factors such as skills, experience, qualifications, and work location. For positions open to candidates in multiple geographical locations, the base salary range is reflective of the labor market across",
    "score": 53
   },
   {

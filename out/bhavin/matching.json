@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-11T06:49:40.807Z",
+ "generatedAt": "2026-12-12T00:51:14.002Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 105,
- "newCount": 3,
+ "matchingNow": 107,
+ "newCount": 5,
  "closedCount": 0,
  "jobs": [
   {
@@ -98,7 +98,7 @@
     "scala"
    ],
    "years": "5+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People: With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and ow",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People: With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and ownership. About the Role: We're hiring an experienced Sr. SDE, you'll build backend-heavy full stack features that make our platform feel native to each industry. This role suits someone who enjoys product-oriented backend systems, has a strong full stack foundation, learns ",
    "score": 84
   },
   {
@@ -124,7 +124,7 @@
     "c#"
    ],
    "years": "5+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. In this role, you will drive technical outcomes as a hands-on Individual Contributor. Responsibilities:: Backend Development ● Design, develop, and maintain scalable backend services and APIs. System Performance & Reliability ● Optimize backend services for scalability, performa",
    "score": 84
   },
   {
@@ -348,25 +348,29 @@
    "score": 79
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/blink-charging-inc/jobs/senior-software-engineer-ai",
-   "company": "Blink Charging Inc.",
-   "title": "Senior Software Engineer (AI)",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/highlevel/jobs/software-development-engineer-iii-conversations",
+   "company": "HighLevel",
+   "title": "Software Development Engineer III - Conversations",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/blink-charging-inc/jobs/senior-software-engineer-ai?utm_source=api",
+   "url": "https://himalayas.app/companies/highlevel/jobs/software-development-engineer-iii-conversations?utm_source=api",
    "postedAt": "2026-12-11",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
+    "fullstack",
+    "full stack",
+    "node.js",
+    "nestjs",
     "full-stack",
     "typescript",
-    "node.js"
+    "express"
    ],
    "otherStack": [
-    "java"
+    "scala"
    ],
-   "years": "6-8years",
-   "snippet": "Why Blink: Industry Leader: We're at the forefront of the EV charging revolution, building critical infrastructure for a sustainable future Innovation-Driven: We continuously develop cutting-edge technology to improve the EV charging experience Growth Opportunity: Join a rapidly expanding company in one of the world's fastest-growing industries Mission That Matters: Every day, we're helping reduce carbon emissions and create a cleaner planet Position Overview : You will help lead the engineering practice for Blink's customer-facing product pod. Here's What You'll Do: Help define and run our AI",
+   "years": "4+ years",
+   "snippet": "Software-Engineer Fullstack-Development Backend-Development Frontend-Development API-Engineering About HighLevel : HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and ov",
    "score": 79
   },
   {
@@ -475,7 +479,7 @@
     "golang"
    ],
    "years": "6+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and ownership. Thi",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. This is a hands-on individual contributor role — you’ll spend the majority of your time designing systems and writing production code — while partnering closely with product, infra, and design to shape the roadmap, raise engineering standards, and deliver intuitive, generative, ",
    "score": 76
   },
   {
@@ -497,7 +501,7 @@
     "python"
    ],
    "years": "9+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our PeopleWe’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. We are looking for builders who can take projects from research and experimentation to production and iteration, and who bring strong data science rigour alongside hands-on GenAI experience. Requirements:: 9+ years of experience in Data Science, Machine Learning, or Applied AI, w",
    "score": 76
   },
   {
@@ -519,7 +523,7 @@
     "go"
    ],
    "years": "4+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. Learn more about us on our YouTube Channel or Blog Posts About the Role: We are seeking an SDE-3 Backend Builder to own the CRM Opportunities product end-to-end. This role emphasises deep backend ownership: designing data models, APIs, and distributed workflows that power pipeli",
    "score": 76
   },
   {
@@ -585,7 +589,7 @@
     "java"
    ],
    "years": "8+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. About the Role: We are looking for a Staff Engineer – Backend to help design, build, and evolve the systems powering HighLevel’s CRM platform. This is a senior individual contributor role for an engineer who can solve complex backend and distributed systems problems, influence a",
    "score": 76
   },
   {
@@ -751,6 +755,49 @@
    "score": 71
   },
   {
+   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces",
+   "company": "Okta",
+   "title": "Senior Software Engineer, Core Service Interfaces",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "postedAt": "2026-12-11",
+   "source": "We Work Remotely (back-end)",
+   "tier": "board",
+   "stack": [
+    "nodejs",
+    "javascript",
+    "typescript"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": "5+ years",
+   "snippet": "Headquarters: Canada Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. This work requires a relentless drive to solve complex challenges with real-world stakes. The Core Service Interfaces Team The Core Service Interfaces team owns the building blocks and core services that power how developers and administrators interact with Auth0, from the customer-facing Management API to the backend that drives the Management Dashboard. We streamline and bring consistency to how we build customer facing APIs for Auth0, standardizing our architecture and p",
+   "score": 69
+  },
+  {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
+   "company": "GitLab",
+   "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-11",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "fullstack",
+    "typescript",
+    "node.js",
+    "full-stack"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. We're extracting it into a true software development kit (SDK): a set of well-versioned TypeScript packages that editor extensions, our web-based Duo Chat on GitLab.com, and even",
+   "score": 69
+  },
+  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer",
    "company": "Tebra",
    "title": "AI Senior Forward Deployed Engineer",
@@ -818,29 +865,6 @@
    "score": 69
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/databricks-sr-forward-deployed-engineer",
-   "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/databricks-sr-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-05",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "javascript",
-    "typescript",
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": "6+ years",
-   "snippet": "Headquarters: Remote - Washington D.C. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 6+ years experience in data engineering, data platforms & analytics, or software engineering Comfortable writing code in either Python, Scala, JavaScript/TypeScript, and modern frameworks Working knowledge of two or more common Cloud ecosystems (AWS, Azure, GCP) with expertise in at least one Deep experience with distributed computing with Apache ",
-   "score": 69
-  },
-  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer",
    "company": "Doximity",
    "title": "Senior Software Engineer",
@@ -865,29 +889,6 @@
    "score": 69
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai",
-   "company": "Clover Health",
-   "title": "Senior Software Engineer, Agentic AI",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-01",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "typescript",
-    "javascript",
-    "langgraph",
-    "full-stack"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "Headquarters: Remote - USA Clover is reinventing health insurance by working to keep people healthier. We value diversity in backgrounds and experiences. We are looking for a senior software engineer to make Counterpart Health's existing customer-facing platform agentic. You will work with engineers, data scientists, and healthcare professionals, with ownership across data pipelines, backend services, model behavior, and the user experience. You bring senior software engineering experience and can write, test, debug, and operate the application code behind an AI feature. Python and TypeScript ",
-   "score": 69
-  },
-  {
    "key": "lever:gohighlevel:ab0b9373-1219-4194-ae9a-6bdf50891749",
    "company": "HighLevel",
    "title": "Software Development Engineer III (CRM - Opportunities)",
@@ -905,7 +906,29 @@
     "go"
    ],
    "years": "4+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. Learn more about us on our YouTube Channel or Blog Posts About the Role: We are seeking an SDE-3 Backend Builder to own the CRM Opportunities product end-to-end. This role emphasises deep backend ownership: designing data models, APIs, and distributed workflows that power pipeli",
+   "score": 68
+  },
+  {
+   "key": "lever:gohighlevel:9fe6cd8e-85ac-41ed-8c20-fe2a947a5f47",
+   "company": "HighLevel",
+   "title": "Staff Engineer - AI Platform",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/gohighlevel/9fe6cd8e-85ac-41ed-8c20-fe2a947a5f47",
+   "postedAt": "2026-10-16",
+   "source": "lever:gohighlevel",
+   "tier": "W",
+   "stack": [
+    "nodejs"
+   ],
+   "otherStack": [
+    "scala",
+    "go",
+    "python"
+   ],
+   "years": "12+ years",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. AI-driven engineering practices that improve developer velocity - agentic developer workflows, AI-assisted tooling, and automation of operational toil. Requirements:: 12+ years of overall software engineering experience, including significant time as a senior or staff-level indi",
    "score": 68
   },
   {
@@ -1452,6 +1475,26 @@
    "score": 58
   },
   {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d",
+   "company": "Fivetran",
+   "title": "Sr. Analytics Engineer - R&D",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-11",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "Headquarters: PHL - Remote From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. As we bring our teams and technology together, we’re building on the strengths of both companies while continuing to deliver the products and experiences our customers know and trust. This is a full-time remote position based in the Philippines. With Fivetran and dbt Labs now one company, there are open qu",
+   "score": 53
+  },
+  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1",
    "company": "Tailscale",
    "title": "Security Software Engineer",
@@ -1746,9 +1789,27 @@
    "score": 39
   },
   {
+   "key": "greenhouse:bitwarden:7896907003",
+   "company": "Bitwarden",
+   "title": "Senior Software Engineer (Web Platforms) ",
+   "location": "Noida; Noida",
+   "where": "india-office",
+   "url": "https://bitwarden.com/careers/7896907003/?gh_jid=7896907003",
+   "postedAt": "2026-08-18",
+   "source": "greenhouse:bitwarden",
+   "tier": "W",
+   "stack": [
+    "typescript"
+   ],
+   "otherStack": [],
+   "years": "4-6 years",
+   "snippet": "Ensure that our clients can be securely run across our different platforms and operating systems while providing a consistent development experience Triage, diagnose, and resolve bugs reported by our community and our customers Update and validate core dependencies to ensure a secure and stable supply chain WHAT YOU BRING A desire to join the Platform team mission to support our engineering teams Extensive experience around 4-6 years developing and supporting complex, cross-platform TypeScript clients Experience developing and maintaining Electron-based applications Experience with Vite, nx, a",
+   "score": 33
+  },
+  {
    "key": "greenhouse:bitwarden:7886191003",
    "company": "Bitwarden",
-   "title": "Lead Software Engineer (Priv Controls)",
+   "title": "Staff Software Engineer ",
    "location": "Noida; Noida",
    "where": "india-office",
    "url": "https://bitwarden.com/careers/7886191003/?gh_jid=7886191003",
@@ -1767,24 +1828,6 @@
    ],
    "years": "8+ years",
    "snippet": "You'll own critical gateway services, terminal access protocols, and auditing/enforcement at the intersection of security, scalability, and user experience. WHAT YOU BRING TO BITWARDEN Overall Experience: 8+ years as a Lead Software Engineer with team lead experience paired with AI assisted development practices, including experience leading a team's technical direction, mentoring senior engineers and being accountable for outcomes you did not implement yourself. Quality: Experience with JEST or any other unit testing framework. Technical Stack: Strong proficiency and experience in AI-Led Deve",
-   "score": 33
-  },
-  {
-   "key": "greenhouse:bitwarden:7896907003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer (Web Platforms) ",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/7896907003/?gh_jid=7896907003",
-   "postedAt": "2026-08-18",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [],
-   "years": "4-6 years",
-   "snippet": "Ensure that our clients can be securely run across our different platforms and operating systems while providing a consistent development experience Triage, diagnose, and resolve bugs reported by our community and our customers Update and validate core dependencies to ensure a secure and stable supply chain WHAT YOU BRING A desire to join the Platform team mission to support our engineering teams Extensive experience around 4-6 years developing and supporting complex, cross-platform TypeScript clients Experience developing and maintaining Electron-based applications Experience with Vite, nx, a",
    "score": 33
   },
   {

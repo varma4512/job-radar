@@ -1,11 +1,13 @@
-# Job radar for Kirtan Prajapati: 2026-12-11T06:49:40.807Z
+# Job radar for Kirtan Prajapati: 2026-12-12T00:51:14.002Z
 
-New: 2 · Matching now: 66 · Closed since last run: 0 · Sources failing: 0/61 · Loaded but empty: 0
+New: 4 · Matching now: 67 · Closed since last run: 1 · Sources failing: 0/61 · Loaded but empty: 0
 
 | Score | Company | Role | Where | Stack | Years | Posted | Link |
 |---|---|---|---|---|---|---|---|
-| 94 | Twilio | Software Engineer (L2), Applied Search | remote-india | javascript, agentic, mcp, llms | 2+ years | 2026-12-10 | [open](https://job-boards.greenhouse.io/twilio/jobs/8003041) |
-| 74 | Sprinto | Full-Stack Engineer - Remote | remote-india | full-stack, full stack, javascript, next.js, react, node.js | 2 years | 2022-01-18 | [open](https://jobs.lever.co/Sprinto/ee4bc6df-2ada-447e-a407-904a3ef0cb9a) |
+| 69 | GitLab | Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK | remote-global | fullstack, typescript, node.js, full-stack | - | 2026-12-11 | [open](https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) |
+| 63 | Pearson | Advanced Specialist, Content Developer | remote-india | agentic | - | 2026-12-11 | [open](https://himalayas.app/companies/pearson/jobs/advanced-specialist-content-developer-3977743729?utm_source=api) |
+| 53 | Fivetran | Sr. Analytics Engineer - R&D | remote-global | full-stack | - | 2026-12-11 | [open](https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) |
+| 53 | Anthropic | Data Center Electrical Engineer | remote-global | full-stack | 3+ years | 2026-12-11 | [open](https://weworkremotely.com/remote-jobs/anthropic-data-center-electrical-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) |
 
 
 

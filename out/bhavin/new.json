@@ -1,82 +1,125 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-11T06:49:40.807Z",
+ "generatedAt": "2026-12-12T00:51:14.002Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 105,
- "newCount": 3,
+ "matchingNow": 107,
+ "newCount": 5,
  "closedCount": 0,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/blink-charging-inc/jobs/senior-software-engineer-ai",
-   "company": "Blink Charging Inc.",
-   "title": "Senior Software Engineer (AI)",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/highlevel/jobs/software-development-engineer-iii-conversations",
+   "company": "HighLevel",
+   "title": "Software Development Engineer III - Conversations",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/blink-charging-inc/jobs/senior-software-engineer-ai?utm_source=api",
+   "url": "https://himalayas.app/companies/highlevel/jobs/software-development-engineer-iii-conversations?utm_source=api",
    "postedAt": "2026-12-11",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
+    "fullstack",
+    "full stack",
+    "node.js",
+    "nestjs",
     "full-stack",
     "typescript",
-    "node.js"
+    "express"
    ],
    "otherStack": [
-    "java"
+    "scala"
    ],
-   "years": "6-8years",
-   "snippet": "Why Blink: Industry Leader: We're at the forefront of the EV charging revolution, building critical infrastructure for a sustainable future Innovation-Driven: We continuously develop cutting-edge technology to improve the EV charging experience Growth Opportunity: Join a rapidly expanding company in one of the world's fastest-growing industries Mission That Matters: Every day, we're helping reduce carbon emissions and create a cleaner planet Position Overview : You will help lead the engineering practice for Blink's customer-facing product pod. Here's What You'll Do: Help define and run our AI",
+   "years": "4+ years",
+   "snippet": "Software-Engineer Fullstack-Development Backend-Development Frontend-Development API-Engineering About HighLevel : HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and ov",
    "score": 79
   },
   {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer",
-   "company": "Dropbox",
-   "title": "Senior Backend Product Software Engineer",
+   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces",
+   "company": "Okta",
+   "title": "Senior Software Engineer, Core Service Interfaces",
    "location": "Anywhere in the World",
    "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-12-10",
+   "url": "https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "postedAt": "2026-12-11",
    "source": "We Work Remotely (back-end)",
    "tier": "board",
    "stack": [
-    "full-stack",
-    "javascript"
+    "nodejs",
+    "javascript",
+    "typescript"
    ],
    "otherStack": [
-    "scala",
-    "python",
-    "go",
-    "java",
-    "rust"
+    "scala"
    ],
-   "years": "9+ years",
-   "snippet": "Headquarters: Remote - Poland Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver exceptional user experiences. This year, Dropbox is on a mission to expedite the creation and implementation of AI-enable products by providing a comprehensive AI technology stack that facilitates speedy prototyping and reliable deployment of AI-driven functionalities. Excellent problem-solving skills and the ability to mak",
-   "score": 61
+   "years": "5+ years",
+   "snippet": "Headquarters: Canada Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. This work requires a relentless drive to solve complex challenges with real-world stakes. The Core Service Interfaces Team The Core Service Interfaces team owns the building blocks and core services that power how developers and administrators interact with Auth0, from the customer-facing Management API to the backend that drives the Management Dashboard. We streamline and bring consistency to how we build customer facing APIs for Auth0, standardizing our architecture and p",
+   "score": 69
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer",
-   "company": "6sense",
-   "title": "Sr. AI Engineer",
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
+   "company": "GitLab",
+   "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
    "location": "Anywhere in the World",
    "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-10",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-11",
    "source": "We Work Remotely (full-stack)",
    "tier": "board",
    "stack": [
-    "langgraph",
+    "fullstack",
+    "typescript",
+    "node.js",
+    "full-stack"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. We're extracting it into a true software development kit (SDK): a set of well-versioned TypeScript packages that editor extensions, our web-based Duo Chat on GitLab.com, and even",
+   "score": 69
+  },
+  {
+   "key": "lever:gohighlevel:9fe6cd8e-85ac-41ed-8c20-fe2a947a5f47",
+   "company": "HighLevel",
+   "title": "Staff Engineer - AI Platform",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/gohighlevel/9fe6cd8e-85ac-41ed-8c20-fe2a947a5f47",
+   "postedAt": "2026-10-16",
+   "source": "lever:gohighlevel",
+   "tier": "W",
+   "stack": [
+    "nodejs"
+   ],
+   "otherStack": [
+    "scala",
+    "go",
+    "python"
+   ],
+   "years": "12+ years",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. AI-driven engineering practices that improve developer velocity - agentic developer workflows, AI-assisted tooling, and automation of operational toil. Requirements:: 12+ years of overall software engineering experience, including significant time as a senior or staff-level indi",
+   "score": 68
+  },
+  {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d",
+   "company": "Fivetran",
+   "title": "Sr. Analytics Engineer - R&D",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-11",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
     "full-stack"
    ],
    "otherStack": [
     "python"
    ],
-   "years": "5+ years",
-   "snippet": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Onboard external MCP clients, AI assistants, agent platforms, and partners. What You'll Bring 5+ years of experience building and operating production software systems, with strong distributed systems fundamentals including idempotency, fault tolerance, backpressure, and failure recovery. 2+ years of experience building production LLM-power",
-   "score": 61
+   "years": null,
+   "snippet": "Headquarters: PHL - Remote From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. As we bring our teams and technology together, we’re building on the strengths of both companies while continuing to deliver the products and experiences our customers know and trust. This is a full-time remote position based in the Philippines. With Fivetran and dbt Labs now one company, there are open qu",
+   "score": 53
   }
  ]
 }
