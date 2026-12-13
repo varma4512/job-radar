@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-12T16:05:37.732Z",
+ "generatedAt": "2026-12-13T06:39:03.088Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 105,
+ "matchingNow": 102,
  "newCount": 0,
- "closedCount": 1,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "greenhouse:twilio:8007449",
@@ -839,30 +839,6 @@
    "score": 69
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer",
-   "company": "Doximity",
-   "title": "Senior Software Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-03",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "full stack",
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "ruby on rails",
-    "go"
-   ],
-   "years": null,
-   "snippet": "Headquarters: San Francisco, CA or Remote (U.S.) Location : This role is remote in the United States, Canada, or some countries in South America. We’re looking for a pragmatic senior full-stack Software Engineer to help build and maintain it as part of our fully remote team. About You You have a solid foundation in Ruby on Rails and substantial experience working across the full stack, including a modern JavaScript frontend. Experience with Vue.js preferred. You’re up for the challenge of scaling distributed systems to support millions of operations per day. You thrive in a remote-first enviro",
-   "score": 69
-  },
-  {
    "key": "lever:gohighlevel:ab0b9373-1219-4194-ae9a-6bdf50891749",
    "company": "HighLevel",
    "title": "Software Development Engineer III (CRM - Opportunities)",
@@ -1188,30 +1164,6 @@
    ],
    "years": "13 to 17 years",
    "snippet": "Headquarters: India About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. We’re the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, we’ve built the scale to match our ambition. Founder-led since 2014, backed by $350M+ in funding, and now 1,000+ employees strong, we’re building a company designed to shape the futu",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer",
-   "company": "Sezzle",
-   "title": "Senior Database Reliability Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-database-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-03",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "typescript",
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "go",
-    "python",
-    "golang"
-   ],
-   "years": "6+ years",
-   "snippet": "Headquarters: Brazil, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development ",
    "score": 61
   },
   {
@@ -1607,26 +1559,6 @@
    "otherStack": [],
    "years": "5+ years",
    "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Imagine being a pioneer, venturing through the uncharted territories of the cloud. Must haves: You have 5+ years of experience with AWS. You have extensive experience, ideally 3 years or more, with observability and monitoring tools like Prometheus, Grafana, and OpenTelemetry, optimizing system performance and reliability. You have demonstrated ability in technical writing, with at least 3 years of experience creating detailed technical documentation, RFCs, and tech specs that clearly communic",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer",
-   "company": "BeyondTrust",
-   "title": "Sr Software Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-02",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "c#"
-   ],
-   "years": null,
-   "snippet": "Headquarters: Remote United Kingdom BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. What You’ll Do Design, build, and maintain a highly performant and resilient customer-facing client solution Contribute to the design of systems and provide technical leadership for projects with increasing complexity Review functional and technical requirements to identify gaps, and limitations, propose simplifications and communicate ideas effectively with cross-functional teams Bridge the gap betwee",
    "score": 53
   },
   {

@@ -1,24 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-12T16:05:37.732Z",
+ "generatedAt": "2026-12-13T06:39:03.088Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 105,
+ "matchingNow": 102,
  "newCount": 0,
- "closedCount": 1,
- "jobs": [
-  {
-   "key": "greenhouse:bitwarden:7886191003",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-12T00:51:14.002Z",
-   "company": "Bitwarden",
-   "title": "Lead Software Engineer (Priv Controls)",
-   "url": "https://bitwarden.com/careers/7886191003/?gh_jid=7886191003",
-   "source": "greenhouse:bitwarden",
-   "closedOn": "2026-12-12"
-  }
- ]
+ "closedCount": 0,
+ "jobs": []
 }

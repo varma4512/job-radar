@@ -1,13 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-12T16:05:37.732Z",
+ "generatedAt": "2026-12-13T06:39:03.088Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 66,
- "newCount": 0,
+ "matchingNow": 65,
+ "newCount": 2,
  "closedCount": 0,
  "jobs": [
   {
@@ -539,6 +539,30 @@
    "score": 74
   },
   {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde",
+   "company": "Databricks",
+   "title": "Forward Deployed Engineer (FDE)",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-12",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "javascript",
+    "typescript",
+    "full-stack"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "java"
+   ],
+   "years": "3+ years",
+   "snippet": "Headquarters: Remote - India P-1619 As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 3+ years experience in software engineering or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong En",
+   "score": 69
+  },
+  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
    "company": "GitLab",
    "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
@@ -645,55 +669,6 @@
    "score": 69
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer",
-   "company": "Doximity",
-   "title": "Senior Software Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/doximity-senior-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-03",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "full stack",
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "ruby on rails",
-    "go"
-   ],
-   "years": null,
-   "snippet": "Headquarters: San Francisco, CA or Remote (U.S.) Location : This role is remote in the United States, Canada, or some countries in South America. We’re looking for a pragmatic senior full-stack Software Engineer to help build and maintain it as part of our fully remote team. About You You have a solid foundation in Ruby on Rails and substantial experience working across the full stack, including a modern JavaScript frontend. Experience with Vue.js preferred. You’re up for the challenge of scaling distributed systems to support millions of operations per day. You thrive in a remote-first enviro",
-   "score": 69
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/carrot-software-engineer",
-   "company": "Carrot",
-   "title": "Software Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-02",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "agentic",
-    "typescript",
-    "react",
-    "full-stack"
-   ],
-   "otherStack": [
-    "go",
-    "c#",
-    ".net"
-   ],
-   "years": "2+ years",
-   "snippet": "Headquarters: Remote About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. Carrot's comprehensive clinical program delivers industry-leading cost savings for plan sponsors and award-winning experiences and improved outcomes for millions of people worldwide. The company is regularly cited by leading global outlets — including The Economist, Bloomberg, The Wall Street Journal, NPR, ABC News, and Harvard Business Review — as a leading voice on d",
-   "score": 69
-  },
-  {
    "key": "ashby:railway:6ddcfe47-6cce-469b-ba6d-4f0e83440c9d",
    "company": "Railway",
    "title": "Senior Full-Stack Engineer - Product",
@@ -760,6 +735,30 @@
    "years": null,
    "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Have experience working with remote teams and Open Source communities. - Have a passion and experience for correct systems that work, and have the experience in the tools to make that happen: Deterministic Simulation Testing, formal verification methods, fuzz and differential testing, etc. - Have experience deploying, operating and debugging large scale software systems in production in cloud environments such as AWS & Kubernetes - Have experience improving the observability",
    "score": 66
+  },
+  {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1",
+   "company": "Reddit",
+   "title": "Senior Software Engineer, Ads",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-12",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "full stack",
+    "full-stack"
+   ],
+   "otherStack": [
+    "go",
+    "python",
+    "scala",
+    "java"
+   ],
+   "years": "3+ years",
+   "snippet": "Headquarters: Remote - Ontario, Canada Reddit is a community of communities. No worries: You can apply to work remotely in any country in which we have a physical presence. Team Description Reddit is poised to rapidly innovate and grow like no other time in its history. We’re currently hiring across three distinct teams: Ad Safety & Verification Team The mission of the Ads Safety & Verification team is to protect the Reddit ads ecosystem so that users have a safe ads experience and legitimate advertisers trust Reddit. They focus on high-visibility, awareness-driven solutions that create memora",
+   "score": 61
   },
   {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech",
@@ -1054,26 +1053,6 @@
    ],
    "years": null,
    "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. You will work as part of the Product Growt",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer",
-   "company": "BeyondTrust",
-   "title": "Sr Software Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-02",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "c#"
-   ],
-   "years": null,
-   "snippet": "Headquarters: Remote United Kingdom BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. What You’ll Do Design, build, and maintain a highly performant and resilient customer-facing client solution Contribute to the design of systems and provide technical leadership for projects with increasing complexity Review functional and technical requirements to identify gaps, and limitations, propose simplifications and communicate ideas effectively with cross-functional teams Bridge the gap betwee",
    "score": 53
   },
   {
