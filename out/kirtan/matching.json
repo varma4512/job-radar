@@ -1,13 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-13T06:39:03.088Z",
+ "generatedAt": "2026-12-13T23:09:01.494Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 65,
- "newCount": 2,
+ "newCount": 1,
  "closedCount": 0,
  "jobs": [
   {
@@ -330,6 +330,30 @@
    "score": 79
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/peakflo/jobs/technical-operations-ai-automation-engineer-india-remote",
+   "company": "Peakflo",
+   "title": "Technical Operations & AI Automation Engineer - (India/Remote)",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/peakflo/jobs/technical-operations-ai-automation-engineer-india-remote?utm_source=api",
+   "postedAt": "2026-12-13",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "agentic",
+    "ai agent",
+    "ai agents",
+    "llm"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": "2+ years",
+   "snippet": "Technical-Operations-Engineer Site-Reliability-Engineer DevOps-Engineer AI-Engineer Backend-Engineer AI-Automation-Engineer AI-ML-Automation-Engineer Operations-AI-Engineer AI-Automations-Engineer Automation-Engineer 🚀 Who we are & What we’re building Peakflo is a rapidly growing Agentic AI company. Our momentum and impact have been recognized globally by top tech and finance publications: TechCrunch Exclusive: Peakflo ’s bid to build business payments for Southeast Asia attracts capital, customers PYMNTS: Peakflo Raises $4.1M in Seed Funding to streamline vendor payments Grit Daily: Latest F",
+   "score": 79
+  },
+  {
    "key": "recruitee:tether:2609045",
    "company": "Tether (Holepunch)",
    "title": "AI Research Engineer (Model Compression & Quantization)",
@@ -646,26 +670,6 @@
    "otherStack": [],
    "years": null,
    "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve the authentication of the right user. Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. With the product now in cu",
-   "score": 69
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer",
-   "company": "Mercury",
-   "title": "Senior Full-Stack Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-03",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "react",
-    "typescript"
-   ],
-   "otherStack": [],
-   "years": "3-7 years",
-   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. At Mercury, we are committed to crafting an exceptional banking* experience for startups. Partner closely with designers and product leaders to ship lovable experiences. Join a team of experienced product engineers within one of our Mercury product groups such as Banking, Experiences, Expansion, or Risk. The ideal candidate for the role: Has 3-7 years of f",
    "score": 69
   },
   {

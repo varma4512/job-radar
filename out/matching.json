@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-13T06:39:03.088Z",
+ "generatedAt": "2026-12-13T23:09:01.494Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 102,
- "newCount": 0,
+ "newCount": 2,
  "closedCount": 0,
  "jobs": [
   {
@@ -751,6 +751,30 @@
    "score": 69
   },
   {
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde",
+   "company": "Databricks",
+   "title": "Senior Forward Deployed Engineer (Sr FDE)",
+   "location": "Anywhere in the World",
+   "where": "remote-global",
+   "url": "https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-13",
+   "source": "We Work Remotely (full-stack)",
+   "tier": "board",
+   "stack": [
+    "javascript",
+    "typescript",
+    "full-stack"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "java"
+   ],
+   "years": "6+ years",
+   "snippet": "Headquarters: Remote - India P-1620 As a Senior Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 6+ years of experience in software engineering , data engineering, or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent p",
+   "score": 69
+  },
+  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
    "company": "GitLab",
    "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
@@ -1033,6 +1057,28 @@
    "score": 66
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-security-platform-5903768307",
+   "company": "Sezzle",
+   "title": "Senior Software Engineer, Security Platform",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-security-platform-5903768307?utm_source=api",
+   "postedAt": "2026-12-13",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "typescript"
+   ],
+   "otherStack": [
+    "go",
+    "python",
+    "golang"
+   ],
+   "years": "6+ years",
+   "snippet": "Software-Engineer Security-Engineer Backend-Engineer DevSecOps-Engineer Platform-Engineer Senior-Cloud-Security-Software-Engineer Security-Platform-Engineer Security-Software-Engineer The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle : With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-chang",
+   "score": 63
+  },
+  {
    "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer",
    "company": "Dropbox",
    "title": "Senior Backend Product Software Engineer",
@@ -1143,27 +1189,6 @@
    ],
    "years": "5+ years",
    "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In Renaissance Florence, wealthy merchants faced a dilemma: where could they safely store their gold without it sitting idle. This groundbreaking approach allowed depositors to earn tangible returns on their wealth, offering a sophisticated alternative to traditional, static storage. Mercury brings that same spirit to building an exceptional banking* experience for all. Treasury is a team of full-stack engineers that are building the end to end onboarding, portfolio recommendation, dashboard, ",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/juniper-square-principal-engineer-india",
-   "company": "Juniper Square",
-   "title": "Principal Engineer - India",
-   "location": "Asia Only",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/juniper-square-principal-engineer-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-03",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "javascript"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": "13 to 17 years",
-   "snippet": "Headquarters: India About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. We’re the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, we’ve built the scale to match our ambition. Founder-led since 2014, backed by $350M+ in funding, and now 1,000+ employees strong, we’re building a company designed to shape the futu",
    "score": 61
   },
   {
@@ -1541,24 +1566,6 @@
    ],
    "years": null,
    "snippet": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. You will own your scope end to end: from raw requirements all the way through to large-scale production systems that satisfy legal invariants and unlock new possibilities. Key responsibilities Build and operate dedicated cloud infrastructure, storage, and data pipelines for specialized workloads that can't run on general-purpose systems Design architectures with excellent security, privacy, reli",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer",
-   "company": "Mercury",
-   "title": "Senior Infrastructure Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-03",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [],
-   "years": "5+ years",
-   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Imagine being a pioneer, venturing through the uncharted territories of the cloud. Must haves: You have 5+ years of experience with AWS. You have extensive experience, ideally 3 years or more, with observability and monitoring tools like Prometheus, Grafana, and OpenTelemetry, optimizing system performance and reliability. You have demonstrated ability in technical writing, with at least 3 years of experience creating detailed technical documentation, RFCs, and tech specs that clearly communic",
    "score": 53
   },
   {

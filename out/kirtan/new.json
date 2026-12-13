@@ -1,62 +1,38 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-13T06:39:03.088Z",
+ "generatedAt": "2026-12-13T23:09:01.494Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 65,
- "newCount": 2,
+ "newCount": 1,
  "closedCount": 0,
  "jobs": [
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde",
-   "company": "Databricks",
-   "title": "Forward Deployed Engineer (FDE)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-12",
-   "source": "We Work Remotely (full-stack)",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/peakflo/jobs/technical-operations-ai-automation-engineer-india-remote",
+   "company": "Peakflo",
+   "title": "Technical Operations & AI Automation Engineer - (India/Remote)",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/peakflo/jobs/technical-operations-ai-automation-engineer-india-remote?utm_source=api",
+   "postedAt": "2026-12-13",
+   "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "javascript",
-    "typescript",
-    "full-stack"
+    "agentic",
+    "ai agent",
+    "ai agents",
+    "llm"
    ],
    "otherStack": [
     "scala",
-    "python",
-    "java"
+    "python"
    ],
-   "years": "3+ years",
-   "snippet": "Headquarters: Remote - India P-1619 As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 3+ years experience in software engineering or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong En",
-   "score": 69
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1",
-   "company": "Reddit",
-   "title": "Senior Software Engineer, Ads",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-12",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full stack",
-    "full-stack"
-   ],
-   "otherStack": [
-    "go",
-    "python",
-    "scala",
-    "java"
-   ],
-   "years": "3+ years",
-   "snippet": "Headquarters: Remote - Ontario, Canada Reddit is a community of communities. No worries: You can apply to work remotely in any country in which we have a physical presence. Team Description Reddit is poised to rapidly innovate and grow like no other time in its history. We’re currently hiring across three distinct teams: Ad Safety & Verification Team The mission of the Ads Safety & Verification team is to protect the Reddit ads ecosystem so that users have a safe ads experience and legitimate advertisers trust Reddit. They focus on high-visibility, awareness-driven solutions that create memora",
-   "score": 61
+   "years": "2+ years",
+   "snippet": "Technical-Operations-Engineer Site-Reliability-Engineer DevOps-Engineer AI-Engineer Backend-Engineer AI-Automation-Engineer AI-ML-Automation-Engineer Operations-AI-Engineer AI-Automations-Engineer Automation-Engineer 🚀 Who we are & What we’re building Peakflo is a rapidly growing Agentic AI company. Our momentum and impact have been recognized globally by top tech and finance publications: TechCrunch Exclusive: Peakflo ’s bid to build business payments for Southeast Asia attracts capital, customers PYMNTS: Peakflo Raises $4.1M in Seed Funding to streamline vendor payments Grit Daily: Latest F",
+   "score": 79
   }
  ]
 }
