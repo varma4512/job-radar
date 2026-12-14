@@ -1,13 +1,24 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-13T23:09:01.494Z",
+ "generatedAt": "2026-12-14T16:23:17.502Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 102,
+ "matchingNow": 100,
  "newCount": 2,
- "closedCount": 0,
- "jobs": []
+ "closedCount": 1,
+ "jobs": [
+  {
+   "key": "greenhouse:celigo:8119133",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-13T23:09:01.494Z",
+   "company": "Celigo",
+   "title": "Senior Developer ",
+   "url": "https://job-boards.greenhouse.io/celigo/jobs/8119133",
+   "source": "greenhouse:celigo",
+   "closedOn": "2026-12-14"
+  }
+ ]
 }

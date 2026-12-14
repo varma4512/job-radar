@@ -1,12 +1,12 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-13T23:09:01.494Z",
+ "generatedAt": "2026-12-14T16:23:17.502Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 65,
+ "matchingNow": 62,
  "newCount": 1,
  "closedCount": 0,
  "jobs": [
@@ -154,6 +154,29 @@
    "score": 84
   },
   {
+   "key": "lever:gohighlevel:92002249-671d-4d08-96b0-e87c1d6082cb",
+   "company": "HighLevel",
+   "title": "Software Development Engineer II - CRM",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/gohighlevel/92002249-671d-4d08-96b0-e87c1d6082cb",
+   "postedAt": "2026-09-17",
+   "source": "lever:gohighlevel",
+   "tier": "W",
+   "stack": [
+    "agentic",
+    "node.js",
+    "typescript"
+   ],
+   "otherStack": [
+    "scala",
+    "go"
+   ],
+   "years": "2+ years",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. Who wants to know what a queue looks like when it's absorbing a 10x burst, what an index does at 1.5 TB, what \"eventually consistent\" actually means when a customer is staring at the screen. Responsibilities:: Build and ship features in Node.js / Go services that sit on real pro",
+   "score": 84
+  },
+  {
    "key": "lever:gohighlevel:254ef24c-ff4b-42c9-8b43-603e55e650a3",
    "company": "HighLevel",
    "title": "Software Development Engineer II (Fullstack) - Contacts",
@@ -181,6 +204,29 @@
    "score": 84
   },
   {
+   "key": "lever:gohighlevel:39718784-e43b-43b6-9fee-5a33975e7640",
+   "company": "HighLevel",
+   "title": "Sr. SDE - Platform",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/gohighlevel/39718784-e43b-43b6-9fee-5a33975e7640",
+   "postedAt": "2026-09-25",
+   "source": "lever:gohighlevel",
+   "tier": "W",
+   "stack": [
+    "agentic",
+    "node.js",
+    "typescript"
+   ],
+   "otherStack": [
+    "scala",
+    "go"
+   ],
+   "years": "4+ years",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. The Threads & Composer team owns the inbox and composer surfaces, and the backend services that deliver and store those interactions.You’ll work across Node.js microservices, GCP-based infra (GKE, Pub/Sub, Cloud Tasks), and MongoDB/Firestore storage layers, ensuring every messag",
+   "score": 84
+  },
+  {
    "key": "lever:gohighlevel:225f9dfc-2b20-45a3-a315-ac248b314c9c",
    "company": "HighLevel",
    "title": "Sr. SDE (Email)",
@@ -191,6 +237,7 @@
    "source": "lever:gohighlevel",
    "tier": "W",
    "stack": [
+    "agentic",
     "node.js",
     "nestjs",
     "llm",
@@ -204,7 +251,7 @@
     "golang"
    ],
    "years": "4+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. About the Team: The Email team owns the Email platform behind HighLevel's email experience, which powers 40M+ emails a day. We are responsible for: Email Platform: The Vue.js apps used to design, compose and send emails, plus the Node.js/NestJS services behind them. Email Statis",
    "score": 84
   },
   {
@@ -219,6 +266,7 @@
    "tier": "W",
    "stack": [
     "fullstack",
+    "agentic",
     "full stack",
     "node.js",
     "node"
@@ -227,7 +275,7 @@
     "scala"
    ],
    "years": "4-5+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. About the Role We are looking for a highly skilled and experienced Full Stack Senior Software Engineer (SDE-3) to join our team. You must be comfortable going deep in any part of the stack, whether it's optimizing backend performance, scaling infrastructure, improving frontend r",
    "score": 84
   },
   {
@@ -241,6 +289,7 @@
    "source": "lever:gohighlevel",
    "tier": "W",
    "stack": [
+    "agentic",
     "full stack",
     "node.js",
     "nestjs",
@@ -252,7 +301,7 @@
     "scala"
    ],
    "years": "4+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. About the Role: We’re hiring a Senior Full Stack Engineer to design, build, and scale the backend systems and frontend interfaces that power the Threads & Composer experience inside HighLevel Conversations. You’ll spend most of your time on backend and API design, data flows, an",
    "score": 84
   },
   {
@@ -266,6 +315,7 @@
    "source": "lever:gohighlevel",
    "tier": "W",
    "stack": [
+    "agentic",
     "fullstack",
     "full stack",
     "typescript",
@@ -278,7 +328,7 @@
     "scala"
    ],
    "years": "4+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. This includes working on authentication, authorization, and complex permission hierarchies across a multi-tenant SaaS platform.You’ll collaborate cross-functionally to deliver reliable, performant, and secure experiences for millions of users. This role is ideal for someone who ",
    "score": 84
   },
   {
@@ -292,6 +342,7 @@
    "source": "lever:gohighlevel",
    "tier": "W",
    "stack": [
+    "agentic",
     "ai agents",
     "rag",
     "javascript",
@@ -303,7 +354,7 @@
     "scala"
    ],
    "years": "4 + years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. Qualifications: • Strong proficiency in JavaScript and Node.js for backend development. • Experience with AI platforms like OpenAI, Hugging Face, vector databases (e.g., Pinecone, Weaviate), and RAG systems. • 4 + years of software development experience, including 1.5+ years in",
    "score": 84
   },
   {
@@ -327,30 +378,6 @@
    ],
    "years": "2–4 years",
    "snippet": "Cin7 India is proud of our culture and has been officially recognised with Great Place to Work® Certification™. This role focuses on .NET development across .NET Framework, .NET, and ASP.NET MVC applications, with frontend work using JavaScript, HTML, and CSS. This position requires that you reside in Ahmedabad or Pune, India. Use AI coding assistants and agentic tools such as GitHub Copilot, Claude Code, or Cursor as part of your daily workflow for code generation, debugging, test writing, and code review, while maintaining full ownership of the code you ship. Collaborate with product manager",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/peakflo/jobs/technical-operations-ai-automation-engineer-india-remote",
-   "company": "Peakflo",
-   "title": "Technical Operations & AI Automation Engineer - (India/Remote)",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/peakflo/jobs/technical-operations-ai-automation-engineer-india-remote?utm_source=api",
-   "postedAt": "2026-12-13",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "agentic",
-    "ai agent",
-    "ai agents",
-    "llm"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": "2+ years",
-   "snippet": "Technical-Operations-Engineer Site-Reliability-Engineer DevOps-Engineer AI-Engineer Backend-Engineer AI-Automation-Engineer AI-ML-Automation-Engineer Operations-AI-Engineer AI-Automations-Engineer Automation-Engineer 🚀 Who we are & What we’re building Peakflo is a rapidly growing Agentic AI company. Our momentum and impact have been recognized globally by top tech and finance publications: TechCrunch Exclusive: Peakflo ’s bid to build business payments for Southeast Asia attracts capital, customers PYMNTS: Peakflo Raises $4.1M in Seed Funding to streamline vendor payments Grit Daily: Latest F",
    "score": 79
   },
   {
@@ -394,50 +421,6 @@
    "years": "3+ years",
    "snippet": "Coinbase is a remote-first, but not remote-only company. Manage individual projects priorities, deadlines and deliverables with your technical expertise Mentor and train other team members on design techniques and coding standards Articulate a long term vision for maintaining and scaling our backend systems and the teams running them. Required Skills and Experience: You have at least 3+ years of experience in software engineering You’ve designed, built, scaled and maintained production services, and know how to compose a service oriented architecture. Position ID: P77743 #LI-Remote Pay Transpa",
    "score": 78
-  },
-  {
-   "key": "lever:gohighlevel:92002249-671d-4d08-96b0-e87c1d6082cb",
-   "company": "HighLevel",
-   "title": "Software Development Engineer II - CRM",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/92002249-671d-4d08-96b0-e87c1d6082cb",
-   "postedAt": "2026-09-17",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [
-    "node.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "go"
-   ],
-   "years": "2+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
-   "score": 76
-  },
-  {
-   "key": "lever:gohighlevel:39718784-e43b-43b6-9fee-5a33975e7640",
-   "company": "HighLevel",
-   "title": "Sr. SDE - Platform",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/39718784-e43b-43b6-9fee-5a33975e7640",
-   "postedAt": "2026-09-25",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [
-    "node.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "go"
-   ],
-   "years": "4+ years",
-   "snippet": "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of shared infrastructure at scale. With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our people With over 2,000 team members across 10+ countries, HighLevel operates as a global, remote-first organization built for speed and own",
-   "score": 76
   },
   {
    "key": "ashby:surveymonkey:ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
@@ -765,27 +748,6 @@
    "score": 61
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech",
-   "company": "Anthropic",
-   "title": "Senior+ Software Engineer, Legal Tech",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-07",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "llm",
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": null,
-   "snippet": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. You will own your scope end to end: from raw requirements all the way through to large-scale production systems that satisfy legal invariants and unlock new possibilities. Key responsibilities Build and operate dedicated cloud infrastructure, storage, and data pipelines for specialized workloads that can't run on general-purpose systems Design architectures with excellent security, privacy, reli",
-   "score": 61
-  },
-  {
    "key": "ashby:SigNoz:19c0a105-ac7d-445c-bc31-0af3294c694d",
    "company": "SigNoz",
    "title": "Growth Engineer, Open Source",
@@ -978,26 +940,6 @@
    "score": 53
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/anthropic-data-center-electrical-engineer",
-   "company": "Anthropic",
-   "title": "Data Center Electrical Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-electrical-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-11",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "go"
-   ],
-   "years": "3+ years",
-   "snippet": "Headquarters: Remote-Friendly (Travel Required), United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. You'll like it here if: You've delivered large sites and come away with a list of things you'd do differently. You can tell a requirement that protects people or uptime from one that's only habit. You don't need experience with them; we'll get you up to speed quickly. You'll work closely with our hardware and compute teams to turn accelerator requirements into electrical design criteria, and with supply chain to create options in a c",
-   "score": 53
-  },
-  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1",
    "company": "Tailscale",
    "title": "Security Software Engineer",
@@ -1016,26 +958,6 @@
    ],
    "years": null,
    "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. iOS, Android, web, Windows, macOS, Linux) ",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer",
-   "company": "Anthropic",
-   "title": "Manufacturing Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-manufacturing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "go"
-   ],
-   "years": null,
-   "snippet": "Headquarters: Remote-Friendly, United States About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. You don't need experience with them; we'll get you up to speed quickly. You're a strong generalist who picks up whatever the problem needs, across disciplines. What we're looking for 5+ years of manufacturing or process engineering on complex electromechanical or electronics hardware, such as vehicles, aerospace, consumer electronics or robotics, at a contract manufacturer or in-house. A track record that speaks for itself matters more than years. A s",
    "score": 53
   },
   {
@@ -1058,6 +980,26 @@
    "years": null,
    "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. You will work as part of the Product Growt",
    "score": 53
+  },
+  {
+   "key": "greenhouse:bitwarden:7886272003",
+   "company": "Bitwarden",
+   "title": "Senior Software Engineer",
+   "location": "Noida; Noida",
+   "where": "india-office",
+   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
+   "postedAt": "2026-09-21",
+   "source": "greenhouse:bitwarden",
+   "tier": "W",
+   "stack": [
+    "javascript",
+    "typescript",
+    "node.js"
+   ],
+   "otherStack": [],
+   "years": "4–8 years",
+   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, SDET, or software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise- UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and hand",
+   "score": 49
   },
   {
    "key": "greenhouse:bitwarden:8196573003",

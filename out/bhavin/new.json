@@ -1,60 +1,57 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-13T23:09:01.494Z",
+ "generatedAt": "2026-12-14T16:23:17.502Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 102,
+ "matchingNow": 100,
  "newCount": 2,
- "closedCount": 0,
+ "closedCount": 1,
  "jobs": [
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde",
-   "company": "Databricks",
-   "title": "Senior Forward Deployed Engineer (Sr FDE)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/databricks-senior-forward-deployed-engineer-sr-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-13",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
+   "key": "greenhouse:bitwarden:7886272003",
+   "company": "Bitwarden",
+   "title": "Senior Software Engineer",
+   "location": "Noida; Noida",
+   "where": "india-office",
+   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
+   "postedAt": "2026-09-21",
+   "source": "greenhouse:bitwarden",
+   "tier": "W",
    "stack": [
     "javascript",
     "typescript",
+    "node.js"
+   ],
+   "otherStack": [],
+   "years": "4–8 years",
+   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, SDET, or software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise- UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and hand",
+   "score": 49
+  },
+  {
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4762060005",
+   "company": "Razorpay",
+   "title": "Lead Software Development Engineer",
+   "location": "Bengaluru; Payments",
+   "where": "india-office",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005",
+   "postedAt": "2026-12-14",
+   "source": "greenhouse:razorpaysoftwareprivatelimited",
+   "tier": "B",
+   "stack": [
     "full-stack"
    ],
    "otherStack": [
     "scala",
-    "python",
-    "java"
+    "golang",
+    "java",
+    "python"
    ],
-   "years": "6+ years",
-   "snippet": "Headquarters: Remote - India P-1620 As a Senior Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 6+ years of experience in software engineering , data engineering, or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent p",
-   "score": 69
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-security-platform-5903768307",
-   "company": "Sezzle",
-   "title": "Senior Software Engineer, Security Platform",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-security-platform-5903768307?utm_source=api",
-   "postedAt": "2026-12-13",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "go",
-    "python",
-    "golang"
-   ],
-   "years": "6+ years",
-   "snippet": "Software-Engineer Security-Engineer Backend-Engineer DevSecOps-Engineer Platform-Engineer Senior-Cloud-Security-Software-Engineer Security-Platform-Engineer Security-Software-Engineer The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle : With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-chang",
-   "score": 63
+   "years": "5+ years",
+   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
+   "score": 23
   }
  ]
 }
