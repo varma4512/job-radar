@@ -1,24 +1,44 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-14T16:23:17.502Z",
+ "generatedAt": "2026-12-15T13:02:34.980Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 100,
+ "matchingNow": 96,
  "newCount": 2,
- "closedCount": 1,
+ "closedCount": 3,
  "jobs": [
   {
-   "key": "greenhouse:celigo:8119133",
+   "key": "greenhouse:twilio:8007449",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13T23:09:01.494Z",
-   "company": "Celigo",
-   "title": "Senior Developer ",
-   "url": "https://job-boards.greenhouse.io/celigo/jobs/8119133",
-   "source": "greenhouse:celigo",
-   "closedOn": "2026-12-14"
+   "lastSeen": "2026-12-14T16:23:17.502Z",
+   "company": "Twilio",
+   "title": "Senior/Staff Applied Research Software Engineer",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8007449",
+   "source": "greenhouse:twilio",
+   "closedOn": "2026-12-15"
+  },
+  {
+   "key": "greenhouse:bitwarden:8196573003",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-14T16:23:17.502Z",
+   "company": "Bitwarden",
+   "title": "Senior Software Engineer - Rust & Typescript",
+   "url": "https://bitwarden.com/careers/8196573003/?gh_jid=8196573003",
+   "source": "greenhouse:bitwarden",
+   "closedOn": "2026-12-15"
+  },
+  {
+   "key": "ashby:sarvam:f46a00ea-a25b-478d-92b9-7a2deb129f5b",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-14T16:23:17.502Z",
+   "company": "Sarvam AI",
+   "title": "Software Development Engineer 2, API",
+   "url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
+   "source": "ashby:sarvam",
+   "closedOn": "2026-12-15"
   }
  ]
 }

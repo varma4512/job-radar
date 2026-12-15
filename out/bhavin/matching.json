@@ -1,38 +1,15 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-14T16:23:17.502Z",
+ "generatedAt": "2026-12-15T13:02:34.980Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 100,
+ "matchingNow": 96,
  "newCount": 2,
- "closedCount": 1,
+ "closedCount": 3,
  "jobs": [
-  {
-   "key": "greenhouse:twilio:8007449",
-   "company": "Twilio",
-   "title": "Senior/Staff Applied Research Software Engineer",
-   "location": "Remote - India; Remote - India",
-   "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8007449",
-   "postedAt": "2026-06-16",
-   "source": "greenhouse:twilio",
-   "tier": "A",
-   "stack": [
-    "full stack",
-    "javascript",
-    "node.js"
-   ],
-   "otherStack": [
-    "python",
-    "java"
-   ],
-   "years": "5+ years",
-   "snippet": "We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Also, while we are a remote-first company, you may be asked to report in person on an a",
-   "score": 94
-  },
   {
    "key": "greenhouse:twilio:7966928",
    "company": "Twilio",
@@ -840,29 +817,6 @@
    "score": 69
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/databricks-sr-forward-deployed-engineer-fde-digital-native-business",
-   "company": "Databricks",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/databricks-sr-forward-deployed-engineer-fde-digital-native-business?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-05",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "javascript",
-    "typescript",
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": "6+ years",
-   "snippet": "Headquarters: Remote - California CSQ227R258 As a Forward Deployed Engineer (FDE), you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks Platform. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 6+ years of experience in data engineering, data platforms & analytics, or software engineering Comfortable writing code in either Python, Scala, JavaScript/TypeScript, and moder",
-   "score": 69
-  },
-  {
    "key": "lever:gohighlevel:ab0b9373-1219-4194-ae9a-6bdf50891749",
    "company": "HighLevel",
    "title": "Software Development Engineer III (CRM - Opportunities)",
@@ -1507,26 +1461,6 @@
    "score": 53
   },
   {
-   "key": "greenhouse:bitwarden:7886272003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
-   "postedAt": "2026-09-21",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
-   "stack": [
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": "4–8 years",
-   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, SDET, or software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise- UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and hand",
-   "score": 49
-  },
-  {
    "key": "ashby:SigNoz:19c0a105-ac7d-445c-bc31-0af3294c694d",
    "company": "SigNoz",
    "title": "Growth Engineer, Open Source",
@@ -1568,27 +1502,6 @@
    ],
    "years": "10+ years",
    "snippet": "The result is trusted decisions, consistent buyer experiences, and profitable growth. Your impact will extend beyond individual code contributions: you will mentor senior technical talent, build alignment across teams, and serve as the AI engineering champion for our India organization while keeping solutions secure, responsible, maintainable, and grounded in measurable business outcomes. Identify and prioritize opportunities to apply AI across discovery, requirements refinement, architecture, coding, testing, code review, documentation, release, troubleshooting, and support workflows. Establi",
-   "score": 41
-  },
-  {
-   "key": "greenhouse:bitwarden:8196573003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer - Rust & Typescript",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/8196573003/?gh_jid=8196573003",
-   "postedAt": "2026-11-11",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
-   "stack": [
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [
-    "rust"
-   ],
-   "years": "4–6+ years",
-   "snippet": "You will work across TypeScript, Electron, and Rust to deliver features such as Autotype, the SSH agent, and desktop integrations on Windows, macOS, and Linux. This role is for an engineer who is comfortable owning work on both sides of the TypeScript–Rust boundary. WHAT YOU WILL DO Design, build, and maintain desktop features using TypeScript, Electron, and Rust. Partner with Product, Design, QA, Platform, and Vault teams to deliver reliable, accessible user experiences. WHAT YOU BRING 4–6+ years of professional software engineering experience, including production experience with both TypeSc",
    "score": 41
   },
   {
@@ -1905,25 +1818,22 @@
    "score": 23
   },
   {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4762060005",
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4746961005",
    "company": "Razorpay",
    "title": "Lead Software Development Engineer",
-   "location": "Bengaluru; Payments",
+   "location": "Bengaluru; Platforms | Bengaluru; Payments",
    "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005",
-   "postedAt": "2026-12-14",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
+   "postedAt": "2026-10-23",
    "source": "greenhouse:razorpaysoftwareprivatelimited",
    "tier": "B",
    "stack": [
     "full-stack"
    ],
    "otherStack": [
-    "scala",
-    "golang",
-    "java",
-    "python"
+    "scala"
    ],
-   "years": "5+ years",
+   "years": null,
    "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
    "score": 23
   },
@@ -1970,23 +1880,24 @@
    "score": 23
   },
   {
-   "key": "ashby:sarvam:f46a00ea-a25b-478d-92b9-7a2deb129f5b",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 2, API",
-   "location": "Bengaluru; India",
+   "key": "ashby:tekion:92b0016e-c358-4ddf-93f5-a02270a229e9",
+   "company": "Tekion",
+   "title": "Senior Performance Engineer",
+   "location": "Bangalore HQ; India",
    "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
-   "postedAt": "2026-12-03",
-   "source": "ashby:sarvam",
+   "url": "https://jobs.ashbyhq.com/Tekion/92b0016e-c358-4ddf-93f5-a02270a229e9",
+   "postedAt": "2026-12-15",
+   "source": "ashby:tekion",
    "tier": "B",
    "stack": [
-    "full-stack"
+    "javascript"
    ],
    "otherStack": [
+    "scala",
     "python"
    ],
-   "years": null,
-   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. We are hiring Backend Engineers for our API team, responsible for exposing and managing a family of ML models — ASR, TTS, LLM, Vision, and more — over high-performance APIs. • Architect low-latency, fault-tolerant, and secure backend systems for r",
+   "years": "5–8 years",
+   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • 5–8 years of experience in",
    "score": 23
   },
   {

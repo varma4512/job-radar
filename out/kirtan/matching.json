@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-14T16:23:17.502Z",
+ "generatedAt": "2026-12-15T13:02:34.980Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 62,
- "newCount": 1,
- "closedCount": 0,
+ "newCount": 3,
+ "closedCount": 2,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -381,6 +381,37 @@
    "score": 79
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india",
+   "company": "Outsourced Pro Global",
+   "title": "Full-Stack AI Engineer (React + NestJS) - INDIA",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api",
+   "postedAt": "2026-12-15",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "react",
+    "nestjs",
+    "typescript",
+    "next.js",
+    "node.js",
+    "express",
+    "llm",
+    "rag",
+    "ai agents",
+    "mcp",
+    "model context protocol"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": "3–5 years",
+   "snippet": "Full-Stack-Engineer AI-Engineer Software-Engineer Web-Developer Backend-Engineer Benefits: Service Fee: 150,000 INR per month - 200,000 INR per month (depending on experience) Location: Remote – India Job Type: Full Time | Day Shift (Sydney, Australia Time Zone) 28 days of paid time off per year Clear path for career growth and development Essential Requirements: 3–5 years of full-stack development experience building web applications with TypeScript, React or Next.js, and Node.js (NestJS, Express, or Fastify) , plus solid PostgreSQL and ORM ski lls (ideally Prisma), including schema design, m",
+   "score": 79
+  },
+  {
    "key": "recruitee:tether:2609045",
    "company": "Tether (Holepunch)",
    "title": "AI Research Engineer (Model Compression & Quantization)",
@@ -654,6 +685,26 @@
    "years": null,
    "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve the authentication of the right user. Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. With the product now in cu",
    "score": 69
+  },
+  {
+   "key": "ashby:sophos:f34c05ba-361c-4096-9982-1541ac8b4ed1",
+   "company": "Sophos",
+   "title": "Senior Identity Engineer",
+   "location": "India; India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/sophos/f34c05ba-361c-4096-9982-1541ac8b4ed1",
+   "postedAt": "2026-12-15",
+   "source": "ashby:sophos",
+   "tier": "W",
+   "stack": [
+    "ai agent"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": null,
+   "snippet": "- Configure and optimise Conditional Access, authentication, and MFA policies to balance security, usability, and business requirements. - Significant hands-on experience administering and engineering solutions in Microsoft Entra ID and Microsoft Active Directory. You've personally configured and administered these environments, not just designed them. - Proven experience implementing and troubleshooting identity protocols, including SAML, OIDC, OAuth, and SCIM. - Experience integrating enterprise applications with identity providers and governance platforms. - Desirable: Experience with a mod",
+   "score": 68
   },
   {
    "key": "ashby:railway:6ddcfe47-6cce-469b-ba6d-4f0e83440c9d",
@@ -982,47 +1033,6 @@
    "score": 53
   },
   {
-   "key": "greenhouse:bitwarden:7886272003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
-   "postedAt": "2026-09-21",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
-   "stack": [
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": "4–8 years",
-   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, SDET, or software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise- UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and hand",
-   "score": 49
-  },
-  {
-   "key": "greenhouse:bitwarden:8196573003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer - Rust & Typescript",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/8196573003/?gh_jid=8196573003",
-   "postedAt": "2026-11-11",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
-   "stack": [
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [
-    "rust"
-   ],
-   "years": "4–6+ years",
-   "snippet": "You will work across TypeScript, Electron, and Rust to deliver features such as Autotype, the SSH agent, and desktop integrations on Windows, macOS, and Linux. This role is for an engineer who is comfortable owning work on both sides of the TypeScript–Rust boundary. WHAT YOU WILL DO Design, build, and maintain desktop features using TypeScript, Electron, and Rust. Partner with Product, Design, QA, Platform, and Vault teams to deliver reliable, accessible user experiences. WHAT YOU BRING 4–6+ years of professional software engineering experience, including production experience with both TypeSc",
-   "score": 41
-  },
-  {
    "key": "greenhouse:hackerrank:7693789",
    "company": "HackerRank",
    "title": "Senior Backend Engineer",
@@ -1207,27 +1217,6 @@
    "score": 31
   },
   {
-   "key": "ashby:sarvam:f46a00ea-a25b-478d-92b9-7a2deb129f5b",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 2, API",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
-   "postedAt": "2026-12-03",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [
-    "full-stack",
-    "llm"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. We are hiring Backend Engineers for our API team, responsible for exposing and managing a family of ML models — ASR, TTS, LLM, Vision, and more — over high-performance APIs. • Architect low-latency, fault-tolerant, and secure backend systems for r",
-   "score": 31
-  },
-  {
    "key": "ashby:sarvam:72783205-b637-4431-9a0e-676a8223b063",
    "company": "Sarvam AI",
    "title": "Performance Engineer, Kernels",
@@ -1389,6 +1378,27 @@
    ],
    "years": null,
    "snippet": "Mindtickle was also recognized as AI-Based Sales Solution of the Year by the 2025 AI Breakthrough Awards and has received Stevie Awards for Technology Innovation and Customer Support Excellence. You'll automate evidence collection and control checks for our compliance frameworks, automate identity and endpoint security tasks, and build internal security tooling that the Information Security Specialists and Privacy & Compliance Specialist rely on. What You'll Drive: Automate evidence collection, control checks, and reporting for SOC 2, ISO, and privacy frameworks so compliance is continuous rat",
+   "score": 23
+  },
+  {
+   "key": "ashby:tekion:2023617b-6ebc-45a6-9585-665ae33fb734",
+   "company": "Tekion",
+   "title": "Performance Engineer I",
+   "location": "Bangalore HQ; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/Tekion/2023617b-6ebc-45a6-9585-665ae33fb734",
+   "postedAt": "2026-12-15",
+   "source": "ashby:tekion",
+   "tier": "B",
+   "stack": [
+    "javascript"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": "2–4 years",
+   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • Assists in diagnosing perf",
    "score": 23
   }
  ]

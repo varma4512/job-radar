@@ -1,56 +1,54 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-14T16:23:17.502Z",
+ "generatedAt": "2026-12-15T13:02:34.980Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 100,
+ "matchingNow": 96,
  "newCount": 2,
- "closedCount": 1,
+ "closedCount": 3,
  "jobs": [
   {
-   "key": "greenhouse:bitwarden:7886272003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
-   "postedAt": "2026-09-21",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
-   "stack": [
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": "4–8 years",
-   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, SDET, or software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise- UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and hand",
-   "score": 49
-  },
-  {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4762060005",
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4746961005",
    "company": "Razorpay",
    "title": "Lead Software Development Engineer",
-   "location": "Bengaluru; Payments",
+   "location": "Bengaluru; Platforms | Bengaluru; Payments",
    "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005",
-   "postedAt": "2026-12-14",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
+   "postedAt": "2026-10-23",
    "source": "greenhouse:razorpaysoftwareprivatelimited",
    "tier": "B",
    "stack": [
     "full-stack"
    ],
    "otherStack": [
+    "scala"
+   ],
+   "years": null,
+   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
+   "score": 23
+  },
+  {
+   "key": "ashby:tekion:92b0016e-c358-4ddf-93f5-a02270a229e9",
+   "company": "Tekion",
+   "title": "Senior Performance Engineer",
+   "location": "Bangalore HQ; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/Tekion/92b0016e-c358-4ddf-93f5-a02270a229e9",
+   "postedAt": "2026-12-15",
+   "source": "ashby:tekion",
+   "tier": "B",
+   "stack": [
+    "javascript"
+   ],
+   "otherStack": [
     "scala",
-    "golang",
-    "java",
     "python"
    ],
-   "years": "5+ years",
-   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
+   "years": "5–8 years",
+   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • 5–8 years of experience in",
    "score": 23
   }
  ]

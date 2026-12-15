@@ -1,34 +1,86 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-14T16:23:17.502Z",
+ "generatedAt": "2026-12-15T13:02:34.980Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 62,
- "newCount": 1,
- "closedCount": 0,
+ "newCount": 3,
+ "closedCount": 2,
  "jobs": [
   {
-   "key": "greenhouse:bitwarden:7886272003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
-   "postedAt": "2026-09-21",
-   "source": "greenhouse:bitwarden",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india",
+   "company": "Outsourced Pro Global",
+   "title": "Full-Stack AI Engineer (React + NestJS) - INDIA",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api",
+   "postedAt": "2026-12-15",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "react",
+    "nestjs",
+    "typescript",
+    "next.js",
+    "node.js",
+    "express",
+    "llm",
+    "rag",
+    "ai agents",
+    "mcp",
+    "model context protocol"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": "3–5 years",
+   "snippet": "Full-Stack-Engineer AI-Engineer Software-Engineer Web-Developer Backend-Engineer Benefits: Service Fee: 150,000 INR per month - 200,000 INR per month (depending on experience) Location: Remote – India Job Type: Full Time | Day Shift (Sydney, Australia Time Zone) 28 days of paid time off per year Clear path for career growth and development Essential Requirements: 3–5 years of full-stack development experience building web applications with TypeScript, React or Next.js, and Node.js (NestJS, Express, or Fastify) , plus solid PostgreSQL and ORM ski lls (ideally Prisma), including schema design, m",
+   "score": 79
+  },
+  {
+   "key": "ashby:sophos:f34c05ba-361c-4096-9982-1541ac8b4ed1",
+   "company": "Sophos",
+   "title": "Senior Identity Engineer",
+   "location": "India; India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/sophos/f34c05ba-361c-4096-9982-1541ac8b4ed1",
+   "postedAt": "2026-12-15",
+   "source": "ashby:sophos",
    "tier": "W",
    "stack": [
-    "javascript",
-    "typescript",
-    "node.js"
+    "ai agent"
    ],
-   "otherStack": [],
-   "years": "4–8 years",
-   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, SDET, or software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise- UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and hand",
-   "score": 49
+   "otherStack": [
+    "scala"
+   ],
+   "years": null,
+   "snippet": "- Configure and optimise Conditional Access, authentication, and MFA policies to balance security, usability, and business requirements. - Significant hands-on experience administering and engineering solutions in Microsoft Entra ID and Microsoft Active Directory. You've personally configured and administered these environments, not just designed them. - Proven experience implementing and troubleshooting identity protocols, including SAML, OIDC, OAuth, and SCIM. - Experience integrating enterprise applications with identity providers and governance platforms. - Desirable: Experience with a mod",
+   "score": 68
+  },
+  {
+   "key": "ashby:tekion:2023617b-6ebc-45a6-9585-665ae33fb734",
+   "company": "Tekion",
+   "title": "Performance Engineer I",
+   "location": "Bangalore HQ; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/Tekion/2023617b-6ebc-45a6-9585-665ae33fb734",
+   "postedAt": "2026-12-15",
+   "source": "ashby:tekion",
+   "tier": "B",
+   "stack": [
+    "javascript"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": "2–4 years",
+   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • Assists in diagnosing perf",
+   "score": 23
   }
  ]
 }

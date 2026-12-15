@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-14T16:23:17.502Z",
+ "generatedAt": "2026-12-15T13:02:34.980Z",
  "baseline": false,
  "sources": [
   {
    "name": "Atlan",
    "source": "ashby",
    "ok": true,
-   "ms": 135,
+   "ms": 92,
    "total": 10,
    "matched": 0
   },
@@ -16,23 +16,23 @@
    "name": "BitGo",
    "source": "greenhouse",
    "ok": true,
-   "ms": 158,
-   "total": 50,
+   "ms": 129,
+   "total": 48,
    "matched": 0
   },
   {
    "name": "Bitwarden",
    "source": "greenhouse",
    "ok": true,
-   "ms": 78,
-   "total": 34,
-   "matched": 3
+   "ms": 60,
+   "total": 30,
+   "matched": 1
   },
   {
    "name": "Celigo",
    "source": "greenhouse",
    "ok": true,
-   "ms": 68,
+   "ms": 50,
    "total": 10,
    "matched": 0
   },
@@ -40,15 +40,15 @@
    "name": "Cin7",
    "source": "lever",
    "ok": true,
-   "ms": 440,
-   "total": 18,
+   "ms": 1805,
+   "total": 17,
    "matched": 2
   },
   {
    "name": "Codal",
    "source": "greenhouse",
    "ok": true,
-   "ms": 75,
+   "ms": 45,
    "total": 24,
    "matched": 0
   },
@@ -56,15 +56,15 @@
    "name": "Coinbase",
    "source": "greenhouse",
    "ok": true,
-   "ms": 188,
-   "total": 245,
+   "ms": 181,
+   "total": 229,
    "matched": 1
   },
   {
    "name": "Composio",
    "source": "ashby",
    "ok": true,
-   "ms": 38,
+   "ms": 20,
    "total": 33,
    "matched": 0
   },
@@ -72,23 +72,23 @@
    "name": "Conga",
    "source": "greenhouse",
    "ok": true,
-   "ms": 139,
-   "total": 45,
+   "ms": 89,
+   "total": 47,
    "matched": 0
   },
   {
    "name": "ElevenLabs",
    "source": "ashby",
    "ok": true,
-   "ms": 42,
-   "total": 83,
+   "ms": 29,
+   "total": 90,
    "matched": 0
   },
   {
    "name": "Ema",
    "source": "ashby",
    "ok": true,
-   "ms": 37,
+   "ms": 22,
    "total": 42,
    "matched": 0
   },
@@ -96,7 +96,7 @@
    "name": "Exa",
    "source": "ashby",
    "ok": true,
-   "ms": 36,
+   "ms": 27,
    "total": 73,
    "matched": 0
   },
@@ -104,7 +104,7 @@
    "name": "Fingerprint",
    "source": "greenhouse",
    "ok": true,
-   "ms": 93,
+   "ms": 100,
    "total": 16,
    "matched": 0
   },
@@ -112,15 +112,15 @@
    "name": "Genea",
    "source": "greenhouse",
    "ok": true,
-   "ms": 70,
-   "total": 11,
+   "ms": 45,
+   "total": 10,
    "matched": 0
   },
   {
    "name": "Ghost",
    "source": "ashby",
    "ok": true,
-   "ms": 108,
+   "ms": 22,
    "total": 4,
    "matched": 0
   },
@@ -128,15 +128,15 @@
    "name": "Grafana Labs",
    "source": "greenhouse",
    "ok": true,
-   "ms": 143,
-   "total": 117,
+   "ms": 150,
+   "total": 119,
    "matched": 0
   },
   {
    "name": "HackerRank",
    "source": "greenhouse",
    "ok": true,
-   "ms": 77,
+   "ms": 51,
    "total": 30,
    "matched": 3
   },
@@ -144,7 +144,7 @@
    "name": "HighLevel",
    "source": "lever",
    "ok": true,
-   "ms": 310,
+   "ms": 366,
    "total": 84,
    "matched": 8
   },
@@ -152,15 +152,15 @@
    "name": "Himalayas",
    "source": "himalayas",
    "ok": true,
-   "ms": 2118,
+   "ms": 440,
    "total": 300,
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "Hyperproof",
    "source": "greenhouse",
    "ok": true,
-   "ms": 78,
+   "ms": 46,
    "total": 5,
    "matched": 1
   },
@@ -168,7 +168,7 @@
    "name": "Infisical",
    "source": "ashby",
    "ok": true,
-   "ms": 91,
+   "ms": 78,
    "total": 10,
    "matched": 0
   },
@@ -176,7 +176,7 @@
    "name": "Kong",
    "source": "ashby",
    "ok": true,
-   "ms": 85,
+   "ms": 64,
    "total": 138,
    "matched": 0
   },
@@ -184,7 +184,7 @@
    "name": "Loopio",
    "source": "ashby",
    "ok": true,
-   "ms": 33,
+   "ms": 101,
    "total": 8,
    "matched": 0
   },
@@ -192,7 +192,7 @@
    "name": "Mattermost",
    "source": "greenhouse",
    "ok": true,
-   "ms": 82,
+   "ms": 67,
    "total": 10,
    "matched": 0
   },
@@ -200,7 +200,7 @@
    "name": "Mindtickle",
    "source": "lever",
    "ok": true,
-   "ms": 214,
+   "ms": 42,
    "total": 17,
    "matched": 1
   },
@@ -208,7 +208,7 @@
    "name": "Novo",
    "source": "ashby",
    "ok": true,
-   "ms": 108,
+   "ms": 15,
    "total": 5,
    "matched": 0
   },
@@ -216,7 +216,7 @@
    "name": "Observe.AI",
    "source": "greenhouse",
    "ok": true,
-   "ms": 69,
+   "ms": 52,
    "total": 8,
    "matched": 0
   },
@@ -224,7 +224,7 @@
    "name": "Oyster",
    "source": "ashby",
    "ok": true,
-   "ms": 55,
+   "ms": 145,
    "total": 16,
    "matched": 0
   },
@@ -232,7 +232,7 @@
    "name": "Palmstreet",
    "source": "ashby",
    "ok": true,
-   "ms": 116,
+   "ms": 14,
    "total": 8,
    "matched": 0
   },
@@ -240,7 +240,7 @@
    "name": "Paytm",
    "source": "lever",
    "ok": true,
-   "ms": 363,
+   "ms": 2959,
    "total": 191,
    "matched": 1
   },
@@ -248,7 +248,7 @@
    "name": "Plane",
    "source": "ashby",
    "ok": true,
-   "ms": 102,
+   "ms": 30,
    "total": 37,
    "matched": 2
   },
@@ -256,7 +256,7 @@
    "name": "Postman",
    "source": "workday",
    "ok": true,
-   "ms": 773,
+   "ms": 808,
    "total": 50,
    "matched": 6
   },
@@ -264,7 +264,7 @@
    "name": "Pulse Labs AI",
    "source": "workable",
    "ok": true,
-   "ms": 166,
+   "ms": 305,
    "total": 11,
    "matched": 0
   },
@@ -272,7 +272,7 @@
    "name": "Railway",
    "source": "ashby",
    "ok": true,
-   "ms": 29,
+   "ms": 15,
    "total": 7,
    "matched": 4
   },
@@ -280,15 +280,15 @@
    "name": "Razorpay",
    "source": "greenhouse",
    "ok": true,
-   "ms": 78,
-   "total": 22,
+   "ms": 64,
+   "total": 24,
    "matched": 0
   },
   {
    "name": "RemoteOK",
    "source": "remoteok",
    "ok": true,
-   "ms": 566,
+   "ms": 499,
    "total": 100,
    "matched": 0
   },
@@ -296,15 +296,15 @@
    "name": "Remotive",
    "source": "remotive",
    "ok": true,
-   "ms": 118,
-   "total": 12,
+   "ms": 67,
+   "total": 11,
    "matched": 0
   },
   {
    "name": "Rocket.Chat",
    "source": "greenhouse",
    "ok": true,
-   "ms": 65,
+   "ms": 38,
    "total": 0,
    "matched": 0
   },
@@ -312,7 +312,7 @@
    "name": "Sardine",
    "source": "ashby",
    "ok": true,
-   "ms": 26,
+   "ms": 24,
    "total": 33,
    "matched": 0
   },
@@ -320,23 +320,23 @@
    "name": "Sarvam AI",
    "source": "ashby",
    "ok": true,
-   "ms": 38,
-   "total": 46,
-   "matched": 7
+   "ms": 23,
+   "total": 45,
+   "matched": 6
   },
   {
    "name": "SigNoz",
    "source": "ashby",
    "ok": true,
-   "ms": 126,
-   "total": 15,
+   "ms": 20,
+   "total": 16,
    "matched": 2
   },
   {
    "name": "Simpplr",
    "source": "greenhouse",
    "ok": true,
-   "ms": 78,
+   "ms": 57,
    "total": 3,
    "matched": 0
   },
@@ -344,7 +344,7 @@
    "name": "SmartBear",
    "source": "greenhouse",
    "ok": true,
-   "ms": 120,
+   "ms": 57,
    "total": 11,
    "matched": 0
   },
@@ -352,47 +352,47 @@
    "name": "Sophos",
    "source": "ashby",
    "ok": true,
-   "ms": 73,
-   "total": 95,
-   "matched": 0
+   "ms": 39,
+   "total": 97,
+   "matched": 1
   },
   {
    "name": "Sprinto",
    "source": "lever",
    "ok": true,
-   "ms": 300,
-   "total": 23,
+   "ms": 8710,
+   "total": 24,
    "matched": 2
   },
   {
    "name": "Supabase",
    "source": "ashby",
    "ok": true,
-   "ms": 47,
-   "total": 81,
+   "ms": 34,
+   "total": 82,
    "matched": 6
   },
   {
    "name": "SurveyMonkey (Ashby)",
    "source": "ashby",
    "ok": true,
-   "ms": 123,
-   "total": 39,
+   "ms": 62,
+   "total": 37,
    "matched": 1
   },
   {
    "name": "SurveySparrow",
    "source": "keka",
    "ok": true,
-   "ms": 1022,
-   "total": 15,
+   "ms": 931,
+   "total": 14,
    "matched": 0
   },
   {
    "name": "Tech Holding",
    "source": "greenhouse",
    "ok": true,
-   "ms": 73,
+   "ms": 47,
    "total": 26,
    "matched": 0
   },
@@ -400,23 +400,23 @@
    "name": "Tekion",
    "source": "ashby",
    "ok": true,
-   "ms": 157,
-   "total": 79,
-   "matched": 0
+   "ms": 34,
+   "total": 81,
+   "matched": 1
   },
   {
    "name": "Tether (Holepunch)",
    "source": "recruitee",
    "ok": true,
-   "ms": 1300,
-   "total": 178,
+   "ms": 915,
+   "total": 177,
    "matched": 3
   },
   {
    "name": "Time Doctor",
    "source": "recruitee",
    "ok": true,
-   "ms": 220,
+   "ms": 745,
    "total": 1,
    "matched": 0
   },
@@ -424,7 +424,7 @@
    "name": "Trigger.dev",
    "source": "ashby",
    "ok": true,
-   "ms": 55,
+   "ms": 95,
    "total": 5,
    "matched": 0
   },
@@ -432,7 +432,7 @@
    "name": "Twenty",
    "source": "ashby",
    "ok": true,
-   "ms": 47,
+   "ms": 56,
    "total": 37,
    "matched": 0
   },
@@ -440,31 +440,31 @@
    "name": "Twilio",
    "source": "greenhouse",
    "ok": true,
-   "ms": 208,
-   "total": 110,
+   "ms": 187,
+   "total": 103,
    "matched": 0
   },
   {
    "name": "We Work Remotely (back-end)",
    "source": "wwr",
    "ok": true,
-   "ms": 241,
-   "total": 48,
+   "ms": 85,
+   "total": 47,
    "matched": 0
   },
   {
    "name": "We Work Remotely (full-stack)",
    "source": "wwr",
    "ok": true,
-   "ms": 384,
-   "total": 423,
+   "ms": 147,
+   "total": 420,
    "matched": 11
   },
   {
    "name": "Wikimedia",
    "source": "greenhouse",
    "ok": true,
-   "ms": 79,
+   "ms": 91,
    "total": 16,
    "matched": 0
   },
@@ -472,23 +472,23 @@
    "name": "Wingify (VWO)",
    "source": "keka",
    "ok": true,
-   "ms": 1346,
-   "total": 24,
+   "ms": 1198,
+   "total": 25,
    "matched": 2
   },
   {
    "name": "Zapier",
    "source": "ashby",
    "ok": true,
-   "ms": 140,
-   "total": 6,
+   "ms": 88,
+   "total": 5,
    "matched": 0
   },
   {
    "name": "Zenara Health",
    "source": "workable",
    "ok": true,
-   "ms": 794,
+   "ms": 305,
    "total": 5,
    "matched": 0
   }
@@ -496,6 +496,6 @@
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 62,
- "newCount": 1,
- "closedCount": 0
+ "newCount": 3,
+ "closedCount": 2
 }
