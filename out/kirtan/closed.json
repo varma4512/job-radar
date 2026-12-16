@@ -1,13 +1,44 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-16T06:47:56.741Z",
+ "generatedAt": "2026-12-16T18:20:31.533Z",
  "baseline": false,
- "sources": 61,
+ "sources": 120,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 63,
- "newCount": 2,
- "closedCount": 0,
- "jobs": []
+ "matchingNow": 93,
+ "newCount": 35,
+ "closedCount": 3,
+ "jobs": [
+  {
+   "key": "lever:gohighlevel:4ec92bca-2593-4081-85fb-c8288147939d",
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-16T06:47:56.741Z",
+   "company": "HighLevel",
+   "title": "Sr.SDE - Conversations",
+   "url": "https://jobs.lever.co/gohighlevel/4ec92bca-2593-4081-85fb-c8288147939d",
+   "source": "lever:gohighlevel",
+   "closedOn": "2026-12-16"
+  },
+  {
+   "key": "lever:gohighlevel:8529412e-dd5e-4e04-b0af-0c980f16c623",
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-16T06:47:56.741Z",
+   "company": "HighLevel",
+   "title": "Sr.SDE - Workflow AI",
+   "url": "https://jobs.lever.co/gohighlevel/8529412e-dd5e-4e04-b0af-0c980f16c623",
+   "source": "lever:gohighlevel",
+   "closedOn": "2026-12-16"
+  },
+  {
+   "key": "ashby:tekion:2023617b-6ebc-45a6-9585-665ae33fb734",
+   "firstSeen": "2026-12-15",
+   "lastSeen": "2026-12-16T06:47:56.741Z",
+   "company": "Tekion",
+   "title": "Performance Engineer I",
+   "url": "https://jobs.ashbyhq.com/Tekion/2023617b-6ebc-45a6-9585-665ae33fb734",
+   "source": "ashby:tekion",
+   "closedOn": "2026-12-16"
+  }
+ ]
 }

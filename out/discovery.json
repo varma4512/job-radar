@@ -1,0 +1,380 @@
+{
+ "generatedAt": "2026-12-16T18:20:15.132Z",
+ "sheet": "Iris remote jobs sheet (India tab)",
+ "ok": true,
+ "picked": 79,
+ "alreadyCovered": 16,
+ "resolved": [
+  {
+   "name": "Databricks",
+   "ats": "greenhouse",
+   "slug": "databricks",
+   "board": "https://job-boards.greenhouse.io/databricks"
+  },
+  {
+   "name": "CloudBees",
+   "ats": "ashby",
+   "slug": "cloudbees",
+   "board": "https://jobs.ashbyhq.com/cloudbees"
+  },
+  {
+   "name": "Certa",
+   "ats": "ashby",
+   "slug": "certa",
+   "board": "https://jobs.ashbyhq.com/certa"
+  },
+  {
+   "name": "SupplyHouse.com",
+   "ats": "greenhouse",
+   "slug": "supplyhouse",
+   "board": "https://job-boards.greenhouse.io/supplyhouse"
+  },
+  {
+   "name": "refoldai",
+   "ats": "ashby",
+   "slug": "refoldai",
+   "board": "https://jobs.ashbyhq.com/refoldai"
+  },
+  {
+   "name": "buspatrol",
+   "ats": "ashby",
+   "slug": "buspatrol",
+   "board": "https://jobs.ashbyhq.com/buspatrol"
+  },
+  {
+   "name": "neuraflash",
+   "ats": "greenhouse",
+   "slug": "neuraflash",
+   "board": "https://job-boards.greenhouse.io/neuraflash"
+  },
+  {
+   "name": "ontologize",
+   "ats": "ashby",
+   "slug": "ontologize",
+   "board": "https://jobs.ashbyhq.com/ontologize"
+  },
+  {
+   "name": "plotlineso",
+   "ats": "ashby",
+   "slug": "plotlineso",
+   "board": "https://jobs.ashbyhq.com/plotlineso"
+  },
+  {
+   "name": "provenirinc",
+   "ats": "ashby",
+   "slug": "provenirinc",
+   "board": "https://jobs.ashbyhq.com/provenirinc"
+  },
+  {
+   "name": "revenuebase-inc",
+   "ats": "ashby",
+   "slug": "revenuebase-inc",
+   "board": "https://jobs.ashbyhq.com/revenuebase-inc"
+  },
+  {
+   "name": "techtorch",
+   "ats": "ashby",
+   "slug": "techtorch",
+   "board": "https://jobs.ashbyhq.com/techtorch"
+  },
+  {
+   "name": "trailhq",
+   "ats": "ashby",
+   "slug": "trailhq",
+   "board": "https://jobs.ashbyhq.com/trailhq"
+  },
+  {
+   "name": "CertifyOS",
+   "ats": "ashby",
+   "slug": "certifyos",
+   "board": "https://jobs.ashbyhq.com/certifyos"
+  },
+  {
+   "name": "Snowflake",
+   "ats": "ashby",
+   "slug": "snowflake",
+   "board": "https://jobs.ashbyhq.com/snowflake"
+  },
+  {
+   "name": "siteminder",
+   "ats": "ashby",
+   "slug": "siteminder",
+   "board": "https://jobs.ashbyhq.com/siteminder"
+  },
+  {
+   "name": "allwyn-corp",
+   "ats": "ashby",
+   "slug": "allwyn-corp",
+   "board": "https://jobs.ashbyhq.com/allwyn-corp"
+  },
+  {
+   "name": "ConnectWise",
+   "ats": "greenhouse",
+   "slug": "connectwise",
+   "board": "https://job-boards.greenhouse.io/connectwise"
+  },
+  {
+   "name": "irissoftwaregroup",
+   "ats": "ashby",
+   "slug": "irissoftwaregroup",
+   "board": "https://jobs.ashbyhq.com/irissoftwaregroup"
+  },
+  {
+   "name": "kayzen",
+   "ats": "greenhouse",
+   "slug": "kayzen",
+   "board": "https://job-boards.greenhouse.io/kayzen"
+  },
+  {
+   "name": "netgear",
+   "ats": "ashby",
+   "slug": "netgear",
+   "board": "https://jobs.ashbyhq.com/netgear"
+  },
+  {
+   "name": "stellic",
+   "ats": "ashby",
+   "slug": "stellic",
+   "board": "https://jobs.ashbyhq.com/stellic"
+  },
+  {
+   "name": "summation",
+   "ats": "ashby",
+   "slug": "summation",
+   "board": "https://jobs.ashbyhq.com/summation"
+  },
+  {
+   "name": "Symmetry",
+   "ats": "greenhouse",
+   "slug": "symmetry",
+   "board": "https://job-boards.greenhouse.io/symmetry"
+  },
+  {
+   "name": "wand-ai",
+   "ats": "ashby",
+   "slug": "wand-ai",
+   "board": "https://jobs.ashbyhq.com/wand-ai"
+  },
+  {
+   "name": "Cyberhaven",
+   "ats": "ashby",
+   "slug": "cyberhaven",
+   "board": "https://jobs.ashbyhq.com/cyberhaven"
+  },
+  {
+   "name": "Skyflow",
+   "ats": "ashby",
+   "slug": "skyflow",
+   "board": "https://jobs.ashbyhq.com/skyflow"
+  },
+  {
+   "name": "Hinge Health",
+   "ats": "ashby",
+   "slug": "hinge-health",
+   "board": "https://jobs.ashbyhq.com/hinge-health"
+  },
+  {
+   "name": "JumpCloud",
+   "ats": "lever",
+   "slug": "jumpcloud",
+   "board": "https://jobs.lever.co/jumpcloud"
+  },
+  {
+   "name": "Notion",
+   "ats": "ashby",
+   "slug": "notion",
+   "board": "https://jobs.ashbyhq.com/notion"
+  },
+  {
+   "name": "Inovalon",
+   "ats": "ashby",
+   "slug": "inovalon",
+   "board": "https://jobs.ashbyhq.com/inovalon"
+  },
+  {
+   "name": "lyric",
+   "ats": "ashby",
+   "slug": "lyric",
+   "board": "https://jobs.ashbyhq.com/lyric"
+  },
+  {
+   "name": "numerix",
+   "ats": "greenhouse",
+   "slug": "numerix",
+   "board": "https://job-boards.greenhouse.io/numerix"
+  },
+  {
+   "name": "protegrity",
+   "ats": "ashby",
+   "slug": "protegrity",
+   "board": "https://jobs.ashbyhq.com/protegrity"
+  },
+  {
+   "name": "Harvey",
+   "ats": "ashby",
+   "slug": "harvey",
+   "board": "https://jobs.ashbyhq.com/harvey"
+  },
+  {
+   "name": "Fivetran",
+   "ats": "greenhouse",
+   "slug": "fivetran",
+   "board": "https://job-boards.greenhouse.io/fivetran"
+  },
+  {
+   "name": "Juniper Square",
+   "ats": "ashby",
+   "slug": "junipersquare",
+   "board": "https://jobs.ashbyhq.com/junipersquare"
+  },
+  {
+   "name": "Skylo",
+   "ats": "ashby",
+   "slug": "skylo",
+   "board": "https://jobs.ashbyhq.com/skylo"
+  },
+  {
+   "name": "Gen Digital",
+   "ats": "ashby",
+   "slug": "gen-digital",
+   "board": "https://jobs.ashbyhq.com/gen-digital"
+  },
+  {
+   "name": "altimate",
+   "ats": "ashby",
+   "slug": "altimate",
+   "board": "https://jobs.ashbyhq.com/altimate"
+  },
+  {
+   "name": "oscilar",
+   "ats": "ashby",
+   "slug": "oscilar",
+   "board": "https://jobs.ashbyhq.com/oscilar"
+  },
+  {
+   "name": "PubMatic",
+   "ats": "greenhouse",
+   "slug": "pubmatic",
+   "board": "https://job-boards.greenhouse.io/pubmatic"
+  },
+  {
+   "name": "AlphaSense",
+   "ats": "greenhouse",
+   "slug": "alphasense",
+   "board": "https://job-boards.greenhouse.io/alphasense"
+  },
+  {
+   "name": "AirBnB",
+   "ats": "greenhouse",
+   "slug": "airbnb",
+   "board": "https://job-boards.greenhouse.io/airbnb"
+  },
+  {
+   "name": "augrade",
+   "ats": "ashby",
+   "slug": "augrade",
+   "board": "https://jobs.ashbyhq.com/augrade"
+  },
+  {
+   "name": "careway",
+   "ats": "ashby",
+   "slug": "careway",
+   "board": "https://jobs.ashbyhq.com/careway"
+  },
+  {
+   "name": "freehand",
+   "ats": "ashby",
+   "slug": "freehand",
+   "board": "https://jobs.ashbyhq.com/freehand"
+  },
+  {
+   "name": "pravah",
+   "ats": "ashby",
+   "slug": "pravah",
+   "board": "https://jobs.ashbyhq.com/pravah"
+  },
+  {
+   "name": "reactivemarkets",
+   "ats": "ashby",
+   "slug": "reactivemarkets",
+   "board": "https://jobs.ashbyhq.com/reactivemarkets"
+  },
+  {
+   "name": "Build AI",
+   "ats": "ashby",
+   "slug": "build-ai",
+   "board": "https://jobs.ashbyhq.com/build-ai"
+  }
+ ],
+ "unresolved": [
+  {
+   "name": "openobserve-careers",
+   "roles": [
+    "Developer Advocate"
+   ]
+  },
+  {
+   "name": "bjakcareer",
+   "roles": [
+    "Android Software Engineer",
+    "Mobile Application Developer",
+    "Staff Software Engineer"
+   ]
+  },
+  {
+   "name": "PAR Tech",
+   "roles": [
+    "Software Engineer II",
+    "Software Engineer II-Golang",
+    "Senior Software Engineer"
+   ]
+  },
+  {
+   "name": "ambient.ai",
+   "roles": [
+    "Senior Software Engineer, Backend"
+   ]
+  },
+  {
+   "name": "APEXX",
+   "roles": [
+    "Senior Backend Software Engineer"
+   ]
+  },
+  {
+   "name": "sciencelogic",
+   "roles": [
+    "Senior Software Engineer- Python/MySQL",
+    "Senior Software Engineer - (C/C++)",
+    "Manager, Engineering (Platform Engineering)"
+   ]
+  },
+  {
+   "name": "sentient",
+   "roles": [
+    "Senior Backend Engineer"
+   ]
+  },
+  {
+   "name": "Epic Kids Inc.",
+   "roles": [
+    "Senior Software Engineer, Full-Stack"
+   ]
+  },
+  {
+   "name": "Netspend-Careers-Page",
+   "roles": [
+    "Associate Lead Software Engineer",
+    "Software Engineer Lead - Backend Modernization"
+   ]
+  },
+  {
+   "name": "Avoca AI",
+   "roles": [
+    "Software Engineer (Product)"
+   ]
+  }
+ ],
+ "failedProbes": [],
+ "waitingForProbe": 19
+}

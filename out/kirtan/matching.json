@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-16T06:47:56.741Z",
+ "generatedAt": "2026-12-16T18:20:31.533Z",
  "baseline": false,
- "sources": 61,
+ "sources": 120,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 63,
- "newCount": 2,
- "closedCount": 0,
+ "matchingNow": 93,
+ "newCount": 35,
+ "closedCount": 3,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -60,6 +60,53 @@
    ],
    "years": "3 -6 years",
    "snippet": "Role: Senior Backend Engineer - Search & Recommendations Team: Commerce - Recommendations & Merchandising Experience: 3 -6 years building production systems at scale Location: Remote (India) Employment type: Full-time Role Overview We are looking for experienced Senior Software Engineers who can independently own the design, development, and delivery of scalable software solutions with minimal guidance. While both roles require strong software engineering fundamentals and technical leadership, each focuses on a distinct area: Track A – Backend & Search Engineering: Build and optimize high-thro",
+   "score": 94
+  },
+  {
+   "key": "ashby:kantiv:09204463-408e-4673-9ce7-82c22741497d",
+   "company": "Kantiv",
+   "title": "Senior AI Engineer - Chat & Agent Systems",
+   "location": "Remote - India; India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/kantiv/09204463-408e-4673-9ce7-82c22741497d",
+   "postedAt": "2026-10-30",
+   "source": "ashby:kantiv",
+   "tier": "A",
+   "stack": [
+    "agentic",
+    "llm",
+    "langgraph"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": "4–5 years",
+   "snippet": "We’re looking for a strong AI engineer with roughly 4–5 years of experience to play a central role in our chat team. This is a hands-on role for someone who combines strong programming fundamentals with practical experience building agentic systems. - Turn product requirements into simple, maintainable system designs. - Approximately 4–5 years of professional software engineering experience. - Strong programming fundamentals and consistently sound engineering judgment. - Experience designing, delivering, and operating production systems. - Experience writing effective automated tests with tool",
+   "score": 94
+  },
+  {
+   "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
+   "company": "Diagrid",
+   "title": "Fullstack Senior Software Engineer",
+   "location": "Remote Bangalore; India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/Diagrid/06fdf2f3-fff0-4628-b58c-2c07d408e656",
+   "postedAt": "2026-10-30",
+   "source": "ashby:diagrid",
+   "tier": "A",
+   "stack": [
+    "fullstack",
+    "ai agents",
+    "node.js",
+    "typescript",
+    "react",
+    "llm"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": null,
+   "snippet": "As online digital services need to handle more load and run on multiple clouds or on-premises environments, programming to higher level abstractions delivers consistent, secure and reliable code that is easily portable and helps organizations de-risk their projects. Diagrid is founded by the creators of the Dapr https://dapr.io/ and KEDA https://keda.sh/ open-source projects, and who led the user experience, design and development of hyper-scale infrastructure cloud services, serverless platforms and open-source projects at Microsoft. Dapr has now achieved graduated status within the CNCF, joi",
    "score": 94
   },
   {
@@ -122,6 +169,52 @@
    "otherStack": [],
    "years": "3+ yrs",
    "snippet": "You should be equally comfortable building a dashboard, fixing an email workflow, creating an account list, and figuring out why a conversion rate dropped. - GTM tooling across HubSpot, Customer.io http://Customer.io, Clay, Lemlist and n8n - Account lists, enrichment and measurement for ABM and outbound campaigns - Experience in building data pipelines to get signals from different sources - You have 3+ yrs of experience either on engineering or GTM side or mix of two - Experience at a PLG, developer tools, infrastructure or open-source company - Hands-on experience with HubSpot, Clay, Custome",
+   "score": 86
+  },
+  {
+   "key": "greenhouse:yipitdata:8327847",
+   "company": "YipitData",
+   "title": "AI Engineer",
+   "location": "India - Remote; International - India",
+   "where": "remote-india",
+   "url": "https://job-boards.greenhouse.io/yipitdata/jobs/8327847",
+   "postedAt": "2026-10-28",
+   "source": "greenhouse:yipitdata",
+   "tier": "A",
+   "stack": [
+    "llms",
+    "llm"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": "3 to 4 years",
+   "snippet": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. We operate globally with offices in the US, APAC, and India. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery. Why Top Talent Chooses YipitData: Ownership That Matters : You’ll lead high-impact projects with real business outcomes Rapid Growth : We compress years of learning into months Merit Over Titles : Trust and responsibility are earned through execution, ",
+   "score": 86
+  },
+  {
+   "key": "greenhouse:yipitdata:8280705",
+   "company": "YipitData",
+   "title": "Backend Engineer",
+   "location": "India Remote; International - India",
+   "where": "remote-india",
+   "url": "https://job-boards.greenhouse.io/yipitdata/jobs/8280705",
+   "postedAt": "2026-10-27",
+   "source": "greenhouse:yipitdata",
+   "tier": "A",
+   "stack": [
+    "node.js",
+    "ai agent"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "golang",
+    "java",
+    "go"
+   ],
+   "years": "4+ years",
+   "snippet": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. We operate globally with offices in the US (NYC, Austin, Miami, Mountain View) APAC (Hong Kong, Shanghai, Beijing, Guangzhou, Singapore), and India. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery. Why Top Talent Chooses YipitData: Ownership That Matters : You’ll lead high-impact projects with real business outcomes Rapid Growth : We compress years of learning",
    "score": 86
   },
   {
@@ -279,32 +372,6 @@
    "score": 84
   },
   {
-   "key": "lever:gohighlevel:4ec92bca-2593-4081-85fb-c8288147939d",
-   "company": "HighLevel",
-   "title": "Sr.SDE - Conversations",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/4ec92bca-2593-4081-85fb-c8288147939d",
-   "postedAt": "2025-12-18",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [
-    "agentic",
-    "full stack",
-    "node.js",
-    "nestjs",
-    "full-stack",
-    "typescript",
-    "express"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "4+ years",
-   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. About the Role: We’re hiring a Senior Full Stack Engineer to design, build, and scale the backend systems and frontend interfaces that power the Threads & Composer experience inside HighLevel Conversations. You’ll spend most of your time on backend and API design, data flows, an",
-   "score": 84
-  },
-  {
    "key": "lever:gohighlevel:d541f10d-0202-4327-a229-625f95843189",
    "company": "HighLevel",
    "title": "Sr.SDE - Users",
@@ -332,32 +399,6 @@
    "score": 84
   },
   {
-   "key": "lever:gohighlevel:8529412e-dd5e-4e04-b0af-0c980f16c623",
-   "company": "HighLevel",
-   "title": "Sr.SDE - Workflow AI",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/8529412e-dd5e-4e04-b0af-0c980f16c623",
-   "postedAt": "2026-07-07",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [
-    "agentic",
-    "ai agents",
-    "rag",
-    "javascript",
-    "node.js",
-    "openai",
-    "llms"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "4 + years",
-   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. Qualifications: • Strong proficiency in JavaScript and Node.js for backend development. • Experience with AI platforms like OpenAI, Hugging Face, vector databases (e.g., Pinecone, Weaviate), and RAG systems. • 4 + years of software development experience, including 1.5+ years in",
-   "score": 84
-  },
-  {
    "key": "lever:cin7:8425c23b-07db-4e15-a713-4af987f539b7",
    "company": "Cin7",
    "title": "Intermediate Software Engineer",
@@ -381,27 +422,51 @@
    "score": 79
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/fortive/jobs/software-engineering",
-   "company": "Fortive",
-   "title": "Software Engineering",
-   "location": "India",
+   "key": "greenhouse:neuraflash:6231611004",
+   "company": "neuraflash",
+   "title": "Sr. Developer, AI and Agentforce",
+   "location": "Remote - India (Bengaluru, Chennai, Gurugram, Hyderabad, Noida, or Pune Only); India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/fortive/jobs/software-engineering?utm_source=api",
-   "postedAt": "2026-12-16",
-   "source": "Himalayas",
-   "tier": "board",
+   "url": "https://job-boards.greenhouse.io/neuraflash/jobs/6231611004",
+   "postedAt": "2026-11-04",
+   "source": "greenhouse:neuraflash",
+   "via": "iris",
+   "tier": "I",
    "stack": [
-    "openai",
-    "react",
-    "typescript"
+    "ai agents",
+    "agentic",
+    "javascript",
+    "llm",
+    "rag",
+    "openai"
    ],
    "otherStack": [
-    ".net",
-    "scala",
-    "c#"
+    "scala"
    ],
-   "years": "3–5 years",
-   "snippet": "Software-Engineer Backend-Engineer Cloud-Software-Engineer .NET-Developer AWS-Engineer Software Engineer: .NET, AWS, Microservices and AI Role Overview We are looking for a Software Engineer with 3–5 years of experience to develop secure, scalable, cloud-native applications using .NET, AWS, microservices, and managed AI services . Build secure REST APIs, backend services, and microservices. Required Skills 3–5years of software-development experience. Strong hands-on knowledge of: C# .NET 6 or later ASP.NET Core REST APIs SQL and Entity Framework Core Understanding of microservices and distribu",
+   "years": "3+ years",
+   "snippet": "As a trusted leader in AI, AWS, and Salesforce innovation, we craft intelligent solutions—integrating Salesforce Einstein, Service Cloud Voice, Amazon Connect, Agentforce and more—to revolutionize workflows, elevate customer experiences, and deliver tangible results. Post-launch, we’ve earned the distinction of being Salesforce’s #1 partner for Agentforce, reinforcing our role as pioneers in this transformative space. Here, you’ll collaborate with trailblazing experts who are passionate about pushing boundaries and leveraging technologies like Agentforce to create impactful customer outcomes. ",
+   "score": 79
+  },
+  {
+   "key": "ashby:trailhq:a076abe8-4442-46ae-b10e-1d82fc440ab8",
+   "company": "trailhq",
+   "title": "Forward Deployed Engineer (Contract)",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/trailhq/a076abe8-4442-46ae-b10e-1d82fc440ab8",
+   "postedAt": "2026-10-26",
+   "source": "ashby:trailhq",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents",
+    "llm",
+    "agentic",
+    "rag"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Agents today fail not because models are weak, but because they're never given the judgment a business builds up over years. You will operate at the intersection of frontend, backend, and infrastructure, owning problems end-to-end — from initial requirements to production rollout. ● 2+ years as a Forward Deployed Engineer, software engineer, ML engineer or equivalent — startup experience preferred; founder or ● Experience building AI-native applications, including: chatbot / ● Solid understanding of backend and infrastructure systems, including APIs, data flow, authentication/authorization, an",
    "score": 79
   },
   {
@@ -445,33 +510,6 @@
    "years": "3+ years",
    "snippet": "Coinbase is a remote-first, but not remote-only company. Manage individual projects priorities, deadlines and deliverables with your technical expertise Mentor and train other team members on design techniques and coding standards Articulate a long term vision for maintaining and scaling our backend systems and the teams running them. Required Skills and Experience: You have at least 3+ years of experience in software engineering You’ve designed, built, scaled and maintained production services, and know how to compose a service oriented architecture. Position ID: P77743 #LI-Remote Pay Transpa",
    "score": 78
-  },
-  {
-   "key": "ashby:surveymonkey:ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
-   "company": "SurveyMonkey (Ashby)",
-   "title": "Software Engineer II - Full Stack",
-   "location": "Bengaluru; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/surveymonkey/ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
-   "postedAt": "2026-11-13",
-   "source": "ashby:surveymonkey",
-   "tier": "B",
-   "stack": [
-    "full stack",
-    "full-stack",
-    "javascript",
-    "typescript",
-    "react",
-    "llm"
-   ],
-   "otherStack": [
-    "scala",
-    "java",
-    "python"
-   ],
-   "years": "4+ years",
-   "snippet": "We combine powerful capabilities with intuitive design, effectively serving every use case, from customer experience to employee engagement, market research to payment and registration forms. Trusted by millions—from startups to Fortune 500 companies—SurveyMonkey helps teams gather insights and information that inspire better decisions, create experiences people love, and drive business growth. You’ll have opportunities to expand your technical expertise, take ownership of meaningful features, and contribute to engineering excellence as we continue evolving our products and customer experience",
-   "score": 74
   },
   {
    "key": "lever:Sprinto:ee4bc6df-2ada-447e-a407-904a3ef0cb9a",
@@ -568,6 +606,118 @@
    "years": null,
    "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - You're equally comfortable writing a video script and TypeScript REQUIREMENTS - Strong engineering skills, especially with JavaScript or TypeScript, Postgres, and modern frontend frameworks (React, Svelte, Vue, etc.) - Experience creating technical content (written or video) - Prior experience in DevRel or open source - Fully Remote Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Supabase w",
    "score": 74
+  },
+  {
+   "key": "greenhouse:databricks:8876613002",
+   "company": "Databricks",
+   "title": "Forward Deployed Engineer (FDE) ",
+   "location": "Remote - India; Karnataka, India",
+   "where": "remote-india",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+   "postedAt": "2026-10-19",
+   "source": "greenhouse:databricks",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "javascript",
+    "typescript"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "java"
+   ],
+   "years": "3+ years",
+   "snippet": "The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 3+ years experience in software engineering or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong Engineer with demonstrated proficiency in programming languages such as Python, Java, JavaScript/TypeScript, or similar Experience building production systems that combine data, AI, and applications, de",
+   "score": 71
+  },
+  {
+   "key": "ashby:revenuebase-inc:169ffc9c-918f-4a50-b048-2030b9000343",
+   "company": "revenuebase-inc",
+   "title": "Full Stack Developer (Backend)",
+   "location": "New Delhi; India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/revenuebase-inc/169ffc9c-918f-4a50-b048-2030b9000343",
+   "postedAt": "2026-03-16",
+   "source": "ashby:revenuebase-inc",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "full stack",
+    "ai agents"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": "4+ years",
+   "snippet": "- Our product and platform are scaling rapidly, and we need experienced backend engineers who can ship reliably, own services end-to-end, and maintain high performance as our data infrastructure grows. - This role exists to strengthen our backend systems, APIs, and cloud infrastructure — ensuring our platform remains fast, scalable, and dependable under increasing data volume and customer demand. - You’ll work on systems that customers rely on in production — where backend performance, data integrity, and reliability directly impact retention and growth. - Design, build, and maintain scalable ",
+   "score": 71
+  },
+  {
+   "key": "ashby:lyric:38531d9a-54ac-484e-94f9-b22182cccb9a",
+   "company": "lyric",
+   "title": "Platform Engineer - Backend",
+   "location": "BLR/Chennai; Chennai",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/lyric/38531d9a-54ac-484e-94f9-b22182cccb9a",
+   "postedAt": "2026-10-08",
+   "source": "ashby:lyric",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents",
+    "agentic"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "With over 20 years at the intersection of supply chain and algorithms, we developed a deep conviction that global supply chains needed something like Lyric. The role: You'll build the backend platform that Lyric's product teams and AI agents run on, taking ambiguous problems from design to production and owning how they behave there. - On agentic work: production agent loops, tools and orchestration, and the experiences built on them - Startup experience, a hands-on ownership style and clear communication when the path isn't prescribed ",
+   "score": 71
+  },
+  {
+   "key": "greenhouse:airbnb:8312713",
+   "company": "AirBnB",
+   "title": "Systems Engineer, Tech Foundations (Jira cloud)",
+   "location": "Remote - Bangalore, India; Bangalore, India (Office)",
+   "where": "remote-india",
+   "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
+   "postedAt": "2026-10-22",
+   "source": "greenhouse:airbnb",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents",
+    "javascript"
+   ],
+   "otherStack": [],
+   "years": "3+ years",
+   "snippet": "Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. We navigated a pandemic, rebuilt our company from the ground up, had a successful IPO, and shipped product upgrades – all while working remotely. That experience didn't just change where we work. AI is fundamentally changing the leverage available to every team – compressing timelines, breaking down traditional job description silos, raising the ceiling on quality, and enabling small, focused groups to accomplish what once required much larger ones. The comp",
+   "score": 71
+  },
+  {
+   "key": "ashby:careway:f7bc5fce-abe3-490e-ab6b-d3eb1e7be423",
+   "company": "careway",
+   "title": "Software Engineer (Remote)",
+   "location": "India; India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/careway/f7bc5fce-abe3-490e-ab6b-d3eb1e7be423",
+   "postedAt": "2026-06-12",
+   "source": "ashby:careway",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "llms",
+    "llm"
+   ],
+   "otherStack": [
+    "go",
+    "python"
+   ],
+   "years": null,
+   "snippet": "The founders are a former Google engineering manager, a former AI product and operations lead, and a physician with 30+ years of experience. - Backend experience with Python and Django. - Healthcare, EHR, or FHIR experience (or interest in the domain). - Experience with Postgres and Redis. Compensation for this role will be highly competitive and reflective of your experience and the value you bring to the team.",
+   "score": 71
   },
   {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde",
@@ -680,29 +830,6 @@
    "score": 69
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript",
-   "company": "FlexQ",
-   "title": "Contract Full-Stack Engineer (Electron, TypeScript)",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api",
-   "postedAt": "2026-12-16",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript",
-    "node.js",
-    "node",
-    "react",
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Full-Stack-Engineer-(Node.Js-TypeScript) Full-Stack-Developer-(Node.Js-TypeScript) Full-Stack-Engineer-(TypeScript-Angular-Node) Full-Stack-Engineer-(Angular-React-Node.Js) Full-Stack-Engineer-React-Node.Js Full-Stack-Developer-(Angular-Node) Full-Stack-JavaScript-Engineer Full-Stack-Engineer Full-Stack-Developer We are FlexQ, a two-person team in Mexico City (). Four hours of overlap with UTC-6. TypeScript. 45 to 60 USD per hour depending on experience, 20 hours a week, one to three months to start, extension possible. Remote.",
-   "score": 69
-  },
-  {
    "key": "ashby:sophos:f34c05ba-361c-4096-9982-1541ac8b4ed1",
    "company": "Sophos",
    "title": "Senior Identity Engineer",
@@ -789,6 +916,25 @@
    "years": null,
    "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Have experience working with remote teams and Open Source communities. - Have a passion and experience for correct systems that work, and have the experience in the tools to make that happen: Deterministic Simulation Testing, formal verification methods, fuzz and differential testing, etc. - Have experience deploying, operating and debugging large scale software systems in production in cloud environments such as AWS & Kubernetes - Have experience improving the observability",
    "score": 66
+  },
+  {
+   "key": "ashby:cyberhaven:23c6f735-13a2-4c4e-a8dc-a95ffd95f57e",
+   "company": "Cyberhaven",
+   "title": "Software Engineer (MacOS Endpoint)",
+   "location": "India Remote; Romania Remote; India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/Cyberhaven/23c6f735-13a2-4c4e-a8dc-a95ffd95f57e",
+   "postedAt": "2026-04-10",
+   "source": "ashby:cyberhaven",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "agentic"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "We’re looking for an experienced endpoint developer to help drive and evolve our product. - Design and build highly reliable code that never impacts the end-user experience - Build secure-by-design hardened software that must withstand real-world attacks, while processing untrusted data and communicating with a backend over the internet - Experience of building system extensions using Endpoint security framework and Network extensions - Experience debugging, profiling, and optimizing the performance of low-level system software using Instruments - Experience building endpoint security products",
+   "score": 63
   },
   {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1",
@@ -1049,6 +1195,360 @@
    "score": 53
   },
   {
+   "key": "greenhouse:databricks:8878948002",
+   "company": "Databricks",
+   "title": "AI Engineer, AI FDE",
+   "location": "Bengaluru, India; Karnataka, India",
+   "where": "india-office",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+   "postedAt": "2026-12-11",
+   "source": "greenhouse:databricks",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "llm",
+    "llms",
+    "rag",
+    "langchain"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "This role can be remote. The impact you will have: Develop cutting-edge GenAI solutions, incorporating the latest techniques from Databricks AI research to solve customer problems Own production rollouts of consumer and internally facing GenAI applications Serve as a trusted technical advisor to customers across a variety of domains Present at conferences such as Data + AI Summit, recognized as a thought leader internally and externally Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap What we look for: Experience buildi",
+   "score": 44
+  },
+  {
+   "key": "ashby:cloudbees:4361a1bf-a9ed-44e2-a181-41dd324d0f69",
+   "company": "CloudBees",
+   "title": "Senior Software Engineer - Developer Tool & AI",
+   "location": "Chennai; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/cloudbees/4361a1bf-a9ed-44e2-a181-41dd324d0f69",
+   "postedAt": "2026-11-26",
+   "source": "ashby:cloudbees",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents",
+    "agentic",
+    "mcp",
+    "langgraph"
+   ],
+   "otherStack": [
+    "scala",
+    "go",
+    "python",
+    "java"
+   ],
+   "years": null,
+   "snippet": "Enterprises must also be able to test, secure, govern and release software at AI speed - without compromising quality, security or compliance. Our mission is to help enterprises accelerate software delivery, release with confidence and govern AI-driven development across their existing technology ecosystems. You should already be using AI to tackle higher-order engineering work: decomposing problems, planning changes, coordinating agents or automated workflows, validating outcomes, and improving the systems and constraints that make AI-generated work reliable. You do need demonstrated experien",
+   "score": 44
+  },
+  {
+   "key": "ashby:certa:da4d5879-d94d-4f8c-ada4-24bd955520e3",
+   "company": "Certa",
+   "title": "AI Engineer",
+   "location": "India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/certa/da4d5879-d94d-4f8c-ada4-24bd955520e3",
+   "postedAt": "2026-10-14",
+   "source": "ashby:certa",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents",
+    "mcp",
+    "llm",
+    "langgraph"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": "3+ years",
+   "snippet": "- Own the backend systems: Design services end to end (data model, APIs, storage choice, failure modes), build async pipelines (queues, workers, retries, idempotency, backpressure), and make them fast and cheap at scale (caching, batching, indexing, p95/p99 latency budgets) on multi-tenant AWS with isolation, least-privilege access, PII handling, and audit trails. - Day 30 - Backend: Own one Studio backend service end to end and ship a production change (a new API, a pipeline fix, or a performance improvement) with a measurable result, such as a lower p95 latency or error rate, and join its on",
+   "score": 44
+  },
+  {
+   "key": "ashby:certa:0b101c4d-6e2e-4711-9a70-6302d0c094e1",
+   "company": "Certa",
+   "title": "Forward Deployed Engineer",
+   "location": "India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/certa/0b101c4d-6e2e-4711-9a70-6302d0c094e1",
+   "postedAt": "2026-11-24",
+   "source": "ashby:certa",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "javascript",
+    "llm",
+    "llms"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": "3+ years",
+   "snippet": "Because our no-code Studio lets you configure a workflow simply by describing it — Vibe Configuration℠ — one person can now sit with the customer, understand a requirement as it's spoken, and build it live, so they see their own workflow running in the same session. - Configure & automate it in Certa: Build the workflows, forms, logic, risk scoring, and approvals in Studio using Vibe Configuration℠ — live in the room wherever possible — plus the integrations and data flows into existing systems, and debug them when they break. - Experience: 3+ years in customer-facing technical delivery — forw",
+   "score": 44
+  },
+  {
+   "key": "ashby:refoldai:c37ea990-850c-4cc2-a4fb-d3066f08d952",
+   "company": "refoldai",
+   "title": "Forward Deployed Engineer",
+   "location": "Bengaluru; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/refoldai/c37ea990-850c-4cc2-a4fb-d3066f08d952",
+   "postedAt": "2026-11-19",
+   "source": "ashby:refoldai",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents",
+    "agentic",
+    "llms",
+    "javascript",
+    "typescript",
+    "node.js",
+    "openai"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "Today, we’re starting with integrations—a $50B market. They have experience at organisations such as Nomura, JioMart, InstaMojo, IIT Kharagpur, and IIT Roorkee. You’ll take ambiguous, real-world requirements; messy APIs; undocumented systems; and edge cases nobody anticipated and reason from first principles to ship production-grade integrations. Take ambiguous, real-world enterprise requirements and reason from first principles to design integrations that work, including the problems for which no playbook exists yet. Required Skills & Abilities: - 2-4 years in solutions engineering, integrati",
+   "score": 44
+  },
+  {
+   "key": "ashby:ontologize:4659e7e2-755d-4951-a66c-79290f208bf5",
+   "company": "ontologize",
+   "title": "Technical Content & Curriculum Developer - Palantir Foundry & AIP",
+   "location": "Bangalore; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/ontologize/4659e7e2-755d-4951-a66c-79290f208bf5",
+   "postedAt": "2026-06-10",
+   "source": "ashby:ontologize",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "typescript",
+    "llm",
+    "full-stack"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": "3+ years",
+   "snippet": "This is a curriculum-first role where you will take complex platform workflows and turn them into clear, structured learning experiences — labs, exercises, walkthroughs, assessments, and reference material for both technical and business-facing learners. You would be joining a small, distributed company with teammates across the US, Paris, and Rio de Janeiro, working from our Bengaluru office in Whitefield. - Write clear explanations and reference material for audiences ranging from experienced developers to business analysts configuring their first pipeline - Maintain and improve existing con",
+   "score": 44
+  },
+  {
+   "key": "ashby:trailhq:c3715ba7-2924-4432-b78e-3acc56b8e823",
+   "company": "trailhq",
+   "title": "Forward Deployed Engineer",
+   "location": "Bengaluru",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/trailhq/c3715ba7-2924-4432-b78e-3acc56b8e823",
+   "postedAt": "2026-03-17",
+   "source": "ashby:trailhq",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents",
+    "llm",
+    "agentic",
+    "rag"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Agents today fail not because models are weak, but because they're never given the judgment a business builds up over years. This is a full-time, on-site role for a Forward Deployed Engineer based in Bangalore, India. You will operate at the intersection of frontend, backend, and infrastructure, owning problems end-to-end — from initial requirements to production rollout. - 2+ years as a Forward Deployed Engineer, software engineer, ML engineer or equivalent — startup experience preferred; founder or founding engineer background is a plus. - Experience building AI-native applications, includin",
+   "score": 44
+  },
+  {
+   "key": "ashby:trailhq:94ed41a9-3f11-4249-85f2-20a17c6f65f7",
+   "company": "trailhq",
+   "title": "Senior Software Engineer",
+   "location": "India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/trailhq/94ed41a9-3f11-4249-85f2-20a17c6f65f7",
+   "postedAt": "2026-03-10",
+   "source": "ashby:trailhq",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents",
+    "fullstack",
+    "react",
+    "typescript"
+   ],
+   "otherStack": [
+    "golang",
+    "python"
+   ],
+   "years": null,
+   "snippet": "Agents today fail not because models are weak, but because they're never given the judgment a business builds up over years. As a senior fullstack engineer, you should be comfortable with both backend (Preferably Golang) and frontend (Preferably React). You will be primarily working on architecting and shipping new backend features like new integrations, enabling more machine learning API’s, building complex workflows & various growth hacking efforts. - Backend experience - Preferably golang, python - 3-8 yrs in software development with a strong foundation in software architecture and design ",
+   "score": 44
+  },
+  {
+   "key": "ashby:snowflake:a276eb40-644b-4384-9d9a-bae1c263baa6",
+   "company": "Snowflake",
+   "title": "Forward Deployed Engineer, Frontier Engineering",
+   "location": "IN-Bangalore-MSO; IN-Mumbai-MSO; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6",
+   "postedAt": "2026-12-03",
+   "source": "ashby:snowflake",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "agentic",
+    "llm",
+    "ai agents",
+    "llms",
+    "rag"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": "3+ years",
+   "snippet": "Build Customer Solutions: Architect, build, and deploy enterprise-grade AI solutions, including sophisticated AI agents. - Bachelor's degree in Computer Science, Engineering, a related technical field, or equivalent practical experience. - 3+ years of professional software engineering experience. - Proven experience building applications using LLMs, especially with technologies like RAG and agentic workflows. - Hands-on experience defining quality metrics and running evaluations for LLM or agent systems, and using evals to systematically improve quality. - Experience building eval sets from pr",
+   "score": 44
+  },
+  {
+   "key": "greenhouse:connectwise:4699087005",
+   "company": "ConnectWise",
+   "title": "Sr. Software Engineer I (.Net, React)",
+   "location": "Pune, IND; Pune",
+   "where": "india-office",
+   "url": "https://job-boards.greenhouse.io/connectwise/jobs/4699087005",
+   "postedAt": "2026-05-30",
+   "source": "greenhouse:connectwise",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "react",
+    "reactjs",
+    "javascript"
+   ],
+   "otherStack": [
+    ".net",
+    "scala",
+    "c#"
+   ],
+   "years": "4+ years",
+   "snippet": "As a community-driven software company dedicated to the success of technology solution providers, our suite helps over 45,000 of our partners manage their businesses better, sell more efficiently, automate service delivery, and remotely control technology so they can consistently deliver amazing customer experiences. Essential Duties & Responsibilities: • Provides support to the Engineering teams, with a high attention to detail • Researches, analyzes, and documents findings • May influence others within the Software Engineering team through the explanation of facts, policies, and practices • ",
+   "score": 44
+  },
+  {
+   "key": "ashby:cyberhaven:24d83206-b5f9-40ab-95c6-cefa64b31a2d",
+   "company": "Cyberhaven",
+   "title": "Senior Software Engineer (AI Security)",
+   "location": "Bangalore; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/Cyberhaven/24d83206-b5f9-40ab-95c6-cefa64b31a2d",
+   "postedAt": "2026-09-28",
+   "source": "ashby:cyberhaven",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "llms",
+    "llm",
+    "agentic"
+   ],
+   "otherStack": [
+    "go",
+    "golang",
+    "scala"
+   ],
+   "years": "4+ years",
+   "snippet": "We’re looking for an experienced Senior Backend Software Engineer with 4+ years of experience to help build and evolve this product. Strong hands-on experience with Go (Golang) is a must. You’ll be an early contributor to a new and rapidly evolving product area, working on complex backend and security challenges at significant scale while having meaningful input into the architecture. - Design, extend, and optimize large-scale, highly scalable, fault-tolerant backend systems processing billions of events from hundreds of thousands of endpoints in real time, with sub-second latency requirements",
+   "score": 44
+  },
+  {
+   "key": "greenhouse:pubmatic:5250558008",
+   "company": "PubMatic",
+   "title": "Senior/Software Engineer - Agentic AI",
+   "location": "Pune, IN; Pune",
+   "where": "india-office",
+   "url": "https://pubmatic.com/job/?gh_jid=5250558008",
+   "postedAt": "2026-06-10",
+   "source": "greenhouse:pubmatic",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "agentic",
+    "ai agent",
+    "ai agents",
+    "rag",
+    "llms",
+    "langgraph",
+    "llm",
+    "mcp",
+    "model context protocol"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": "2 to 5 years",
+   "snippet": "Create sophisticated prompts and fine-tune them to improve the performance of LLMs in generating precise and contextually relevant responses. Work with data scientists, engineers, and product teams to integrate AI-driven capabilities into customer-facing products and internal tools. We'd Love for You to Have: 2 to 5 years of total experience and strong understanding of LLMs and their underlying principles — transformer architecture, attention mechanisms, and hyperparameter tuning. Proven experience designing and building AI agents, including multi-agent orchestration, tool-use patterns, multi-",
+   "score": 44
+  },
+  {
+   "key": "greenhouse:pubmatic:5146913008",
+   "company": "PubMatic",
+   "title": "Senior/Software Engineer - Data Analytics ",
+   "location": "Pune, IN; Pune",
+   "where": "india-office",
+   "url": "https://pubmatic.com/job/?gh_jid=5146913008",
+   "postedAt": "2026-03-09",
+   "source": "greenhouse:pubmatic",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents",
+    "langchain",
+    "llms",
+    "openai",
+    "rag",
+    "llm"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "java"
+   ],
+   "years": null,
+   "snippet": "Develop backend services using Java, REST APIs, JDBC, and AWS. Integrate LLMs (e.g., OpenAI, Claude, Mistral) into existing services for query understanding, summarization, and decision support. We'd Love for You to Have: 1-5 plus years of coding experience in Java and backend development. Hands-on experience with Big Data tools and systems like Scala Spark, Kafka, Hadoop, Snowflake. Proven expertise in building GenAI applications, including: LLM integration (OpenAI, Anthropic, Cohere, etc.) LangChain, or similar agent orchestration libraries Prompt engineering, embedding, and retrieval-based ",
+   "score": 44
+  },
+  {
+   "key": "ashby:surveymonkey:ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
+   "company": "SurveyMonkey (Ashby)",
+   "title": "Software Engineer II - Full Stack",
+   "location": "Bengaluru; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/surveymonkey/ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
+   "postedAt": "2026-11-13",
+   "source": "ashby:surveymonkey",
+   "tier": "B",
+   "stack": [
+    "full stack",
+    "full-stack",
+    "javascript",
+    "typescript",
+    "react",
+    "llm"
+   ],
+   "otherStack": [
+    "scala",
+    "java",
+    "python"
+   ],
+   "years": "4+ years",
+   "snippet": "We combine powerful capabilities with intuitive design, effectively serving every use case, from customer experience to employee engagement, market research to payment and registration forms. Trusted by millions—from startups to Fortune 500 companies—SurveyMonkey helps teams gather insights and information that inspire better decisions, create experiences people love, and drive business growth. You’ll have opportunities to expand your technical expertise, take ownership of meaningful features, and contribute to engineering excellence as we continue evolving our products and customer experience",
+   "score": 39
+  },
+  {
    "key": "greenhouse:hackerrank:7693789",
    "company": "HackerRank",
    "title": "Senior Backend Engineer",
@@ -1194,6 +1694,162 @@
    "score": 39
   },
   {
+   "key": "greenhouse:databricks:8878949002",
+   "company": "Databricks",
+   "title": "Evergreen - AI Engineer, AI FDE",
+   "location": "Mumbai, India; Karnataka, India",
+   "where": "india-office",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+   "postedAt": "2026-12-11",
+   "source": "greenhouse:databricks",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "rag",
+    "langchain"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Open to remote locations. The impact you will have: Develop cutting-edge GenAI solutions, incorporating the latest techniques from Databricks AI research to solve customer problems Own production rollouts of consumer and internally facing GenAI applications Serve as a trusted technical advisor to customers across a variety of domains Present at conferences such as Data + AI Summit, recognized as a thought leader internally and externally Collaborate cross-functionally with the product and engineering teams to influence priorities and shape the product roadmap What we look for: Experience build",
+   "score": 36
+  },
+  {
+   "key": "ashby:plotlineso:3cbddc0b-20b7-4eb1-8eb7-989ebf62f2f7",
+   "company": "plotlineso",
+   "title": "GTM Engineer",
+   "location": "Bengaluru Office; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/plotlineso/3cbddc0b-20b7-4eb1-8eb7-989ebf62f2f7",
+   "postedAt": "2026-10-21",
+   "source": "ashby:plotlineso",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "javascript",
+    "llm"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": null,
+   "snippet": "Plotline is a 1:1 personalisation platform helping brands treat every user like the only user, turning generic, one-size-fits-all apps into experiences that feel personally made. Plotline is hiring a GTM Engineer to build the automated systems that generate and convert pipeline for the India revenue team. - Prototype AI-assisted research and personalization, then test and tune what works. MUST HAVE - 3 to 5 years in GTM engineering, RevOps, sales ops or growth engineering at a B2B SaaS company - Comfortable with APIs, webhooks and SQL; scripting in Python or JavaScript is a plus - Experience w",
+   "score": 36
+  },
+  {
+   "key": "ashby:siteminder:0bd7b330-3d82-4cd0-b81e-37865732462c",
+   "company": "siteminder",
+   "title": "Senior Zuora Developer",
+   "location": "Pune; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/SiteMinder/0bd7b330-3d82-4cd0-b81e-37865732462c",
+   "postedAt": "2026-09-01",
+   "source": "ashby:siteminder",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "agentic",
+    "mcp"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": null,
+   "snippet": "For more than 20 years, we’ve helped hotels attract guests, maximise revenue, forecast demand and perform at their best. Today, our platform supports 56,000+ hotels in 150+ countries, connects to 3,000+ partners and powers more than 140m reservations and AU$85 billion+ in hotel revenue each year. The successful candidate will have a strong understanding of data models, platform functionalities, API, ZOQL and experience integrating with external systems (Salesforce, Workday and internal systems). - Understand existing system landscape including but not limited to Zuora configurations (Product, ",
+   "score": 36
+  },
+  {
+   "key": "ashby:inovalon:6f5415df-9838-477c-881a-a3ce6b61c556",
+   "company": "Inovalon",
+   "title": "Senior Software Development Engineer  L4",
+   "location": "Gurugram; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/Inovalon/6f5415df-9838-477c-881a-a3ce6b61c556",
+   "postedAt": "2026-11-20",
+   "source": "ashby:inovalon",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agent",
+    "ai agents"
+   ],
+   "otherStack": [
+    "python",
+    "scala"
+   ],
+   "years": null,
+   "snippet": "Inovalon was founded in 1998 on the belief that technology, and data specifically, would empower the transformation of the entire healthcare ecosystem for the better, improving both outcomes and economics. You apply strong technical expertise across Python, AWS, SQL, Terraform, and AI agent development to build scalable, reliable systems and improve engineering outcomes. • Contribute to scalable, reliable system designs that support production use cases and evolving business requirements. • 5 plus years of experience required. • BE/Btech or equivalent combination of education and experience re",
+   "score": 36
+  },
+  {
+   "key": "ashby:lyric:07f709d6-f763-4b19-a246-2cb92e144314",
+   "company": "lyric",
+   "title": "Applied AI Engineer ",
+   "location": "Bengaluru; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/lyric/07f709d6-f763-4b19-a246-2cb92e144314",
+   "postedAt": "2026-09-30",
+   "source": "ashby:lyric",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "llms",
+    "agentic"
+   ],
+   "otherStack": [
+    "go"
+   ],
+   "years": null,
+   "snippet": "With over 20 years at the intersection of supply chain and algorithms, we developed a deep conviction that global supply chains needed something like Lyric. This is a performance culture and we expect effort and outcomes. You will not hand off requirements; you will build the thing. You’d like to start up and want to get a sense of workflows that bring in deals worth $XX M. 2–7+ years in an engineering role, BizOps, consulting, or even early-stage founders/founding members Bonus: Enterprise SaaS, supply chain, or vertical AI experience is great to have The annual on-target compensation range f",
+   "score": 36
+  },
+  {
+   "key": "ashby:freehand:ac862eca-6bf5-4564-8359-692b54bd37f4",
+   "company": "freehand",
+   "title": "Engineering Leader (India)",
+   "location": "India; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/freehand/ac862eca-6bf5-4564-8359-692b54bd37f4",
+   "postedAt": "2026-11-30",
+   "source": "ashby:freehand",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents",
+    "agentic"
+   ],
+   "otherStack": [
+    "scala",
+    "go"
+   ],
+   "years": null,
+   "snippet": "Freehand's AI agents replace the human decision-making and coordination layer that sits above enterprise software — handling the analysis, negotiation, prioritization, and execution that previously required armies of logisticians and supply chain professionals. - Own core product areas that customers pay for, from requirements to production REQUIRED SKILLS & EXPERIENCE - 8+ years in engineering, with title and scope rising steadily — ideally through promotions within the same company - You have shipped AI or agentic features to real users — not a thin AI layer on top of an existing product - Y",
+   "score": 36
+  },
+  {
+   "key": "ashby:build-ai:6c6e4334-8219-49cc-926e-a5289cf95432",
+   "company": "Build AI",
+   "title": "Software Engineer, India",
+   "location": "India; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/build-ai/6c6e4334-8219-49cc-926e-a5289cf95432",
+   "postedAt": "2026-10-02",
+   "source": "ashby:build-ai",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "typescript",
+    "react"
+   ],
+   "otherStack": [
+    "python",
+    ".net"
+   ],
+   "years": null,
+   "snippet": "We're vertically integrated across hardware, manufacturing, logistics, collection, and model training to scale the physical labor dataset orders of magnitude faster than anyone in the world. We’re hiring a Software Engineer in India to build the systems that run these operations at scale. YOU MAY BE A GOOD FIT IF YOU HAVE (MUST-HAVE QUALIFICATIONS) - Can work across frontend, backend, APIs, and databases STRONG CANDIDATES MAY ALSO HAVE EXPERIENCE WITH (NICE-TO-HAVE QUALIFICATIONS) - Python, TypeScript, React, and PostgreSQL - Building software for field operations, logistics, or workforce mana",
+   "score": 36
+  },
+  {
    "key": "greenhouse:bitwarden:7896907003",
    "company": "Bitwarden",
    "title": "Senior Software Engineer (Web Platforms) ",
@@ -1273,6 +1929,71 @@
    "years": "4–6 years",
    "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC and LIC. • Make the call when a decision is needed, and own the outcome. • Obsessed with latencies, dissecting existing services to understand the system, and tuning the right knobs to optimize performance. • 4–6 years of building and operating production b",
    "score": 31
+  },
+  {
+   "key": "ashby:cloudbees:83ea4a5f-0f52-43b1-b573-30e4bc35b57b",
+   "company": "CloudBees",
+   "title": "Software Engineer",
+   "location": "Chennai; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/cloudbees/83ea4a5f-0f52-43b1-b573-30e4bc35b57b",
+   "postedAt": "2026-11-27",
+   "source": "ashby:cloudbees",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "llms"
+   ],
+   "otherStack": [
+    "scala",
+    "go"
+   ],
+   "years": "2-5 years",
+   "snippet": "Enterprises must also be able to test, secure, govern and release software at AI speed - without compromising quality, security or compliance. Our mission is to help enterprises accelerate software delivery, release with confidence and govern AI-driven development across their existing technology ecosystems. - 2-5 years of software engineering experience. - Experience in Go and its ecosystem, with a solid understanding of core language concepts and its standard library. All employment decisions are made based on qualifications, merit, and business need, without regard to race, color, religion,",
+   "score": 28
+  },
+  {
+   "key": "greenhouse:fivetran:7787913003",
+   "company": "Fivetran",
+   "title": "Senior Software Engineer",
+   "location": "Bengaluru, Karnataka, India, APAC; IND - Bengaluru",
+   "where": "india-office",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
+   "postedAt": "2026-10-07",
+   "source": "greenhouse:fivetran",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. As we bring our teams and technology together, we’re building on the strengths of both companies while continuing to deliver the products and experiences our customers know and trust. MetricFlow lets data teams define metrics once in code and consume them consistently across BI tools, notebooks, AI agents, and downstream applications. You'll work at the intersection of language design, query compilation, and distributed data execution — solving problems that dire",
+   "score": 28
+  },
+  {
+   "key": "ashby:pravah:1e002f56-0b3c-4908-9bee-fb94215bfead",
+   "company": "pravah",
+   "title": "Forward Deployed Engineer",
+   "location": "Bengaluru; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/pravah/1e002f56-0b3c-4908-9bee-fb94215bfead",
+   "postedAt": "2026-05-17",
+   "source": "ashby:pravah",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents"
+   ],
+   "otherStack": [
+    "python",
+    "go"
+   ],
+   "years": null,
+   "snippet": "We work directly with state-owned distribution and transmission electricity utilities to transform their decades of fragmented operational data into deployable, decision-grade intelligence. You will be embedded directly with DISCOMs across India to understand the realities of how the grid runs. - Travel to DISCOM sites across India and embed with their engineering, planning, and operations teams to understand their data landscape and operational pain points. - Acquire, clean, and structure large-scale operational datasets: SCADA streams, smart-meter telemetry, GIS networks, billing records, an",
+   "score": 28
   },
   {
    "key": "workday:postman/wd108/careers:/job/Bangalore-India/Senior-Engineer--Search_JR1000017",
@@ -1394,27 +2115,6 @@
    ],
    "years": null,
    "snippet": "Mindtickle was also recognized as AI-Based Sales Solution of the Year by the 2025 AI Breakthrough Awards and has received Stevie Awards for Technology Innovation and Customer Support Excellence. You'll automate evidence collection and control checks for our compliance frameworks, automate identity and endpoint security tasks, and build internal security tooling that the Information Security Specialists and Privacy & Compliance Specialist rely on. What You'll Drive: Automate evidence collection, control checks, and reporting for SOC 2, ISO, and privacy frameworks so compliance is continuous rat",
-   "score": 23
-  },
-  {
-   "key": "ashby:tekion:2023617b-6ebc-45a6-9585-665ae33fb734",
-   "company": "Tekion",
-   "title": "Performance Engineer I",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/2023617b-6ebc-45a6-9585-665ae33fb734",
-   "postedAt": "2026-12-15",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": "2–4 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • Assists in diagnosing perf",
    "score": 23
   }
  ]

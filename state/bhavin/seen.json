@@ -10,7 +10,7 @@
  },
  "ashby:zapier:b942f43e-6684-47f5-8caf-36af4cbfa7e8": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Zapier",
   "title": "Sr. Backend Engineer",
   "url": "https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8",
@@ -18,7 +18,7 @@
  },
  "greenhouse:twilio:7966928": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Twilio",
   "title": "Tech Lead /Sr. Principal Engineer (L6)",
   "url": "https://job-boards.greenhouse.io/twilio/jobs/7966928",
@@ -26,7 +26,7 @@
  },
  "ashby:loopio:28b76abd-b206-45cc-b23c-b09cb13c87e1": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Loopio",
   "title": "Staff Software Developer",
   "url": "https://jobs.ashbyhq.com/loopio/28b76abd-b206-45cc-b23c-b09cb13c87e1",
@@ -34,7 +34,7 @@
  },
  "lever:gohighlevel:6311f25e-fb4c-4700-b3ee-3ba813b05231": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Senior SDE (Full Stack - Backend Heavy)",
   "url": "https://jobs.lever.co/gohighlevel/6311f25e-fb4c-4700-b3ee-3ba813b05231",
@@ -51,7 +51,7 @@
  },
  "lever:gohighlevel:2e98a975-95da-4d26-b3b6-a0708fbcee42": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Software Development Engineer III (Backend) - Contacts",
   "url": "https://jobs.lever.co/gohighlevel/2e98a975-95da-4d26-b3b6-a0708fbcee42",
@@ -59,7 +59,7 @@
  },
  "lever:gohighlevel:9b47be08-219e-4c47-94cb-8a915cdfcab8": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Sr. SDE - Ticketing (Fullstack)",
   "url": "https://jobs.lever.co/gohighlevel/9b47be08-219e-4c47-94cb-8a915cdfcab8",
@@ -67,7 +67,7 @@
  },
  "lever:gohighlevel:225f9dfc-2b20-45a3-a315-ac248b314c9c": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Sr. SDE (Email)",
   "url": "https://jobs.lever.co/gohighlevel/225f9dfc-2b20-45a3-a315-ac248b314c9c",
@@ -75,7 +75,7 @@
  },
  "lever:gohighlevel:aa1ac843-c6a4-471f-8783-de8089e9d325": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Sr. SDE (Fullstack ) - Workflows",
   "url": "https://jobs.lever.co/gohighlevel/aa1ac843-c6a4-471f-8783-de8089e9d325",
@@ -87,11 +87,12 @@
   "company": "HighLevel",
   "title": "Sr.SDE - Conversations",
   "url": "https://jobs.lever.co/gohighlevel/4ec92bca-2593-4081-85fb-c8288147939d",
-  "source": "lever:gohighlevel"
+  "source": "lever:gohighlevel",
+  "closedOn": "2026-12-16"
  },
  "lever:gohighlevel:d541f10d-0202-4327-a229-625f95843189": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Sr.SDE - Users",
   "url": "https://jobs.lever.co/gohighlevel/d541f10d-0202-4327-a229-625f95843189",
@@ -99,7 +100,7 @@
  },
  "lever:gohighlevel:4eb09872-4256-45b7-b754-634ba1a2f0c7": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Staff Engineer - CRM & Automation",
   "url": "https://jobs.lever.co/gohighlevel/4eb09872-4256-45b7-b754-634ba1a2f0c7",
@@ -107,7 +108,7 @@
  },
  "greenhouse:codalinc:5417644008": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Codal",
   "title": "Senior Software Engineer - Full Stack ",
   "url": "http://codal.jobs?gh_jid=5417644008",
@@ -124,7 +125,7 @@
  },
  "lever:cin7:cc7361e0-36a9-4584-b047-bdb8fdf4db1d": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Cin7",
   "title": "Senior Software Engineer",
   "url": "https://jobs.lever.co/cin7/cc7361e0-36a9-4584-b047-bdb8fdf4db1d",
@@ -141,7 +142,7 @@
  },
  "recruitee:tether:2841880": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Tether (Holepunch)",
   "title": "AI Research Engineer (Multi-Modal Agents)",
   "url": "https://tether.recruitee.com/o/ai-research-engineer-multi-modal-agents-5",
@@ -149,7 +150,7 @@
  },
  "recruitee:tether:2797907": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Tether (Holepunch)",
   "title": "Senior Node.js Software Engineer - Holepunch (100% Remote, Worldwide)",
   "url": "https://tether.recruitee.com/o/senior-nodejs-software-engineer-holepunch-100-remote-worldwide-17",
@@ -157,7 +158,7 @@
  },
  "recruitee:tether:2778837": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Tether (Holepunch)",
   "title": "Product Engineering Lead (QVAC) (100% remote)",
   "url": "https://tether.recruitee.com/o/product-engineering-lead-qvac-100-remote-india",
@@ -165,7 +166,7 @@
  },
  "greenhouse:hyperproof:4624319005": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Hyperproof",
   "title": "AI Software Engineer",
   "url": "https://hyperproof.io/job-listings/?gh_jid=4624319005",
@@ -173,7 +174,7 @@
  },
  "ashby:sardine:2524d206-42cb-4202-8d85-59e47c72d704": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Sardine",
   "title": "Software Engineer - Backend",
   "url": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704",
@@ -181,7 +182,7 @@
  },
  "lever:gohighlevel:29c16f45-a4ca-4eb8-bc4a-1738dc9219c1": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Lead Engineer - AI Studio",
   "url": "https://jobs.lever.co/gohighlevel/29c16f45-a4ca-4eb8-bc4a-1738dc9219c1",
@@ -189,7 +190,7 @@
  },
  "lever:gohighlevel:7dd65f11-f2f6-43fd-bff4-da44f959a47c": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Lead/Staff Engineer - Applied AI",
   "url": "https://jobs.lever.co/gohighlevel/7dd65f11-f2f6-43fd-bff4-da44f959a47c",
@@ -197,7 +198,7 @@
  },
  "lever:gohighlevel:a718fab2-3fc6-4acd-b364-883f5fc59cac": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Software Development Engineer III (CRM - Opportunities - AI)",
   "url": "https://jobs.lever.co/gohighlevel/a718fab2-3fc6-4acd-b364-883f5fc59cac",
@@ -205,7 +206,7 @@
  },
  "lever:gohighlevel:39718784-e43b-43b6-9fee-5a33975e7640": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Sr. SDE - Platform",
   "url": "https://jobs.lever.co/gohighlevel/39718784-e43b-43b6-9fee-5a33975e7640",
@@ -217,11 +218,12 @@
   "company": "HighLevel",
   "title": "Sr.SDE - Workflow AI",
   "url": "https://jobs.lever.co/gohighlevel/8529412e-dd5e-4e04-b0af-0c980f16c623",
-  "source": "lever:gohighlevel"
+  "source": "lever:gohighlevel",
+  "closedOn": "2026-12-16"
  },
  "lever:gohighlevel:0dcefcc6-3306-40d5-a8b2-3a227718e51c": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Staff Engineer - Backend",
   "url": "https://jobs.lever.co/gohighlevel/0dcefcc6-3306-40d5-a8b2-3a227718e51c",
@@ -229,7 +231,7 @@
  },
  "ashby:surveymonkey:e86b5249-c583-4f65-a174-d14bf171af10": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "SurveyMonkey (Ashby)",
   "title": "Senior Software Engineer I - Full Stack",
   "url": "https://jobs.ashbyhq.com/surveymonkey/e86b5249-c583-4f65-a174-d14bf171af10",
@@ -237,7 +239,7 @@
  },
  "ashby:surveymonkey:ae0feabb-22b9-498e-9f40-23eaaed68505": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "SurveyMonkey (Ashby)",
   "title": "Senior Software Engineer II - Full Stack",
   "url": "https://jobs.ashbyhq.com/surveymonkey/ae0feabb-22b9-498e-9f40-23eaaed68505",
@@ -245,7 +247,7 @@
  },
  "ashby:surveymonkey:ef79b729-ceb3-4725-ab3c-1314c55c1cb2": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "SurveyMonkey (Ashby)",
   "title": "Software Engineer II - Full Stack",
   "url": "https://jobs.ashbyhq.com/surveymonkey/ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
@@ -253,7 +255,7 @@
  },
  "ashby:surveymonkey:242b68ad-8187-45e6-b75b-239c99e18680": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "SurveyMonkey (Ashby)",
   "title": "Senior Systems Engineer I - Platform Engineering",
   "url": "https://jobs.ashbyhq.com/surveymonkey/242b68ad-8187-45e6-b75b-239c99e18680",
@@ -270,7 +272,7 @@
  },
  "ashby:supabase:26f7817d-ca92-4094-a2b5-f22e07a218c4": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Supabase",
   "title": "Developer Relations Engineer",
   "url": "https://jobs.ashbyhq.com/supabase/26f7817d-ca92-4094-a2b5-f22e07a218c4",
@@ -278,7 +280,7 @@
  },
  "greenhouse:techholding:4636097005": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Tech Holding",
   "title": "Lead Software Engineer (On-Site)",
   "url": "https://job-boards.greenhouse.io/techholding/jobs/4636097005",
@@ -294,7 +296,7 @@
  },
  "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Mercury",
   "title": "Senior Software Engineer - AI Experiences",
   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -350,7 +352,7 @@
  },
  "lever:gohighlevel:ab0b9373-1219-4194-ae9a-6bdf50891749": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Software Development Engineer III (CRM - Opportunities)",
   "url": "https://jobs.lever.co/gohighlevel/ab0b9373-1219-4194-ae9a-6bdf50891749",
@@ -358,7 +360,7 @@
  },
  "ashby:surveymonkey:24dbe020-0755-489c-84dc-fae978f6909b": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "SurveyMonkey (Ashby)",
   "title": "Senior Systems Engineer II - Platform Engineering",
   "url": "https://jobs.ashbyhq.com/surveymonkey/24dbe020-0755-489c-84dc-fae978f6909b",
@@ -366,7 +368,7 @@
  },
  "ashby:railway:6ddcfe47-6cce-469b-ba6d-4f0e83440c9d": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Railway",
   "title": "Senior Full-Stack Engineer - Product",
   "url": "https://jobs.ashbyhq.com/Railway/6ddcfe47-6cce-469b-ba6d-4f0e83440c9d",
@@ -374,7 +376,7 @@
  },
  "ashby:railway:4856389c-44d8-4635-ba51-5fc1b8a49ca8": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Railway",
   "title": "Senior Infra Engineer: Observability",
   "url": "https://jobs.ashbyhq.com/Railway/4856389c-44d8-4635-ba51-5fc1b8a49ca8",
@@ -382,7 +384,7 @@
  },
  "ashby:supabase:e569b7f7-fa8f-4139-86f6-4f52b456882d": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Supabase",
   "title": "Software Engineer - Auth",
   "url": "https://jobs.ashbyhq.com/supabase/e569b7f7-fa8f-4139-86f6-4f52b456882d",
@@ -390,7 +392,7 @@
  },
  "ashby:supabase:fb0b563a-e541-43fd-8555-9eb6473aaa11": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Supabase",
   "title": "Software Engineer - AI Tooling Infrastructure",
   "url": "https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11",
@@ -398,7 +400,7 @@
  },
  "ashby:supabase:0055f731-cffa-4c74-9c00-8abfa579873d": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Supabase",
   "title": "Software Engineer - AI Tooling",
   "url": "https://jobs.ashbyhq.com/supabase/0055f731-cffa-4c74-9c00-8abfa579873d",
@@ -406,7 +408,7 @@
  },
  "ashby:palmstreet:bf862a0f-5d42-4956-bc52-ced26b039784": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Palmstreet",
   "title": "Senior+ Backend Software Engineer - Asia",
   "url": "https://jobs.ashbyhq.com/palmstreet/bf862a0f-5d42-4956-bc52-ced26b039784",
@@ -414,7 +416,7 @@
  },
  "greenhouse:fingerprint:6211375004": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Fingerprint",
   "title": "Strategic Implementation Engineer - US",
   "url": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6211375004",
@@ -495,7 +497,7 @@
  },
  "greenhouse:bitgo:8869949002": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "BitGo",
   "title": "Backend Engineer E3 - India",
   "url": "https://job-boards.greenhouse.io/bitgo/jobs/8869949002",
@@ -503,7 +505,7 @@
  },
  "ashby:plane:188f905e-3f6f-4569-9a32-d8ec48dfe656": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Plane",
   "title": "Software Engineer, Backend (Node.js)",
   "url": "https://jobs.ashbyhq.com/plane/188f905e-3f6f-4569-9a32-d8ec48dfe656",
@@ -511,7 +513,7 @@
  },
  "ashby:surveymonkey:faea2da5-d203-4482-a12d-44a46780bb2d": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "SurveyMonkey (Ashby)",
   "title": "Staff Software Engineer - Backend",
   "url": "https://jobs.ashbyhq.com/surveymonkey/faea2da5-d203-4482-a12d-44a46780bb2d",
@@ -519,7 +521,7 @@
  },
  "lever:Sprinto:e93a9b23-2136-4d16-8bf7-7f6a5d474f61": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Sprinto",
   "title": "Senior Full-stack Engineer - Remote",
   "url": "https://jobs.lever.co/Sprinto/e93a9b23-2136-4d16-8bf7-7f6a5d474f61",
@@ -527,7 +529,7 @@
  },
  "ashby:railway:b8072f95-043f-404d-a313-f0bdf8dd3c81": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Railway",
   "title": "Infrastructure Engineer",
   "url": "https://jobs.ashbyhq.com/Railway/b8072f95-043f-404d-a313-f0bdf8dd3c81",
@@ -535,7 +537,7 @@
  },
  "ashby:railway:25d8444a-47dc-4084-ae56-29a0f0b19b74": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Railway",
   "title": "Senior Platform Engineer: Storage",
   "url": "https://jobs.ashbyhq.com/Railway/25d8444a-47dc-4084-ae56-29a0f0b19b74",
@@ -543,7 +545,7 @@
  },
  "ashby:supabase:3ab0b926-c9b5-4197-aff2-88d5bf009e13": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Supabase",
   "title": "Software Engineer - Functions (Compute)",
   "url": "https://jobs.ashbyhq.com/supabase/3ab0b926-c9b5-4197-aff2-88d5bf009e13",
@@ -551,7 +553,7 @@
  },
  "ashby:supabase:4eb14408-51e6-4c58-812a-3782d5c0b045": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Supabase",
   "title": "Platform Engineer - Compute Capacity",
   "url": "https://jobs.ashbyhq.com/supabase/4eb14408-51e6-4c58-812a-3782d5c0b045",
@@ -559,7 +561,7 @@
  },
  "ashby:supabase:da282b12-4c4a-4eb1-b983-58543ed58ec5": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Supabase",
   "title": "Engineering Productivity Engineer",
   "url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5",
@@ -567,7 +569,7 @@
  },
  "ashby:supabase:6b314e83-6617-49fc-8c73-021ebae9a757": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Supabase",
   "title": "Platform Engineer - Compute",
   "url": "https://jobs.ashbyhq.com/supabase/6b314e83-6617-49fc-8c73-021ebae9a757",
@@ -575,7 +577,7 @@
  },
  "greenhouse:wikimedia:8432041": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Wikimedia",
   "title": "Senior Software Engineer (Security)",
   "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8432041",
@@ -583,7 +585,7 @@
  },
  "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Mercury",
   "title": "Senior Software Engineer - Investments",
   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -753,7 +755,7 @@
  },
  "greenhouse:conga:5253635007": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Conga",
   "title": "Principal Software Engineer",
   "url": "https://job-boards.greenhouse.io/conga/jobs/5253635007",
@@ -770,7 +772,7 @@
  },
  "greenhouse:bitwarden:8001613003": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Bitwarden",
   "title": "Staff Software Engineer (Architecture)",
   "url": "https://bitwarden.com/careers/8001613003/?gh_jid=8001613003",
@@ -778,7 +780,7 @@
  },
  "ashby:sarvam:4c7378a7-6736-4038-b584-f2dc242d756c": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Sarvam AI",
   "title": "Software Development Engineer 3, Samvaad",
   "url": "https://jobs.ashbyhq.com/sarvam/4c7378a7-6736-4038-b584-f2dc242d756c",
@@ -795,7 +797,7 @@
  },
  "greenhouse:bitwarden:7896907003": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Bitwarden",
   "title": "Senior Software Engineer (Web Platforms) ",
   "url": "https://bitwarden.com/careers/7896907003/?gh_jid=7896907003",
@@ -807,11 +809,12 @@
   "company": "Bitwarden",
   "title": "Staff Software Engineer (Provider/Business Unit Portals)",
   "url": "https://bitwarden.com/careers/8005324003/?gh_jid=8005324003",
-  "source": "greenhouse:bitwarden"
+  "source": "greenhouse:bitwarden",
+  "closedOn": "2026-12-16"
  },
  "greenhouse:simpplr:6253942004": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Simpplr",
   "title": "Architect",
   "url": "https://job-boards.greenhouse.io/simpplr/jobs/6253942004",
@@ -819,7 +822,7 @@
  },
  "ashby:sarvam:fcb15601-6440-41f7-aa79-b9992057a4b2": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Sarvam AI",
   "title": "Platform Engineer, AI Infrastructure",
   "url": "https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2",
@@ -827,7 +830,7 @@
  },
  "workday:postman/wd108/careers:/job/Bangalore-India/Senior-Engineer--Search_JR1000017": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Postman",
   "title": "Senior Engineer, Search",
   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Senior-Engineer--Search_JR1000017",
@@ -835,7 +838,7 @@
  },
  "workday:postman/wd108/careers:/job/Hyderabad-India/Software-Engineer_JR1000067": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Postman",
   "title": "Software Engineer",
   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Hyderabad-India/Software-Engineer_JR1000067",
@@ -843,7 +846,7 @@
  },
  "workday:postman/wd108/careers:/job/Hyderabad-India/Senior-Engineer--IAM_JR1000041": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Postman",
   "title": "Senior Engineer, IAM",
   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Hyderabad-India/Senior-Engineer--IAM_JR1000041",
@@ -851,7 +854,7 @@
  },
  "workday:postman/wd108/careers:/job/Bangalore-India/Staff-Engineer---Fabric-Gateway_JR1000146": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Postman",
   "title": "Staff Engineer - Fabric Gateway",
   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Staff-Engineer---Fabric-Gateway_JR1000146",
@@ -859,7 +862,7 @@
  },
  "workday:postman/wd108/careers:/job/Bangalore-India/Senior-Engineer--API-Access-and-Sharing-Platform_JR1000103": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Postman",
   "title": "Senior Engineer, API Access and Sharing Platform",
   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Senior-Engineer--API-Access-and-Sharing-Platform_JR1000103",
@@ -867,7 +870,7 @@
  },
  "workday:postman/wd108/careers:/job/Bangalore-India/Senior-Engineer---AI_JR1000054": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Postman",
   "title": "Senior Engineer - AI",
   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Senior-Engineer---AI_JR1000054",
@@ -875,7 +878,7 @@
  },
  "workday:postman/wd108/careers:/job/Bangalore-India/Staff-Engineer---Observability-Platform_JR1000032": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Postman",
   "title": "Staff Engineer – Observability Platform",
   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Staff-Engineer---Observability-Platform_JR1000032",
@@ -883,7 +886,7 @@
  },
  "ashby:composio:74cf1b48-86e9-4454-8c4e-cb2038ed0049": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Composio",
   "title": "Member of Technical Staff - Enterprise Platform",
   "url": "https://jobs.ashbyhq.com/composio/74cf1b48-86e9-4454-8c4e-cb2038ed0049",
@@ -891,7 +894,7 @@
  },
  "greenhouse:hackerrank:7461142": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HackerRank",
   "title": "Forward Deployed Engineer",
   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/7461142",
@@ -908,7 +911,7 @@
  },
  "ashby:tekion:b413726e-b271-4836-8782-0312ad004565": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Tekion",
   "title": "Associate Architect Fullstack",
   "url": "https://jobs.ashbyhq.com/Tekion/b413726e-b271-4836-8782-0312ad004565",
@@ -925,7 +928,7 @@
  },
  "ashby:sarvam:10f11bb2-fe15-4743-9b3f-81da6743ea6a": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Sarvam AI",
   "title": "Staff Engineer, Product Infrastructure",
   "url": "https://jobs.ashbyhq.com/sarvam/10f11bb2-fe15-4743-9b3f-81da6743ea6a",
@@ -933,7 +936,7 @@
  },
  "ashby:sarvam:48b2c236-a7e7-475d-b98b-4eb942e85dc7": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Sarvam AI",
   "title": "Staff Engineer, API Platform",
   "url": "https://jobs.ashbyhq.com/sarvam/48b2c236-a7e7-475d-b98b-4eb942e85dc7",
@@ -941,7 +944,7 @@
  },
  "ashby:sarvam:72783205-b637-4431-9a0e-676a8223b063": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Sarvam AI",
   "title": "Performance Engineer, Kernels",
   "url": "https://jobs.ashbyhq.com/sarvam/72783205-b637-4431-9a0e-676a8223b063",
@@ -949,7 +952,7 @@
  },
  "ashby:sarvam:7d2faba2-21a1-4a8a-aff5-f708a6959195": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Sarvam AI",
   "title": "Performance Engineer, Inference",
   "url": "https://jobs.ashbyhq.com/sarvam/7d2faba2-21a1-4a8a-aff5-f708a6959195",
@@ -966,7 +969,7 @@
  },
  "ashby:sarvam:ae7aa8a8-1f60-45f2-ac9d-09b48d4adbef": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Sarvam AI",
   "title": "Staff Engineer, Telephony",
   "url": "https://jobs.ashbyhq.com/sarvam/ae7aa8a8-1f60-45f2-ac9d-09b48d4adbef",
@@ -974,7 +977,7 @@
  },
  "ashby:sarvam:0371342b-5cb8-487b-9310-4d0eb5b37f47": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Sarvam AI",
   "title": "Software Development Engineer 2, Model API Platform",
   "url": "https://jobs.ashbyhq.com/sarvam/0371342b-5cb8-487b-9310-4d0eb5b37f47",
@@ -982,7 +985,7 @@
  },
  "ashby:ema:eb62df31-0370-447f-8cc6-707e79cbc9fa": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Ema",
   "title": "Software Engineer, Backend - India",
   "url": "https://jobs.ashbyhq.com/ema/eb62df31-0370-447f-8cc6-707e79cbc9fa",
@@ -990,7 +993,7 @@
  },
  "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21": {
   "firstSeen": "2026-12-08",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Mindtickle",
   "title": "SDE-III",
   "url": "https://jobs.lever.co/mindtickle/2f32712f-bc84-4485-b2fb-99e167f54e21",
@@ -998,7 +1001,7 @@
  },
  "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer": {
   "firstSeen": "2026-12-09",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Tebra",
   "title": "AI Senior Forward Deployed Engineer",
   "url": "https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -1014,7 +1017,7 @@
  },
  "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability": {
   "firstSeen": "2026-12-09",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Clover Health",
   "title": "Senior Software Developer, Interoperability",
   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -1030,7 +1033,7 @@
  },
  "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury": {
   "firstSeen": "2026-12-09",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Mercury",
   "title": "Senior Software Engineer - Treasury",
   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -1046,7 +1049,7 @@
  },
  "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer": {
   "firstSeen": "2026-12-09",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Tailscale",
   "title": "Product Growth Engineer",
   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -1063,7 +1066,7 @@
  },
  "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1": {
   "firstSeen": "2026-12-09",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Tailscale",
   "title": "Security Software Engineer",
   "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -1071,7 +1074,7 @@
  },
  "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering": {
   "firstSeen": "2026-12-09",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Twilio",
   "title": "Architect, Software Engineering",
   "url": "https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -1079,7 +1082,7 @@
  },
  "ashby:SigNoz:19c0a105-ac7d-445c-bc31-0af3294c694d": {
   "firstSeen": "2026-12-09",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "SigNoz",
   "title": "Growth Engineer, Open Source",
   "url": "https://jobs.ashbyhq.com/SigNoz/19c0a105-ac7d-445c-bc31-0af3294c694d",
@@ -1087,7 +1090,7 @@
  },
  "ashby:sarvam:86ae80f8-b7eb-43a4-afde-fef58e77e23e": {
   "firstSeen": "2026-12-09",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Sarvam AI",
   "title": "Software Development Engineer 2",
   "url": "https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e",
@@ -1095,7 +1098,7 @@
  },
  "ashby:sarvam:87d5a5af-ea7d-4b94-a0fa-81dc64e54907": {
   "firstSeen": "2026-12-09",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Sarvam AI",
   "title": "Strategic Deployment Engineer",
   "url": "https://jobs.ashbyhq.com/sarvam/87d5a5af-ea7d-4b94-a0fa-81dc64e54907",
@@ -1119,7 +1122,7 @@
  },
  "ashby:supabase:b75ba81e-54cc-4393-a575-bc41776b0113": {
   "firstSeen": "2026-12-10",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Supabase",
   "title": "Software Engineer - Spark (APAC)",
   "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
@@ -1135,7 +1138,7 @@
  },
  "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Dropbox",
   "title": "Senior Backend Product Software Engineer",
   "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
@@ -1143,7 +1146,7 @@
  },
  "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer": {
   "firstSeen": "2026-12-11",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "6sense",
   "title": "Sr. AI Engineer",
   "url": "https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -1159,7 +1162,7 @@
  },
  "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Okta",
   "title": "Senior Software Engineer, Core Service Interfaces",
   "url": "https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
@@ -1167,7 +1170,7 @@
  },
  "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "GitLab",
   "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
   "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -1175,7 +1178,7 @@
  },
  "lever:gohighlevel:9fe6cd8e-85ac-41ed-8c20-fe2a947a5f47": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "HighLevel",
   "title": "Staff Engineer - AI Platform",
   "url": "https://jobs.lever.co/gohighlevel/9fe6cd8e-85ac-41ed-8c20-fe2a947a5f47",
@@ -1183,7 +1186,7 @@
  },
  "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d": {
   "firstSeen": "2026-12-12",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Fivetran",
   "title": "Sr. Analytics Engineer - R&D",
   "url": "https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
@@ -1207,7 +1210,7 @@
  },
  "greenhouse:bitwarden:7886272003": {
   "firstSeen": "2026-12-14",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Bitwarden",
   "title": "Senior Software Engineer",
   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
@@ -1224,7 +1227,7 @@
  },
  "greenhouse:razorpaysoftwareprivatelimited:4746961005": {
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Razorpay",
   "title": "Lead Software Development Engineer",
   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
@@ -1232,7 +1235,7 @@
  },
  "ashby:tekion:92b0016e-c358-4ddf-93f5-a02270a229e9": {
   "firstSeen": "2026-12-15",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Tekion",
   "title": "Senior Performance Engineer",
   "url": "https://jobs.ashbyhq.com/Tekion/92b0016e-c358-4ddf-93f5-a02270a229e9",
@@ -1256,7 +1259,7 @@
  },
  "greenhouse:razorpaysoftwareprivatelimited:4764674005": {
   "firstSeen": "2026-12-16",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Razorpay",
   "title": "Lead Software Development Engineer",
   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
@@ -1264,10 +1267,482 @@
  },
  "ashby:tekion:bb2f31d9-c9fc-4207-bbea-6965e246fbc5": {
   "firstSeen": "2026-12-16",
-  "lastSeen": "2026-12-16T06:47:56.741Z",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
   "company": "Tekion",
   "title": "Senior Software Engineer",
   "url": "https://jobs.ashbyhq.com/Tekion/bb2f31d9-c9fc-4207-bbea-6965e246fbc5",
   "source": "ashby:tekion"
+ },
+ "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Diagrid",
+  "title": "Fullstack Senior Software Engineer",
+  "url": "https://jobs.ashbyhq.com/Diagrid/06fdf2f3-fff0-4628-b58c-2c07d408e656",
+  "source": "ashby:diagrid"
+ },
+ "ashby:diagrid:4b1828b2-2265-4610-8f3c-5c4fcaed0b2c": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Diagrid",
+  "title": "Developer Advocate",
+  "url": "https://jobs.ashbyhq.com/Diagrid/4b1828b2-2265-4610-8f3c-5c4fcaed0b2c",
+  "source": "ashby:diagrid"
+ },
+ "greenhouse:neuraflash:6221193004": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "neuraflash",
+  "title": "Sr. AWS Developer, Products",
+  "url": "https://job-boards.greenhouse.io/neuraflash/jobs/6221193004",
+  "source": "greenhouse:neuraflash"
+ },
+ "ashby:provenirinc:d5773a1e-c403-4413-ac2b-c61c35823cf8": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "provenirinc",
+  "title": "Full Stack Engineer (Java, Spring boot Focused)",
+  "url": "https://jobs.ashbyhq.com/ProvenirInc/d5773a1e-c403-4413-ac2b-c61c35823cf8",
+  "source": "ashby:provenirinc"
+ },
+ "ashby:junipersquare:0baacd60-460d-4379-8361-c6851c2a3ffc": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Juniper Square",
+  "title": "Senior Technical Lead - India (Remote)",
+  "url": "https://jobs.ashbyhq.com/junipersquare/0baacd60-460d-4379-8361-c6851c2a3ffc",
+  "source": "ashby:junipersquare"
+ },
+ "ashby:junipersquare:92a6d781-0bfe-4712-9fd2-56e2cffb6072": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Juniper Square",
+  "title": "Principal Software Engineer - India ",
+  "url": "https://jobs.ashbyhq.com/junipersquare/92a6d781-0bfe-4712-9fd2-56e2cffb6072",
+  "source": "ashby:junipersquare"
+ },
+ "ashby:firstwork:a4ebb4ea-910d-42fa-a249-233fa9482c6d": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "FirstWork",
+  "title": "Senior Webflow Developer",
+  "url": "https://jobs.ashbyhq.com/firstwork/a4ebb4ea-910d-42fa-a249-233fa9482c6d",
+  "source": "ashby:firstwork"
+ },
+ "ashby:kantiv:09204463-408e-4673-9ce7-82c22741497d": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Kantiv",
+  "title": "Senior AI Engineer - Chat & Agent Systems",
+  "url": "https://jobs.ashbyhq.com/kantiv/09204463-408e-4673-9ce7-82c22741497d",
+  "source": "ashby:kantiv"
+ },
+ "ashby:diagrid:ac563b95-4910-4124-9441-ef0f8cf3d2c5": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Diagrid",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.ashbyhq.com/Diagrid/ac563b95-4910-4124-9441-ef0f8cf3d2c5",
+  "source": "ashby:diagrid"
+ },
+ "greenhouse:yipitdata:8280705": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "YipitData",
+  "title": "Backend Engineer",
+  "url": "https://job-boards.greenhouse.io/yipitdata/jobs/8280705",
+  "source": "greenhouse:yipitdata"
+ },
+ "greenhouse:yipitdata:8138937": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "YipitData",
+  "title": "Senior Staff Software Engineer",
+  "url": "https://job-boards.greenhouse.io/yipitdata/jobs/8138937",
+  "source": "greenhouse:yipitdata"
+ },
+ "greenhouse:yipitdata:7791555": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "YipitData",
+  "title": "Sr. Backend Engineer",
+  "url": "https://job-boards.greenhouse.io/yipitdata/jobs/7791555",
+  "source": "greenhouse:yipitdata"
+ },
+ "greenhouse:databricks:8971681002": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Databricks",
+  "title": "Senior Forward Deployed Engineer (Retail)",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
+  "source": "greenhouse:databricks"
+ },
+ "greenhouse:databricks:8876680002": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Databricks",
+  "title": "Senior Forward Deployed Engineer (Sr FDE)",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876680002",
+  "source": "greenhouse:databricks"
+ },
+ "greenhouse:databricks:8657488002": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Databricks",
+  "title": "Sr. Forward Deployed Engineer (FDE) - Public Sector ",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8657488002",
+  "source": "greenhouse:databricks"
+ },
+ "greenhouse:neuraflash:6105818004": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "neuraflash",
+  "title": "Sr. AWS Developer",
+  "url": "https://job-boards.greenhouse.io/neuraflash/jobs/6105818004",
+  "source": "greenhouse:neuraflash"
+ },
+ "lever:jumpcloud:0dce2d6a-7e11-40a3-bd2c-a96055f4ee12": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "JumpCloud",
+  "title": "Senior Software Engineer - Privileged Access Management (PAM / IAM)- India",
+  "url": "https://jobs.lever.co/jumpcloud/0dce2d6a-7e11-40a3-bd2c-a96055f4ee12",
+  "source": "lever:jumpcloud"
+ },
+ "lever:jumpcloud:0c72f8ee-8074-4d46-ba36-5217fba8cfa6": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "JumpCloud",
+  "title": "Senior Software Engineer, Authorization - India",
+  "url": "https://jobs.lever.co/jumpcloud/0c72f8ee-8074-4d46-ba36-5217fba8cfa6",
+  "source": "lever:jumpcloud"
+ },
+ "lever:jumpcloud:b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "JumpCloud",
+  "title": "Staff Software Engineer, Identity & AI Platform- India",
+  "url": "https://jobs.lever.co/jumpcloud/b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2",
+  "source": "lever:jumpcloud"
+ },
+ "ashby:freehand:99739dc4-cbbf-4584-a100-1747e5fc3418": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "freehand",
+  "title": "Backend Engineer (India)",
+  "url": "https://jobs.ashbyhq.com/freehand/99739dc4-cbbf-4584-a100-1747e5fc3418",
+  "source": "ashby:freehand"
+ },
+ "greenhouse:neuraflash:6200354004": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "neuraflash",
+  "title": "AWS Technical Architect",
+  "url": "https://job-boards.greenhouse.io/neuraflash/jobs/6200354004",
+  "source": "greenhouse:neuraflash"
+ },
+ "ashby:revenuebase-inc:169ffc9c-918f-4a50-b048-2030b9000343": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "revenuebase-inc",
+  "title": "Full Stack Developer (Backend)",
+  "url": "https://jobs.ashbyhq.com/revenuebase-inc/169ffc9c-918f-4a50-b048-2030b9000343",
+  "source": "ashby:revenuebase-inc"
+ },
+ "ashby:certifyos:f915b5b4-0755-4644-8995-e7ae78f03849": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "CertifyOS",
+  "title": "Software Engineer III",
+  "url": "https://jobs.ashbyhq.com/certifyos/f915b5b4-0755-4644-8995-e7ae78f03849",
+  "source": "ashby:certifyos"
+ },
+ "ashby:certifyos:c107e265-1479-470e-85a3-911536adaa89": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "CertifyOS",
+  "title": "Staff Software Engineer",
+  "url": "https://jobs.ashbyhq.com/certifyos/c107e265-1479-470e-85a3-911536adaa89",
+  "source": "ashby:certifyos"
+ },
+ "greenhouse:databricks:8679982002": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Databricks",
+  "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
+  "source": "greenhouse:databricks"
+ },
+ "ashby:refoldai:c37ea990-850c-4cc2-a4fb-d3066f08d952": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "refoldai",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/refoldai/c37ea990-850c-4cc2-a4fb-d3066f08d952",
+  "source": "ashby:refoldai"
+ },
+ "ashby:buspatrol:d0f0ef6d-5f50-4fb1-9e28-8567fe4952af": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "buspatrol",
+  "title": "Fullstack Developer ",
+  "url": "https://jobs.ashbyhq.com/buspatrol/d0f0ef6d-5f50-4fb1-9e28-8567fe4952af",
+  "source": "ashby:buspatrol"
+ },
+ "ashby:techtorch:db625e79-1dc4-495e-8a16-aa0f4a962a2d": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "techtorch",
+  "title": "Forward Deployed Engineer ",
+  "url": "https://jobs.ashbyhq.com/techtorch/db625e79-1dc4-495e-8a16-aa0f4a962a2d",
+  "source": "ashby:techtorch"
+ },
+ "ashby:allwyn-corp:1412f5b3-df8e-4f31-8d10-746f940c5449": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "allwyn-corp",
+  "title": "Senior- Full-Stack Software Engineer",
+  "url": "https://jobs.ashbyhq.com/allwyn-corp/1412f5b3-df8e-4f31-8d10-746f940c5449",
+  "source": "ashby:allwyn-corp"
+ },
+ "ashby:netgear:853f5e4d-38a9-4688-94d9-c7b9dde6eb9f": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "netgear",
+  "title": "Sr Cloud Engineer II",
+  "url": "https://jobs.ashbyhq.com/netgear/853f5e4d-38a9-4688-94d9-c7b9dde6eb9f",
+  "source": "ashby:netgear"
+ },
+ "ashby:netgear:df6902a2-ce0a-4a37-87b3-fb083ef1199d": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "netgear",
+  "title": "Senior Engineer I, Software Development - Insight",
+  "url": "https://jobs.ashbyhq.com/netgear/df6902a2-ce0a-4a37-87b3-fb083ef1199d",
+  "source": "ashby:netgear"
+ },
+ "ashby:hinge-health:8bfabfb5-5e65-4781-9991-accef77b4295": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Hinge Health",
+  "title": "Staff Software Engineer- Backend",
+  "url": "https://jobs.ashbyhq.com/hinge-health/8bfabfb5-5e65-4781-9991-accef77b4295",
+  "source": "ashby:hinge-health"
+ },
+ "ashby:hinge-health:861316e2-8b23-43bc-85c4-5b0b93ca6bd0": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Hinge Health",
+  "title": "Staff Software Engineer",
+  "url": "https://jobs.ashbyhq.com/hinge-health/861316e2-8b23-43bc-85c4-5b0b93ca6bd0",
+  "source": "ashby:hinge-health"
+ },
+ "ashby:hinge-health:6f03efe9-17b3-4aec-8c53-50a815edf9b2": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Hinge Health",
+  "title": "Staff Software Engineer, Member Records",
+  "url": "https://jobs.ashbyhq.com/hinge-health/6f03efe9-17b3-4aec-8c53-50a815edf9b2",
+  "source": "ashby:hinge-health"
+ },
+ "greenhouse:fivetran:7818226003": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Fivetran",
+  "title": "Staff Software Engineer, Full Stack",
+  "url": "https://www.fivetran.com/careers/job?gh_jid=7818226003",
+  "source": "greenhouse:fivetran"
+ },
+ "ashby:junipersquare:a9e31b7c-d2e9-4857-9ce6-57e36da07792": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Juniper Square",
+  "title": "Senior Technical Lead - Bangalore",
+  "url": "https://jobs.ashbyhq.com/junipersquare/a9e31b7c-d2e9-4857-9ce6-57e36da07792",
+  "source": "ashby:junipersquare"
+ },
+ "ashby:pravah:ac714e82-3594-4671-9c13-7efd70869edb": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "pravah",
+  "title": "Senior Full Stack Software Engineer",
+  "url": "https://jobs.ashbyhq.com/pravah/ac714e82-3594-4671-9c13-7efd70869edb",
+  "source": "ashby:pravah"
+ },
+ "ashby:trailhq:94ed41a9-3f11-4249-85f2-20a17c6f65f7": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "trailhq",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.ashbyhq.com/trailhq/94ed41a9-3f11-4249-85f2-20a17c6f65f7",
+  "source": "ashby:trailhq"
+ },
+ "ashby:netgear:a7a4bb82-756c-4b84-99dd-8d28470033ca": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "netgear",
+  "title": "Staff Engineer II - Software Development - Insight",
+  "url": "https://jobs.ashbyhq.com/netgear/a7a4bb82-756c-4b84-99dd-8d28470033ca",
+  "source": "ashby:netgear"
+ },
+ "ashby:netgear:ea350523-b391-4228-9a54-99db22f38342": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "netgear",
+  "title": "Staff Engineer I - Software Development Insight",
+  "url": "https://jobs.ashbyhq.com/netgear/ea350523-b391-4228-9a54-99db22f38342",
+  "source": "ashby:netgear"
+ },
+ "ashby:hinge-health:8d0cd648-ee10-4058-9bf7-1728be9fabab": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Hinge Health",
+  "title": "Staff Software Engineer - RnD Enablement.",
+  "url": "https://jobs.ashbyhq.com/hinge-health/8d0cd648-ee10-4058-9bf7-1728be9fabab",
+  "source": "ashby:hinge-health"
+ },
+ "ashby:coderabbit:2ac28238-d1e4-423c-82ae-03dc826bee40": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "CodeRabbit",
+  "title": "Senior Software Engineer - Backend",
+  "url": "https://jobs.ashbyhq.com/coderabbit/2ac28238-d1e4-423c-82ae-03dc826bee40",
+  "source": "ashby:coderabbit"
+ },
+ "greenhouse:databricks:8878948002": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Databricks",
+  "title": "AI Engineer, AI FDE",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+  "source": "greenhouse:databricks"
+ },
+ "greenhouse:databricks:8878949002": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Databricks",
+  "title": "Evergreen - AI Engineer, AI FDE",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+  "source": "greenhouse:databricks"
+ },
+ "ashby:cloudbees:4361a1bf-a9ed-44e2-a181-41dd324d0f69": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "CloudBees",
+  "title": "Senior Software Engineer - Developer Tool & AI",
+  "url": "https://jobs.ashbyhq.com/cloudbees/4361a1bf-a9ed-44e2-a181-41dd324d0f69",
+  "source": "ashby:cloudbees"
+ },
+ "ashby:plotlineso:3cbddc0b-20b7-4eb1-8eb7-989ebf62f2f7": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "plotlineso",
+  "title": "GTM Engineer",
+  "url": "https://jobs.ashbyhq.com/plotlineso/3cbddc0b-20b7-4eb1-8eb7-989ebf62f2f7",
+  "source": "ashby:plotlineso"
+ },
+ "ashby:snowflake:96d20061-a887-44a4-87e7-1a033e68f2ff": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Snowflake",
+  "title": "Senior Software Engineer, Cortex Tools",
+  "url": "https://jobs.ashbyhq.com/snowflake/96d20061-a887-44a4-87e7-1a033e68f2ff",
+  "source": "ashby:snowflake"
+ },
+ "greenhouse:connectwise:4725943005": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "ConnectWise",
+  "title": "Principal Software Engineer I",
+  "url": "https://job-boards.greenhouse.io/connectwise/jobs/4725943005",
+  "source": "greenhouse:connectwise"
+ },
+ "greenhouse:connectwise:4755193005": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "ConnectWise",
+  "title": "Senior Principal Software Engineer",
+  "url": "https://job-boards.greenhouse.io/connectwise/jobs/4755193005",
+  "source": "greenhouse:connectwise"
+ },
+ "ashby:netgear:b4aa9643-d5e1-4890-9a04-2abf379688e3": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "netgear",
+  "title": "Engineer III, Smart Switch ",
+  "url": "https://jobs.ashbyhq.com/netgear/b4aa9643-d5e1-4890-9a04-2abf379688e3",
+  "source": "ashby:netgear"
+ },
+ "ashby:inovalon:34d75360-2cd3-40da-a9c3-152775964dea": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Inovalon",
+  "title": "Staff Software Development Engineer L5",
+  "url": "https://jobs.ashbyhq.com/Inovalon/34d75360-2cd3-40da-a9c3-152775964dea",
+  "source": "ashby:inovalon"
+ },
+ "ashby:inovalon:c2306aa2-1ddb-48ea-9522-78fe5ef2f10b": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Inovalon",
+  "title": "Staff Software Development Engineer",
+  "url": "https://jobs.ashbyhq.com/Inovalon/c2306aa2-1ddb-48ea-9522-78fe5ef2f10b",
+  "source": "ashby:inovalon"
+ },
+ "ashby:inovalon:1eb498bf-21ed-437d-88cf-9cedc66211f7": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Inovalon",
+  "title": "Principal Automation Engineer",
+  "url": "https://jobs.ashbyhq.com/Inovalon/1eb498bf-21ed-437d-88cf-9cedc66211f7",
+  "source": "ashby:inovalon"
+ },
+ "ashby:inovalon:4e7d9b05-cd26-4087-8941-627c7785e4e5": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Inovalon",
+  "title": "Senior Software Development Engineer",
+  "url": "https://jobs.ashbyhq.com/Inovalon/4e7d9b05-cd26-4087-8941-627c7785e4e5",
+  "source": "ashby:inovalon"
+ },
+ "ashby:inovalon:c7fc44a1-614d-45b7-ad09-20551e7661dc": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Inovalon",
+  "title": "Senior Software Development Engineer L4",
+  "url": "https://jobs.ashbyhq.com/Inovalon/c7fc44a1-614d-45b7-ad09-20551e7661dc",
+  "source": "ashby:inovalon"
+ },
+ "ashby:inovalon:0c37e25d-6fd3-42c1-96e7-91d9521fd2d2": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Inovalon",
+  "title": "Staff Software Engineer L6",
+  "url": "https://jobs.ashbyhq.com/Inovalon/0c37e25d-6fd3-42c1-96e7-91d9521fd2d2",
+  "source": "ashby:inovalon"
+ },
+ "greenhouse:pubmatic:5146913008": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "PubMatic",
+  "title": "Senior/Software Engineer - Data Analytics ",
+  "url": "https://pubmatic.com/job/?gh_jid=5146913008",
+  "source": "greenhouse:pubmatic"
+ },
+ "ashby:build-ai:6c6e4334-8219-49cc-926e-a5289cf95432": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Build AI",
+  "title": "Software Engineer, India",
+  "url": "https://jobs.ashbyhq.com/build-ai/6c6e4334-8219-49cc-926e-a5289cf95432",
+  "source": "ashby:build-ai"
+ },
+ "ashby:headout:f445d172-27b1-420c-b4a9-d0517bca0f8b": {
+  "firstSeen": "2026-12-16",
+  "lastSeen": "2026-12-16T18:20:31.533Z",
+  "company": "Headout",
+  "title": "Staff Engineer, Backend",
+  "url": "https://jobs.ashbyhq.com/headout/f445d172-27b1-420c-b4a9-d0517bca0f8b",
+  "source": "ashby:headout"
  }
 }
