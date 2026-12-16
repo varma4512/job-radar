@@ -16,6 +16,7 @@ normal internet access, so the same feeds load fresh and complete, for free.
 
 - ATS feeds (documented public APIs, no login): Greenhouse, Lever, Ashby,
   Workable, Recruitee, SmartRecruiters, Keka. List in `companies.json`.
+- Companies found in the Iris remote-jobs sheet (see below).
 - Remote boards: Remotive, RemoteOK, We Work Remotely (RSS), Himalayas.
 
 ## What it writes (committed back to the repo every run)
@@ -36,6 +37,31 @@ Bhavin's files are also still written to the old `out/*.json` paths
 
 `where` is one of `remote-india`, `ahmedabad`, `remote-global`,
 `remote-unclear` or `india-office` (relocation).
+
+## Company discovery from the Iris sheet
+
+`companies.json` → `discover` points at the India tab of the public Iris
+"Remote jobs" Google Sheet (updated daily). Each run:
+
+1. Reads the tab as CSV and keeps companies with at least one mid-level or
+   higher engineering role (backend, full stack, software engineer, AI
+   engineer, …). Names in `discover.exclude` (staffing firms, duplicates) and
+   companies already in `companies` are skipped.
+2. Tries each new name on Greenhouse, Ashby, Lever and Workable (Iris lists
+   most companies by their job-board name, e.g. `tilthq`, `firstwork`). The
+   first board with jobs is remembered in `state/discovery.json`; names with
+   no board are tried again after `recheckDays`. At most `maxProbesPerRun`
+   new names are tried per run.
+3. Reads every board found like a normal company (tier `I`). Jobs from them
+   carry `"via": "iris"` in `new.json` / `matching.json`.
+
+`out/discovery.json` lists the boards found (`resolved`), the companies with
+no public board (`unresolved`, for the Claude scan to check by hand) and
+whether the sheet loaded (`ok`, `error`). If the sheet stops loading, the
+boards found before are still read.
+
+Iris's own job links and its "remote" label are never used: every job and
+link comes from the company's own board.
 
 ## Set up (about 5 minutes)
 

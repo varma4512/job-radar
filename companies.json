@@ -1,5 +1,5 @@
 {
-  "_note": "One entry per board. ats: greenhouse | lever | ashby | workable | recruitee | smartrecruiters | keka | workday (slug tenant/wdN/site). tier: A = remote-India / Ahmedabad target, B = India product company (relocation), W = already on the tracker's watch list. A wrong slug shows up as an error in out/health.json; fix or remove it. allowEmpty: true = a board with 0 jobs is expected (no warning). notCovered: companies with no public feed, left to the Claude scan.",
+  "_note": "One entry per board. ats: greenhouse | lever | ashby | workable | recruitee | smartrecruiters | keka | workday (slug tenant/wdN/site). tier: A = remote-India / Ahmedabad target, B = India product company (relocation), W = already on the tracker's watch list, I = found through the Iris sheet (see discover). A wrong slug shows up as an error in out/health.json; fix or remove it. allowEmpty: true = a board with 0 jobs is expected (no warning). notCovered: companies with no public feed, left to the Claude scan.",
   "companies": [
     {
       "name": "Wingify (VWO)",
@@ -393,6 +393,69 @@
       "slug": "pulse-labs",
       "tier": "W",
       "why": "Watch list"
+    },
+    {
+      "name": "FirstWork",
+      "ats": "ashby",
+      "slug": "firstwork",
+      "tier": "A",
+      "why": "Applied AI, Senior Backend Engineer remote India (added 16 Dec 2026 from Iris sheet)"
+    },
+    {
+      "name": "Kantiv",
+      "ats": "ashby",
+      "slug": "kantiv",
+      "tier": "A",
+      "why": "Remote-India AI chat/agent roles, LangGraph (Iris sheet)"
+    },
+    {
+      "name": "Diagrid",
+      "ats": "ashby",
+      "slug": "diagrid",
+      "tier": "A",
+      "why": "Remote Bangalore, Node.js/TypeScript full stack (Iris sheet)"
+    },
+    {
+      "name": "YipitData",
+      "ats": "greenhouse",
+      "slug": "yipitdata",
+      "tier": "A",
+      "why": "India Remote backend and AI roles, Node.js (Iris sheet)"
+    },
+    {
+      "name": "CodeRabbit",
+      "ats": "ashby",
+      "slug": "coderabbit",
+      "tier": "B",
+      "why": "AI code review (close to Synx), Node/TS backend, Bengaluru hybrid (Iris sheet)"
+    },
+    {
+      "name": "Headout",
+      "ats": "ashby",
+      "slug": "headout",
+      "tier": "B",
+      "why": "India product company, Bengaluru (Iris sheet)"
+    },
+    {
+      "name": "Tilt",
+      "ats": "ashby",
+      "slug": "tilthq",
+      "tier": "B",
+      "why": "Senior Backend APAC, Bengaluru hybrid (Iris sheet)"
+    },
+    {
+      "name": "Nightfall AI",
+      "ats": "ashby",
+      "slug": "nightfall-ai",
+      "tier": "B",
+      "why": "AI security, Bengaluru (Iris sheet); backend is Python/Go today"
+    },
+    {
+      "name": "Socure",
+      "ats": "ashby",
+      "slug": "socure",
+      "tier": "B",
+      "why": "Identity/fintech with India roles (Iris sheet)"
     }
   ],
   "boards": [
@@ -424,5 +487,55 @@
       "name": "Deel",
       "why": "Removed 10 Dec 2026: Deel now lists jobs only on deel.com/careers (its Ashby board is empty, no public feed). The Claude scan checks Deel through Companies to watch."
     }
-  ]
+  ],
+  "discover": {
+    "_note": "Companies found in the Iris remote-jobs sheet (India tab) that are not listed above. Each name is tried on Greenhouse, Ashby, Lever and Workable; boards found are read like the companies above (tier I). Results: out/discovery.json; memory: state/discovery.json. Iris links and its 'remote' label are never used. Add a name to exclude to stop reading it.",
+    "name": "Iris remote jobs sheet (India tab)",
+    "sheetId": "1WqwUIrg9ES2_RN5vu9bIfnCojSbn-lhIzt7S7Lxdbqg",
+    "gid": 1920875807,
+    "tier": "I",
+    "domains": [
+      "Software engineering",
+      "Data & AI",
+      "Cloud, DevOps & security"
+    ],
+    "levels": [
+      "Mid level",
+      "Senior",
+      "Lead",
+      "Principal",
+      "Not specified"
+    ],
+    "roleWords": [
+      "backend",
+      "back-end",
+      "full.?stack",
+      "software engineer",
+      "software developer",
+      "\\bsde\\b",
+      "platform engineer",
+      "ai engineer",
+      "applied ai",
+      "node",
+      "typescript",
+      "javascript",
+      "developer",
+      "forward deployed"
+    ],
+    "exclude": [
+      "avrecruit",
+      "Hire Hangar",
+      "karmicksolutionspvtltd",
+      "Solvd",
+      "TELUS Digital",
+      "ApexIT",
+      "particle41llc",
+      "Aries Agro Limited",
+      "newsweek",
+      "yipitdatajobs",
+      "Study.com C"
+    ],
+    "recheckDays": 14,
+    "maxProbesPerRun": 60
+  }
 }

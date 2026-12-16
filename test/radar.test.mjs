@@ -7,7 +7,7 @@ import { execFileSync } from 'node:child_process';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { classifyLocation, titleFits, stackSignal, htmlToText, fixtureName, evaluate, yearsAsked, residencyLimited, titleNamesForeignPlace, _internal } from '../radar.mjs';
+import { classifyLocation, titleFits, stackSignal, htmlToText, fixtureName, evaluate, yearsAsked, residencyLimited, titleNamesForeignPlace, parseCsv, irisCompanies, slugGuesses, _internal } from '../radar.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const profile = JSON.parse(await readFile(path.join(ROOT, 'profiles/bhavin.json'), 'utf8'));
@@ -259,4 +259,98 @@ test('companies.json: Deel left to the scan, Rocket.Chat allowed to be empty', a
   assert.ok(!c.companies.some((x) => x.name === 'Deel'));
   assert.ok(c.notCovered.some((x) => x.name === 'Deel'));
   assert.equal(c.companies.find((x) => x.name === 'Rocket.Chat').allowEmpty, true);
+});
+
+test('Ashby: Hybrid office roles flagged isRemote are not remote', async () => {
+  const fx = await mkdtemp(path.join(os.tmpdir(), 'radar-ab-'));
+  process.env.RADAR_FIXTURES = fx;
+  await writeFile(path.join(fx, fixtureName('https://api.ashbyhq.com/posting-api/job-board/cr?includeCompensation=true')), JSON.stringify({ jobs: [
+    { id: 'h', title: 'Senior Software Engineer - Backend', location: 'Bengaluru', isRemote: true, workplaceType: 'Hybrid', isListed: true },
+    { id: 'r', title: 'Senior Software Engineer', location: 'Remote Bangalore', isRemote: true, workplaceType: 'Remote', isListed: true },
+    { id: 'o', title: 'Backend Engineer', location: 'India', isRemote: true, isListed: true },
+  ] }));
+  const jobs = await _internal.adapters.ashby({ slug: 'cr' });
+  delete process.env.RADAR_FIXTURES;
+  assert.deepEqual(jobs.map((j) => j.remote), [false, true, true]);
+  assert.equal(classifyLocation(jobs[0].location, jobs[0].remote, profile), 'india-office');
+});
+
+// A few real rows from the Iris India tab (16 Dec 2026), in Google's CSV export layout.
+const IRIS_CSV = [
+  '"Want Iris to apply to these for you? Swipe right, Iris applies.",,,,,,',
+  'Remote jobs · India,,,,,,',
+  'Company,Role,Country,Domain,Experience,Apply,Added',
+  'Software engineering  ·  317 roles,,,,,,',
+  'interview-kickstart,Intern - Software Development Engineer (Backend),India,Software engineering,Internship,Apply →,30 Nov 2026',
+  'tilthq,"Senior Backend Engineer, APAC",India,Software engineering,Senior,Apply →,15 Dec 2026',
+  'Twilio,Personalized Support Engineer 2,India,Software engineering,Mid level,Apply →,1 Dec 2026',
+  'Twilio,Software Engineer 2,India,Software engineering,Mid level,Apply →,1 Dec 2026',
+  'Hinge Health,Senior Software Engineer-Backend,India,Software engineering,Senior,Apply →,9 Nov 2026',
+  'avrecruit,Senior Node.js Developer,India,Software engineering,Senior,Apply →,9 Nov 2026',
+  'sentient,Senior Backend Engineer,India,Software engineering,Senior,Apply →,15 Nov 2026',
+  '‎ConnectWise,"Senior Software Engineer (C++, MacOS)",India,Software engineering,Senior,Apply →,16 Nov 2026',
+  'Sales & marketing  ·  91 roles,,,,,,',
+  'Acme Sales,Account Executive,India,Sales & marketing,Senior,Apply →,1 Dec 2026',
+].join('\r\n');
+
+test('Iris sheet: CSV parsing, company pick and slug guesses', async () => {
+  const c = JSON.parse(await readFile(path.join(ROOT, 'companies.json'), 'utf8'));
+  const rows = parseCsv(IRIS_CSV);
+  assert.deepEqual(rows[5].slice(0, 2), ['tilthq', 'Senior Backend Engineer, APAC']);
+  const picked = irisCompanies(rows, c.discover);
+  assert.deepEqual([...picked.keys()], ['tilthq', 'Twilio', 'Hinge Health', 'sentient', 'ConnectWise']);
+  assert.deepEqual(picked.get('Twilio'), ['Software Engineer 2'], 'support role is not counted');
+  assert.deepEqual(slugGuesses('Hinge Health'), ['hingehealth', 'hinge-health']);
+  assert.deepEqual(slugGuesses('Netspend-Careers-Page'), ['netspend']);
+  assert.deepEqual(slugGuesses('SupplyHouse.com'), ['supplyhouse']);
+});
+
+test('Iris discovery end to end: board found, skipped, unresolved, remembered', async () => {
+  const dir = await mkdtemp(path.join(os.tmpdir(), 'radar-iris-'));
+  const fx = path.join(dir, 'fx');
+  await mkdir(fx);
+  await mkdir(path.join(dir, 'profiles'));
+  await copyFile(path.join(ROOT, 'radar.mjs'), path.join(dir, 'radar.mjs'));
+  for (const f of ['bhavin.json', 'kirtan.json']) await copyFile(path.join(ROOT, 'profiles', f), path.join(dir, 'profiles', f));
+  const real = JSON.parse(await readFile(path.join(ROOT, 'companies.json'), 'utf8'));
+  await writeFile(path.join(dir, 'companies.json'), JSON.stringify({
+    companies: [{ name: 'Twilio', ats: 'greenhouse', slug: 'twilio', tier: 'A' }],
+    boards: [],
+    discover: { ...real.discover, sheetId: 'SHEET', gid: 1 },
+  }));
+  const put = (url, body) => writeFile(path.join(fx, fixtureName(url)), typeof body === 'string' ? body : JSON.stringify(body));
+  await put('https://docs.google.com/spreadsheets/d/SHEET/export?format=csv&gid=1', IRIS_CSV);
+  await put('https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true', { jobs: [] });
+  // tilthq is on Ashby; Hinge Health on Greenhouse under its hyphenated name; sentient nowhere.
+  await put('https://api.ashbyhq.com/posting-api/job-board/tilthq?includeCompensation=true', { jobs: [
+    { id: 't1', title: 'Senior Backend Engineer, APAC', location: 'Remote - India', workplaceType: 'Remote', isListed: true, jobUrl: 'https://ab/t1', descriptionPlain: 'Node.js and TypeScript, 6+ years of experience' },
+  ] });
+  await put('https://boards-api.greenhouse.io/v1/boards/hinge-health/jobs?content=true', { jobs: [
+    { id: 5, title: 'Senior Software Engineer-Backend', location: { name: 'Bangalore, India' }, absolute_url: 'https://gh/5', content: 'Node.js, 5+ years of experience' },
+  ] });
+  const run = () => execFileSync('node', ['radar.mjs'], { cwd: dir, env: { ...process.env, RADAR_FIXTURES: fx } }).toString();
+  run();
+  const rep = JSON.parse(await readFile(path.join(dir, 'out/discovery.json'), 'utf8'));
+  assert.equal(rep.ok, true);
+  assert.equal(rep.alreadyCovered, 1, 'Twilio is already in companies.json');
+  assert.deepEqual(rep.resolved.map((r) => `${r.name}:${r.ats}:${r.slug}`).sort(), ['Hinge Health:greenhouse:hinge-health', 'tilthq:ashby:tilthq']);
+  assert.deepEqual(rep.unresolved.map((r) => r.name).sort(), ['ConnectWise', 'sentient']);
+  assert.ok(!JSON.stringify(rep).includes('avrecruit'), 'excluded staffing firm is never probed');
+  const news = JSON.parse(await readFile(path.join(dir, 'out/bhavin/new.json'), 'utf8'));
+  const tilt = news.jobs.find((j) => j.company === 'tilthq');
+  assert.equal(tilt.where, 'remote-india');
+  assert.equal(tilt.via, 'iris');
+  assert.equal(tilt.url, 'https://ab/t1', 'link is the company board, never Iris');
+  assert.equal(news.jobs.find((j) => j.company === 'Hinge Health').where, 'india-office');
+
+  // Second run: the sheet fails to load. Known boards are still read, nothing is probed again.
+  await put('https://docs.google.com/spreadsheets/d/SHEET/export?format=csv&gid=1', '<html>Sign in</html>');
+  await put('https://boards-api.greenhouse.io/v1/boards/hinge-health/jobs?content=true', { jobs: [] });
+  run();
+  const rep2 = JSON.parse(await readFile(path.join(dir, 'out/discovery.json'), 'utf8'));
+  assert.equal(rep2.ok, false);
+  assert.match(rep2.error, /no "Company,Role" header/);
+  assert.equal(rep2.resolved.length, 2, 'boards found before are still read');
+  const closed = JSON.parse(await readFile(path.join(dir, 'out/bhavin/closed.json'), 'utf8'));
+  assert.deepEqual(closed.jobs.map((j) => j.title), ['Senior Software Engineer-Backend'], 'closed detection works for Iris boards');
 });

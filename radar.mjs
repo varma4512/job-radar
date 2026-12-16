@@ -225,7 +225,9 @@ const adapters = {
       id: j.id,
       title: j.title,
       location: [j.location, ...(j.secondaryLocations || []).map((s) => s.location), j.address?.postalAddress?.addressCountry].filter(Boolean).join('; '),
-      remote: j.isRemote === true || j.workplaceType === 'Remote',
+      // Ashby sets isRemote=true on many Hybrid office roles (seen 16 Dec 2026: CodeRabbit,
+      // Headout, Nightfall Bengaluru), so trust workplaceType when the board gives one.
+      remote: j.workplaceType ? j.workplaceType === 'Remote' : j.isRemote === true,
       url: j.jobUrl,
       postedAt: toMs(j.publishedAt),
       text: [j.descriptionPlain, j.compensation?.compensationTierSummary].filter(Boolean).join('\n'),
@@ -367,6 +369,146 @@ const boards = {
   },
 };
 
+// ---------- discovery: companies from the Iris remote-jobs sheet ----------
+// The Iris sheet (public Google Sheet, updated daily) lists remote roles by country. Its
+// company names are mostly the companies' own job-board names (tilthq, firstwork, kantiv),
+// so each name is tried on Greenhouse, Ashby, Lever and Workable and, when one has jobs,
+// that board is read like any company in companies.json. Iris's own links and "remote"
+// label are never used: jobs come only from the company's board.
+export const normName = (s = '') => String(s).toLowerCase().replace(/[^a-z0-9]/g, '');
+
+export function parseCsv(text = '') {
+  const rows = [];
+  let row = [], cell = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (q) {
+      if (ch === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+      else if (ch === '"') q = false;
+      else cell += ch;
+    } else if (ch === '"') q = true;
+    else if (ch === ',') { row.push(cell); cell = ''; }
+    else if (ch === '\n' || ch === '\r') {
+      if (ch === '\r' && text[i + 1] === '\n') i++;
+      row.push(cell); rows.push(row); row = []; cell = '';
+    } else cell += ch;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows;
+}
+
+// Companies in an Iris tab with at least one role in the wanted domains and levels.
+// Columns: Company | Role | Country | Domain | Experience | Apply | Added.
+export function irisCompanies(rows, d) {
+  const domains = new Set(d.domains), levels = new Set(d.levels);
+  const role = new RegExp(d.roleWords.join('|'), 'i');
+  const skip = new RegExp(`^(${d.exclude.map(normName).join('|')})$`);
+  const out = new Map();
+  for (const r of rows) {
+    const [company, title, , domain, level] = r.map((c) => (c || '').replace(/[‎‏]/g, '').trim());
+    if (!company || !title || company === 'Company' || !domains.has(domain) || !levels.has(level) || !role.test(title)) continue;
+    if (d.exclude.length && skip.test(normName(company))) continue;
+    if (!out.has(company)) out.set(company, []);
+    out.get(company).push(title);
+  }
+  return out;
+}
+
+// Board names worth trying for one Iris company name: "Hinge Health" -> hingehealth, hinge-health.
+export function slugGuesses(name = '') {
+  const base = name.replace(/[‎‏]/g, '').trim().toLowerCase()
+    .replace(/\.(com|io|ai|co|in)$/, '').replace(/[-\s]*(careers?(-page)?|jobs)$/, '').trim();
+  return [...new Set([base.replace(/[^a-z0-9-]+/g, ''), base.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), normName(base)].filter(Boolean))];
+}
+
+const PROBE_ORDER = ['greenhouse', 'ashby', 'lever', 'workable'];
+// First board (in PROBE_ORDER, over each slug guess) that answers with at least one job.
+// null = no board found; throws only if every probe failed for a reason other than "not found".
+export async function detectBoard(name) {
+  let realError = null, anyAnswer = false;
+  for (const slug of slugGuesses(name)) {
+    for (const ats of PROBE_ORDER) {
+      try {
+        const jobs = await adapters[ats]({ slug });
+        anyAnswer = true;
+        if (jobs.length) return { ats, slug };
+      } catch (e) {
+        if (e.status === 404 || e.status === 410 || e.status === 400) anyAnswer = true;
+        else realError = e;
+      }
+    }
+  }
+  if (!anyAnswer && realError) throw realError;
+  return null;
+}
+
+// Returns ATS sources for Iris companies not already in companies.json, and a report.
+// state/discovery.json remembers what each name resolved to, so a name is probed once
+// (names with no board are tried again after recheckDays). If the sheet does not load,
+// the companies found before are still read.
+export async function discover(cfg, root = ROOT, now = Date.now()) {
+  const d = cfg.discover;
+  if (!d) return { sources: [], report: null };
+  const statePath = path.join(root, 'state', 'discovery.json');
+  const cache = await readJson(statePath, {});
+  const known = new Set();
+  for (const c of cfg.companies) { known.add(normName(c.name)); known.add(normName(String(c.slug).split('/')[0])); }
+  for (const c of cfg.notCovered || []) known.add(normName(c.name));
+  const covered = (n) => { const k = normName(n); return known.has(k) || [...known].some((x) => x.length > 4 && k.length > 4 && (x.includes(k) || k.includes(x))); };
+
+  const report = { generatedAt: new Date(now).toISOString(), sheet: d.name, ok: false, picked: 0, alreadyCovered: 0, resolved: [], unresolved: [], failedProbes: [] };
+  let picked = new Map();
+  try {
+    const csv = await http(`https://docs.google.com/spreadsheets/d/${d.sheetId}/export?format=csv&gid=${d.gid}`, { json: false });
+    if (!/Company,Role/.test(csv)) throw new Error('sheet loaded but has no "Company,Role" header (not public, or layout changed)');
+    picked = irisCompanies(parseCsv(csv), d);
+    report.ok = true;
+  } catch (e) {
+    report.error = String(e.message || e).slice(0, 200);
+  }
+  const today = new Date(now).toISOString().slice(0, 10);
+  const todo = [];
+  for (const [name, roles] of picked) {
+    if (covered(name)) { report.alreadyCovered++; continue; }
+    report.picked++;
+    const c = cache[name] || (cache[name] = { firstSeen: today });
+    c.lastInSheet = today;
+    c.roles = roles.slice(0, 3);
+    const stale = !c.checked || (!c.ats && now - Date.parse(c.checked) > (d.recheckDays || 14) * DAY);
+    if (stale) todo.push(name);
+  }
+  // Cap new probes per run so one run stays quick; the rest follow on later runs.
+  const batch = todo.slice(0, d.maxProbesPerRun || 60);
+  await pool(batch, 6, async (name) => {
+    try {
+      const hit = await detectBoard(name);
+      Object.assign(cache[name], hit ? { ats: hit.ats, slug: hit.slug } : { ats: null, slug: null }, { checked: today });
+    } catch (e) {
+      report.failedProbes.push(`${name}: ${String(e.message || e).slice(0, 80)}`);
+    }
+  });
+  report.waitingForProbe = todo.length - batch.length;
+
+  const sources = [];
+  for (const [name, c] of Object.entries(cache)) {
+    if (covered(name)) continue;
+    // Keep reading a company for 30 days after it leaves the sheet (or longer while the sheet fails).
+    const inSheet = report.ok ? now - Date.parse(c.lastInSheet || c.firstSeen) <= 30 * DAY : true;
+    if (c.ats && inSheet) {
+      sources.push({ name, ats: c.ats, slug: c.slug, tier: d.tier || 'I', via: 'iris', allowEmpty: true, kind: 'ats' });
+      report.resolved.push({ name, ats: c.ats, slug: c.slug, board: boardUrl(c.ats, c.slug) });
+    } else if (c.checked && !c.ats && inSheet) report.unresolved.push({ name, roles: c.roles || [] });
+  }
+  return { sources, report, cache, statePath };
+}
+
+export const boardUrl = (ats, slug) => ({
+  greenhouse: `https://job-boards.greenhouse.io/${slug}`,
+  ashby: `https://jobs.ashbyhq.com/${slug}`,
+  lever: `https://jobs.lever.co/${slug}`,
+  workable: `https://apply.workable.com/${slug}/`,
+}[ats] || slug);
+
 // ---------- pipeline ----------
 async function pool(items, n, fn) {
   const results = new Array(items.length);
@@ -398,7 +540,7 @@ export function evaluate(job, source, profile = P, now = Date.now()) {
     if (where === 'remote-unclear') return null;
     if (job.postedAt && now - job.postedAt > profile.boardMaxAgeDays * DAY) return null;
   }
-  let score = { A: 30, W: 20, B: 10 }[source.tier] ?? 15;
+  let score = { A: 30, W: 20, I: 15, B: 10 }[source.tier] ?? 15;
   score += { 'remote-india': 40, ahmedabad: 35, 'remote-global': 30, 'remote-unclear': 15, 'india-office': 5 }[where];
   score += Math.min(sig.mine.length, 3) * 8;
   if (sig.other.length && !sig.mine.length) score -= 15;
@@ -411,6 +553,7 @@ export function evaluate(job, source, profile = P, now = Date.now()) {
     url: job.url,
     postedAt: job.postedAt ? new Date(job.postedAt).toISOString().slice(0, 10) : null,
     source: sourceId(source),
+    ...(source.via ? { via: source.via } : {}),
     tier: source.tier || 'board',
     stack: sig.mine,
     otherStack: sig.other,
@@ -551,8 +694,10 @@ async function main() {
   const profiles = await loadProfiles();
   P = profiles[0];
   const cfg = JSON.parse(await readFile(path.join(ROOT, 'companies.json'), 'utf8'));
+  const disc = ONLY ? { sources: [] } : await discover(cfg);
   const sources = [
     ...cfg.companies.map((c) => ({ ...c, kind: 'ats' })),
+    ...disc.sources,
     ...cfg.boards.map((b) => ({ ...b, kind: 'board' })),
   ].filter((s) => !ONLY || s.name.toLowerCase().includes(ONLY) || (s.slug || '').toLowerCase() === ONLY);
 
@@ -573,8 +718,19 @@ async function main() {
     P = p;
     metas.push(await runProfile(p, fetched, now, !DRY));
   }
+  if (disc.report) {
+    const r = disc.report;
+    console.log(`Iris discovery: sheet ${r.ok ? 'ok' : `FAILED (${r.error})`}, ${r.picked} new companies, ${r.resolved.length} with a board, ${r.unresolved.length} without, ${r.waitingForProbe} waiting`);
+    if (!DRY) {
+      await mkdir(path.join(ROOT, 'out'), { recursive: true });
+      await writeFile(path.join(ROOT, 'out', 'discovery.json'), JSON.stringify(r, null, 1) + '\n');
+      await mkdir(path.dirname(disc.statePath), { recursive: true });
+      await writeFile(disc.statePath, JSON.stringify(disc.cache, null, 1) + '\n');
+    }
+  }
   const commitMsg = metas.map((m) => `${m.profile}: ${m.newCount} new, ${m.matchingNow} matching`).join('; ')
-    + `; ${metas[0].failedSources} failing, ${metas[0].emptySources} empty`;
+    + `; ${metas[0].failedSources} failing, ${metas[0].emptySources} empty`
+    + (disc.report ? `; iris: ${disc.report.resolved.length} boards${disc.report.ok ? '' : ' (sheet failed)'}` : '');
   if (!DRY) await writeFile(path.join(ROOT, 'out', 'commit-message.txt'), `radar: ${commitMsg}\n`);
 }
 
