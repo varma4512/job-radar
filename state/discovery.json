@@ -644,70 +644,100 @@
    "Applied AI Researcher (India)",
    "Senior Applied AI Researcher (India)",
    "Principal Applied AI Researcher - Domain- Specific Models (India)"
-  ]
+  ],
+  "ats": "ashby",
+  "slug": "articul8",
+  "checked": "2026-12-16"
  },
  "paxos": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Data Platform Engineer"
-  ]
+  ],
+  "ats": "ashby",
+  "slug": "paxos",
+  "checked": "2026-12-16"
  },
  "prathaminternational": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "AI Engineer - ASR: PraDigi, a Pratham Initiative"
-  ]
+  ],
+  "ats": "greenhouse",
+  "slug": "prathaminternational",
+  "checked": "2026-12-16"
  },
  "Outmarket AI": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Front End AI Engineer"
-  ]
+  ],
+  "ats": null,
+  "slug": null,
+  "checked": "2026-12-16"
  },
  "anyone-ai": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Full-Stack Developer - AI Trainer (India)"
-  ]
+  ],
+  "ats": "ashby",
+  "slug": "anyone-ai",
+  "checked": "2026-12-16"
  },
  "kaigentic": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Senior Software Engineer, AI Research"
-  ]
+  ],
+  "ats": "ashby",
+  "slug": "kaigentic",
+  "checked": "2026-12-16"
  },
  "MariaDB plc": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Senior Analytics AI Platform Engineer"
-  ]
+  ],
+  "ats": "greenhouse",
+  "slug": "mariadbplc",
+  "checked": "2026-12-16"
  },
  "StarTree": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Software Engineer, Data Platform"
-  ]
+  ],
+  "ats": "greenhouse",
+  "slug": "startree",
+  "checked": "2026-12-16"
  },
  "Netomi": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Senior Technical PM, Applied AI"
-  ]
+  ],
+  "ats": "lever",
+  "slug": "netomi",
+  "checked": "2026-12-16"
  },
  "Ensono": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Manager, AI Ops & Platform Engineering"
-  ]
+  ],
+  "ats": "greenhouse",
+  "slug": "ensono",
+  "checked": "2026-12-16"
  },
  "OpenAI": {
   "firstSeen": "2026-12-16",
@@ -715,7 +745,10 @@
   "roles": [
    "Manager, Applied AI Architect (India)",
    "Applied AI Architect"
-  ]
+  ],
+  "ats": "ashby",
+  "slug": "openai",
+  "checked": "2026-12-16"
  },
  "G-P": {
   "firstSeen": "2026-12-16",
@@ -723,14 +756,20 @@
   "roles": [
    "Principal Software Engineer - AI Platform",
    "Staff AI Engineer"
-  ]
+  ],
+  "ats": null,
+  "slug": null,
+  "checked": "2026-12-16"
  },
  "Cerebras": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Full Stack Machine Learning Engineer"
-  ]
+  ],
+  "ats": "ashby",
+  "slug": "cerebras",
+  "checked": "2026-12-16"
  },
  "neuralconcept": {
   "firstSeen": "2026-12-16",
@@ -738,41 +777,59 @@
   "roles": [
    "Platform Engineer - Release and Distribution",
    "Platform Engineer - Security & Reliability"
-  ]
+  ],
+  "ats": "ashby",
+  "slug": "neuralconcept",
+  "checked": "2026-12-16"
  },
  "Vinci Games": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Backend Infrastructure Engineer (India)"
-  ]
+  ],
+  "ats": null,
+  "slug": null,
+  "checked": "2026-12-16"
  },
  "oaknorth": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Software Engineer (Application Security)"
-  ]
+  ],
+  "ats": "ashby",
+  "slug": "oaknorth",
+  "checked": "2026-12-16"
  },
  "Allica Bank": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Senior Platform Engineer"
-  ]
+  ],
+  "ats": "ashby",
+  "slug": "allica-bank",
+  "checked": "2026-12-16"
  },
  "Sezzle": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Senior Software Engineer, Security Platform"
-  ]
+  ],
+  "ats": "greenhouse",
+  "slug": "sezzle",
+  "checked": "2026-12-16"
  },
  "TechGrove by Banyan Software": {
   "firstSeen": "2026-12-16",
   "lastInSheet": "2026-12-16",
   "roles": [
    "Principal DevOps Platform Engineer - AWS"
-  ]
+  ],
+  "ats": "greenhouse",
+  "slug": "techgrovebybanyansoftware",
+  "checked": "2026-12-16"
  }
 }

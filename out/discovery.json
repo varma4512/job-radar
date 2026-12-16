@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T18:20:15.132Z",
+ "generatedAt": "2026-12-16T18:24:02.043Z",
  "sheet": "Iris remote jobs sheet (India tab)",
  "ok": true,
  "picked": 79,
@@ -304,6 +304,102 @@
    "ats": "ashby",
    "slug": "build-ai",
    "board": "https://jobs.ashbyhq.com/build-ai"
+  },
+  {
+   "name": "articul8",
+   "ats": "ashby",
+   "slug": "articul8",
+   "board": "https://jobs.ashbyhq.com/articul8"
+  },
+  {
+   "name": "paxos",
+   "ats": "ashby",
+   "slug": "paxos",
+   "board": "https://jobs.ashbyhq.com/paxos"
+  },
+  {
+   "name": "prathaminternational",
+   "ats": "greenhouse",
+   "slug": "prathaminternational",
+   "board": "https://job-boards.greenhouse.io/prathaminternational"
+  },
+  {
+   "name": "anyone-ai",
+   "ats": "ashby",
+   "slug": "anyone-ai",
+   "board": "https://jobs.ashbyhq.com/anyone-ai"
+  },
+  {
+   "name": "kaigentic",
+   "ats": "ashby",
+   "slug": "kaigentic",
+   "board": "https://jobs.ashbyhq.com/kaigentic"
+  },
+  {
+   "name": "MariaDB plc",
+   "ats": "greenhouse",
+   "slug": "mariadbplc",
+   "board": "https://job-boards.greenhouse.io/mariadbplc"
+  },
+  {
+   "name": "StarTree",
+   "ats": "greenhouse",
+   "slug": "startree",
+   "board": "https://job-boards.greenhouse.io/startree"
+  },
+  {
+   "name": "Netomi",
+   "ats": "lever",
+   "slug": "netomi",
+   "board": "https://jobs.lever.co/netomi"
+  },
+  {
+   "name": "Ensono",
+   "ats": "greenhouse",
+   "slug": "ensono",
+   "board": "https://job-boards.greenhouse.io/ensono"
+  },
+  {
+   "name": "OpenAI",
+   "ats": "ashby",
+   "slug": "openai",
+   "board": "https://jobs.ashbyhq.com/openai"
+  },
+  {
+   "name": "Cerebras",
+   "ats": "ashby",
+   "slug": "cerebras",
+   "board": "https://jobs.ashbyhq.com/cerebras"
+  },
+  {
+   "name": "neuralconcept",
+   "ats": "ashby",
+   "slug": "neuralconcept",
+   "board": "https://jobs.ashbyhq.com/neuralconcept"
+  },
+  {
+   "name": "oaknorth",
+   "ats": "ashby",
+   "slug": "oaknorth",
+   "board": "https://jobs.ashbyhq.com/oaknorth"
+  },
+  {
+   "name": "Allica Bank",
+   "ats": "ashby",
+   "slug": "allica-bank",
+   "board": "https://jobs.ashbyhq.com/allica-bank"
+  },
+  {
+   "name": "Sezzle",
+   "ats": "greenhouse",
+   "slug": "sezzle",
+   "board": "https://job-boards.greenhouse.io/sezzle"
+  },
+  {
+   "name": "TechGrove by Banyan Software",
+   "ats": "greenhouse",
+   "slug": "techgrovebybanyansoftware",
+   "board": "https://job-boards.greenhouse.io/techgrovebybanyansoftware"
   }
  ],
  "unresolved": [
@@ -373,8 +469,27 @@
    "roles": [
     "Software Engineer (Product)"
    ]
+  },
+  {
+   "name": "Outmarket AI",
+   "roles": [
+    "Front End AI Engineer"
+   ]
+  },
+  {
+   "name": "G-P",
+   "roles": [
+    "Principal Software Engineer - AI Platform",
+    "Staff AI Engineer"
+   ]
+  },
+  {
+   "name": "Vinci Games",
+   "roles": [
+    "Backend Infrastructure Engineer (India)"
+   ]
   }
  ],
  "failedProbes": [],
- "waitingForProbe": 19
+ "waitingForProbe": 0
 }

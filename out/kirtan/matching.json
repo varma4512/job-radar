@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-16T18:20:31.533Z",
+ "generatedAt": "2026-12-16T18:24:11.915Z",
  "baseline": false,
- "sources": 120,
+ "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 93,
- "newCount": 35,
- "closedCount": 3,
+ "matchingNow": 101,
+ "newCount": 8,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -470,6 +470,55 @@
    "score": 79
   },
   {
+   "key": "ashby:anyone-ai:e825df23-e721-465b-87d7-04a569f7269e",
+   "company": "anyone-ai",
+   "title": "Full-Stack Developer - AI Trainer (India)",
+   "location": "India; India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/anyone-ai/e825df23-e721-465b-87d7-04a569f7269e",
+   "postedAt": "2026-06-11",
+   "source": "ashby:anyone-ai",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "full-stack",
+    "javascript",
+    "typescript"
+   ],
+   "otherStack": [
+    "python",
+    "java",
+    "c#",
+    "go"
+   ],
+   "years": "3–7 years",
+   "snippet": "Anyone AI is recruiting skilled Full-Stack Developers (Python, Javascript/TypeScript) to work on a project with a leading AI Lab. - 3–7 years of professional software engineering experience - Strong proficiency in Python and JavaScript/TypeScript; working knowledge of Java, C#, or Go - Backend or full‑stack development experience in production systems - Experience with testing frameworks (e.g., pytest, Jest, JUnit, xUnit, Go testing) - Experience with code reviews, refactoring, and production migrations Work Type: Remote Contributors will design and evaluate realistic software engineering task",
+   "score": 79
+  },
+  {
+   "key": "ashby:openai:bf036b23-cd23-46d0-a02f-4b1483f4698a",
+   "company": "OpenAI",
+   "title": "Applied AI Engineer",
+   "location": "Delhi, India; Mumbai, India; Bangalore - Remote; India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a",
+   "postedAt": "2026-12-03",
+   "source": "ashby:openai",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "openai",
+    "javascript",
+    "typescript"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "Enterprise deployments are defined by complexity rather than any one industry: existing architectures, diverse data environments, security and governance requirements, multiple stakeholder groups, and organization-wide change. As an Applied AI Engineer you will partner directly with leading organizations to design, build, and deploy AI systems that deliver measurable business outcomes. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees - Design, build, and deploy AI systems that solve important customer problems and produce measurable b",
+   "score": 79
+  },
+  {
    "key": "recruitee:tether:2609045",
    "company": "Tether (Holepunch)",
    "title": "AI Research Engineer (Model Compression & Quantization)",
@@ -720,6 +769,29 @@
    "score": 71
   },
   {
+   "key": "greenhouse:prathaminternational:4453028009",
+   "company": "prathaminternational",
+   "title": "AI Engineer - ASR: PraDigi, a Pratham Initiative",
+   "location": "Remote - India; India ",
+   "where": "remote-india",
+   "url": "https://job-boards.greenhouse.io/prathaminternational/jobs/4453028009",
+   "postedAt": "2026-10-15",
+   "source": "greenhouse:prathaminternational",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "llm",
+    "llms"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": "3-5 years",
+   "snippet": "We enable the adaptation and spread of proven and scalable education solutions pioneered in India by Pratham Education Foundation to contexts across the global south through programming and technical assistance tailored to local realities. Today, Pratham reaches approximately 7.5 million children annually across 23 Indian states and union territories and an additional 1 million across 31 countries.. The team’s innovative technology products include the Anytime Testing Model (ATM), an AI-enabled question generation and grading system that allows learners to be assessed on any topic, anytime; Pa",
+   "score": 71
+  },
+  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde",
    "company": "Databricks",
    "title": "Forward Deployed Engineer (FDE)",
@@ -934,6 +1006,27 @@
    "otherStack": [],
    "years": null,
    "snippet": "We’re looking for an experienced endpoint developer to help drive and evolve our product. - Design and build highly reliable code that never impacts the end-user experience - Build secure-by-design hardened software that must withstand real-world attacks, while processing untrusted data and communicating with a backend over the internet - Experience of building system extensions using Endpoint security framework and Network extensions - Experience debugging, profiling, and optimizing the performance of low-level system software using Instruments - Experience building endpoint security products",
+   "score": 63
+  },
+  {
+   "key": "greenhouse:startree:6182426004",
+   "company": "StarTree",
+   "title": "Software Engineer, Data ",
+   "location": "India (Remote); Bengaluru",
+   "where": "remote-india",
+   "url": "https://job-boards.greenhouse.io/startree/jobs/6182426004",
+   "postedAt": "2026-12-03",
+   "source": "greenhouse:startree",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "llm"
+   ],
+   "otherStack": [
+    "java"
+   ],
+   "years": null,
+   "snippet": "Team and Responsibilities Apache Pinot is a distributed analytics database built for real-time applications at massive scale . These aren't just benchmarks—they are production systems powering real customer experiences. At StarTree, you’ll work on the distributed systems behind this scale—solving hard problems in performance, reliability, concurrency, and data infrastructure. You Will Own and drive impactful distributed systems problems end-to-end, from inception through production launch. Mentor and grow engineers while learning from experienced, battle-tested engineers around you. Skills & E",
    "score": 63
   },
   {
@@ -1522,6 +1615,85 @@
    "score": 44
   },
   {
+   "key": "ashby:neuralconcept:d55dc112-aa6c-49ae-a088-20c4ecef6fc8",
+   "company": "neuralconcept",
+   "title": "Platform Engineer - Release and Distribution",
+   "location": "Pune; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/neuralconcept/d55dc112-aa6c-49ae-a088-20c4ecef6fc8",
+   "postedAt": "2026-11-24",
+   "source": "ashby:neuralconcept",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "node",
+    "mcp",
+    "ai agents"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "PLATFORM ENGINEER - RELEASE AND DISTRIBUTION Location: Pune, India or Lausanne, Switzerland You will build the tooling that makes customer installs predictable: a clear contract of what customer IT must prepare, checks that validate their infrastructure before we start, release artifacts we can trust, and sign-off tests that catch problems before handover. They must still work when customer IT runs them with restricted permissions or folds them into their own modules. - Turn prerequisites into a contract: a precise list of what customer IT must prepare (node pools and sizing, subnets and IP ra",
+   "score": 44
+  },
+  {
+   "key": "ashby:oaknorth:bad0d11f-9d31-4fdc-9b0c-e53c53427958",
+   "company": "oaknorth",
+   "title": "Software Engineer (Application Security)",
+   "location": "Gurugram; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958",
+   "postedAt": "2026-12-01",
+   "source": "ashby:oaknorth",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "agentic",
+    "full stack",
+    "javascript",
+    "typescript",
+    "ai agents"
+   ],
+   "otherStack": [
+    "java",
+    "python",
+    "c#"
+   ],
+   "years": null,
+   "snippet": "Since 2015, we've lent over $21 billion across the UK and US, helped create more than 58,000 new homes and 36,000 new jobs, and supported hundreds of thousands of personal savers — all while driving economic growth in the markets we serve. - Build and improve our internal coding agent platforms, including remediation agents, by contributing specialist fixes, remediation patterns, evaluation cases and feedback on where agents succeed or fail. - Track remediation progress, including backlog reduction, SLA performance and risk reduction, and provide evidence for audit and regulatory requirements.",
+   "score": 44
+  },
+  {
+   "key": "ashby:allica-bank:7137f558-669d-4a18-9f00-4338ef7f8b6e",
+   "company": "Allica Bank",
+   "title": "Product Engineer",
+   "location": "Delhi; Karnataka; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/allica-bank/7137f558-669d-4a18-9f00-4338ef7f8b6e",
+   "postedAt": "2026-12-14",
+   "source": "ashby:allica-bank",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "agentic",
+    "llms",
+    "langchain",
+    "llm",
+    "openai",
+    "rag",
+    "full-stack"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "kotlin"
+   ],
+   "years": "3+ years",
+   "snippet": "This role will create significant value for Allica by building agentic AI systems that transform the customer experience. Working closely with growth, product, data, engineering, and relationship teams, this role will scope, design, and deploy real-world AI products (where our portfolio will include cashflow forecasting, spend analysis / benchmarking, digital marketing assistance, sweeping, etc) deployed by web, mobile and Whatsapp. - AI product development: Design, build and evolve Allica’s AI-powered products for SME customers, including WhatsApp agent and complementary capabilities such int",
+   "score": 44
+  },
+  {
    "key": "ashby:surveymonkey:ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
    "company": "SurveyMonkey (Ashby)",
    "title": "Software Engineer II - Full Stack",
@@ -1993,6 +2165,28 @@
    ],
    "years": null,
    "snippet": "We work directly with state-owned distribution and transmission electricity utilities to transform their decades of fragmented operational data into deployable, decision-grade intelligence. You will be embedded directly with DISCOMs across India to understand the realities of how the grid runs. - Travel to DISCOM sites across India and embed with their engineering, planning, and operations teams to understand their data landscape and operational pain points. - Acquire, clean, and structure large-scale operational datasets: SCADA streams, smart-meter telemetry, GIS networks, billing records, an",
+   "score": 28
+  },
+  {
+   "key": "ashby:neuralconcept:c93995c1-84a7-4a73-a12c-e167090c36b2",
+   "company": "neuralconcept",
+   "title": "Platform Engineer - Security & Reliability",
+   "location": "Pune; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/neuralconcept/c93995c1-84a7-4a73-a12c-e167090c36b2",
+   "postedAt": "2026-11-24",
+   "source": "ashby:neuralconcept",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents"
+   ],
+   "otherStack": [
+    "go",
+    "python"
+   ],
+   "years": null,
+   "snippet": "Location: Pune, India - Make vulnerability management risk-based: replace the flood of CVE findings with exploitability-aware, AI-assisted triage and clear fix deadlines. - 6+ years in security engineering, SRE or platform engineering (8+ for Staff), with hands-on ownership of production SaaS infrastructure, including incidents you led. - Threat modelling experience (STRIDE or similar) and helping other engineers do it. - Experience with air-gapped or customer-operated deployments, or with HPC/GPU workloads (Ray, Slurm).",
    "score": 28
   },
   {

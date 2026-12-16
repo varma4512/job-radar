@@ -1,44 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-16T18:20:31.533Z",
+ "generatedAt": "2026-12-16T18:24:11.915Z",
  "baseline": false,
- "sources": 120,
+ "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 149,
- "newCount": 59,
- "closedCount": 3,
- "jobs": [
-  {
-   "key": "lever:gohighlevel:4ec92bca-2593-4081-85fb-c8288147939d",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-16T06:47:56.741Z",
-   "company": "HighLevel",
-   "title": "Sr.SDE - Conversations",
-   "url": "https://jobs.lever.co/gohighlevel/4ec92bca-2593-4081-85fb-c8288147939d",
-   "source": "lever:gohighlevel",
-   "closedOn": "2026-12-16"
-  },
-  {
-   "key": "lever:gohighlevel:8529412e-dd5e-4e04-b0af-0c980f16c623",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-16T06:47:56.741Z",
-   "company": "HighLevel",
-   "title": "Sr.SDE - Workflow AI",
-   "url": "https://jobs.lever.co/gohighlevel/8529412e-dd5e-4e04-b0af-0c980f16c623",
-   "source": "lever:gohighlevel",
-   "closedOn": "2026-12-16"
-  },
-  {
-   "key": "greenhouse:bitwarden:8005324003",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-16T06:47:56.741Z",
-   "company": "Bitwarden",
-   "title": "Staff Software Engineer (Provider/Business Unit Portals)",
-   "url": "https://bitwarden.com/careers/8005324003/?gh_jid=8005324003",
-   "source": "greenhouse:bitwarden",
-   "closedOn": "2026-12-16"
-  }
- ]
+ "matchingNow": 159,
+ "newCount": 10,
+ "closedCount": 0,
+ "jobs": []
 }
