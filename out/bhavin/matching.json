@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-15T13:02:34.980Z",
+ "generatedAt": "2026-12-16T06:47:56.741Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 96,
- "newCount": 2,
+ "newCount": 4,
  "closedCount": 3,
  "jobs": [
   {
@@ -364,29 +364,6 @@
    "score": 78
   },
   {
-   "key": "greenhouse:coinbase:8325213",
-   "company": "Coinbase",
-   "title": "Senior Software Engineer - Data Platform",
-   "location": "Remote - India; Remote - India",
-   "where": "remote-india",
-   "url": "https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213",
-   "postedAt": "2026-10-27",
-   "source": "greenhouse:coinbase",
-   "tier": "A",
-   "stack": [
-    "full stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "go",
-    "java"
-   ],
-   "years": "5+ years",
-   "snippet": "Coinbase is a remote-first, but not remote-only company. The Data Platform team builds and operates systems that centralize all of Coinbase's internal and third-party data, so teams across the company can access, process, and transform it for analytics, machine learning, and end-user experiences. Required Skills and Experience: 5+ years of experience in software engineering, including senior-level ownership. Strong Python, Go, or Java backend development skills. Hands-on experience with data systems or data pipelines. #LI-REMOTE Pay Transparency Notice: The target annual base salary for this p",
-   "score": 78
-  },
-  {
    "key": "greenhouse:hyperproof:4624319005",
    "company": "Hyperproof",
    "title": "AI Software Engineer",
@@ -706,6 +683,29 @@
    "score": 71
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/jumpcloud/jobs/senior-software-engineer-authorization-india",
+   "company": "JumpCloud",
+   "title": "Senior Software Engineer, Authorization - India",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/jumpcloud/jobs/senior-software-engineer-authorization-india?utm_source=api",
+   "postedAt": "2026-12-16",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "nodejs"
+   ],
+   "otherStack": [
+    "scala",
+    "go",
+    "python"
+   ],
+   "years": "8+ years",
+   "snippet": "Software-Engineer Backend-Engineer Full-Stack-Engineer Authorization-Engineer All roles at JumpCloud ® are Remote unless otherwise specified in the Job Description. What you’ll be doing: The Senior Software Engineer acts as a reliable driver of quality and velocity, ensuring seamless execution across time zones. Develop, test, and deploy scalable, secure, and exceptionally well-documented Go, NodeJS, or Python services. Partner with Product Management and UX across multiple time zones to refine requirements, assess technical feasibility during feature discovery, and ensure the engineering road",
+   "score": 71
+  },
+  {
    "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces",
    "company": "Okta",
    "title": "Senior Software Engineer, Core Service Interfaces",
@@ -814,6 +814,28 @@
    "otherStack": [],
    "years": null,
    "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve the authentication of the right user. Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. With the product now in cu",
+   "score": 69
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript",
+   "company": "FlexQ",
+   "title": "Contract Full-Stack Engineer (Electron, TypeScript)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api",
+   "postedAt": "2026-12-16",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "typescript",
+    "node.js",
+    "node",
+    "javascript"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Full-Stack-Engineer-(Node.Js-TypeScript) Full-Stack-Developer-(Node.Js-TypeScript) Full-Stack-Engineer-(TypeScript-Angular-Node) Full-Stack-Engineer-(Angular-React-Node.Js) Full-Stack-Engineer-React-Node.Js Full-Stack-Developer-(Angular-Node) Full-Stack-JavaScript-Engineer Full-Stack-Engineer Full-Stack-Developer We are FlexQ, a two-person team in Mexico City (). Four hours of overlap with UTC-6. TypeScript. 45 to 60 USD per hour depending on experience, 20 hours a week, one to three months to start, extension possible. Remote.",
    "score": 69
   },
   {
@@ -1033,30 +1055,6 @@
    ],
    "years": "9+ years",
    "snippet": "Headquarters: Remote - Poland Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver exceptional user experiences. This year, Dropbox is on a mission to expedite the creation and implementation of AI-enable products by providing a comprehensive AI technology stack that facilitates speedy prototyping and reliable deployment of AI-driven functionalities. Excellent problem-solving skills and the ability to mak",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1",
-   "company": "Sezzle",
-   "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-payments-engineer-acquiring-payment-processing-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-12-05",
-   "source": "We Work Remotely (back-end)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "golang",
-    "go",
-    "python"
-   ],
-   "years": "8+ years",
-   "snippet": "Headquarters: Mexico, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development ",
    "score": 61
   },
   {
@@ -1818,33 +1816,36 @@
    "score": 23
   },
   {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4746961005",
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4764674005",
    "company": "Razorpay",
    "title": "Lead Software Development Engineer",
-   "location": "Bengaluru; Platforms | Bengaluru; Payments",
+   "location": "Bengaluru; Payments | Bengaluru; Platforms",
    "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
-   "postedAt": "2026-10-23",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
+   "postedAt": "2026-12-15",
    "source": "greenhouse:razorpaysoftwareprivatelimited",
    "tier": "B",
    "stack": [
     "full-stack"
    ],
    "otherStack": [
-    "scala"
+    "scala",
+    "golang",
+    "java",
+    "python"
    ],
-   "years": null,
+   "years": "5+ years",
    "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
    "score": 23
   },
   {
-   "key": "ashby:tekion:1bfeaceb-4027-4dd4-bf4e-b69b7c959c8d",
+   "key": "ashby:tekion:bb2f31d9-c9fc-4207-bbea-6965e246fbc5",
    "company": "Tekion",
    "title": "Senior Software Engineer",
    "location": "Bangalore HQ; India",
    "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/1bfeaceb-4027-4dd4-bf4e-b69b7c959c8d",
-   "postedAt": "2026-07-17",
+   "url": "https://jobs.ashbyhq.com/Tekion/bb2f31d9-c9fc-4207-bbea-6965e246fbc5",
+   "postedAt": "2026-08-14",
    "source": "ashby:tekion",
    "tier": "B",
    "stack": [
@@ -1856,7 +1857,7 @@
     "python"
    ],
    "years": "5–7 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • 5–7 years of experience in",
+   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. - 5–7 years of experience in",
    "score": 23
   },
   {

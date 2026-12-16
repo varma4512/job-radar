@@ -1,44 +1,44 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-15T13:02:34.980Z",
+ "generatedAt": "2026-12-16T06:47:56.741Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 96,
- "newCount": 2,
+ "newCount": 4,
  "closedCount": 3,
  "jobs": [
   {
-   "key": "greenhouse:twilio:8007449",
+   "key": "greenhouse:coinbase:8325213",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-14T16:23:17.502Z",
-   "company": "Twilio",
-   "title": "Senior/Staff Applied Research Software Engineer",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8007449",
-   "source": "greenhouse:twilio",
-   "closedOn": "2026-12-15"
+   "lastSeen": "2026-12-15T13:02:34.980Z",
+   "company": "Coinbase",
+   "title": "Senior Software Engineer - Data Platform",
+   "url": "https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213",
+   "source": "greenhouse:coinbase",
+   "closedOn": "2026-12-16"
   },
   {
-   "key": "greenhouse:bitwarden:8196573003",
+   "key": "ashby:tekion:1bfeaceb-4027-4dd4-bf4e-b69b7c959c8d",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-14T16:23:17.502Z",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer - Rust & Typescript",
-   "url": "https://bitwarden.com/careers/8196573003/?gh_jid=8196573003",
-   "source": "greenhouse:bitwarden",
-   "closedOn": "2026-12-15"
+   "lastSeen": "2026-12-15T13:02:34.980Z",
+   "company": "Tekion",
+   "title": "Senior Software Engineer",
+   "url": "https://jobs.ashbyhq.com/Tekion/1bfeaceb-4027-4dd4-bf4e-b69b7c959c8d",
+   "source": "ashby:tekion",
+   "closedOn": "2026-12-16"
   },
   {
-   "key": "ashby:sarvam:f46a00ea-a25b-478d-92b9-7a2deb129f5b",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-14T16:23:17.502Z",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 2, API",
-   "url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
-   "source": "ashby:sarvam",
-   "closedOn": "2026-12-15"
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4762060005",
+   "firstSeen": "2026-12-14",
+   "lastSeen": "2026-12-15T13:02:34.980Z",
+   "company": "Razorpay",
+   "title": "Lead Software Development Engineer",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005",
+   "source": "greenhouse:razorpaysoftwareprivatelimited",
+   "closedOn": "2026-12-16"
   }
  ]
 }

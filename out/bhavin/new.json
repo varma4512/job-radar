@@ -1,43 +1,91 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-15T13:02:34.980Z",
+ "generatedAt": "2026-12-16T06:47:56.741Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 96,
- "newCount": 2,
+ "newCount": 4,
  "closedCount": 3,
  "jobs": [
   {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4746961005",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/jumpcloud/jobs/senior-software-engineer-authorization-india",
+   "company": "JumpCloud",
+   "title": "Senior Software Engineer, Authorization - India",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/jumpcloud/jobs/senior-software-engineer-authorization-india?utm_source=api",
+   "postedAt": "2026-12-16",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "nodejs"
+   ],
+   "otherStack": [
+    "scala",
+    "go",
+    "python"
+   ],
+   "years": "8+ years",
+   "snippet": "Software-Engineer Backend-Engineer Full-Stack-Engineer Authorization-Engineer All roles at JumpCloud ® are Remote unless otherwise specified in the Job Description. What you’ll be doing: The Senior Software Engineer acts as a reliable driver of quality and velocity, ensuring seamless execution across time zones. Develop, test, and deploy scalable, secure, and exceptionally well-documented Go, NodeJS, or Python services. Partner with Product Management and UX across multiple time zones to refine requirements, assess technical feasibility during feature discovery, and ensure the engineering road",
+   "score": 71
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript",
+   "company": "FlexQ",
+   "title": "Contract Full-Stack Engineer (Electron, TypeScript)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api",
+   "postedAt": "2026-12-16",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "typescript",
+    "node.js",
+    "node",
+    "javascript"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Full-Stack-Engineer-(Node.Js-TypeScript) Full-Stack-Developer-(Node.Js-TypeScript) Full-Stack-Engineer-(TypeScript-Angular-Node) Full-Stack-Engineer-(Angular-React-Node.Js) Full-Stack-Engineer-React-Node.Js Full-Stack-Developer-(Angular-Node) Full-Stack-JavaScript-Engineer Full-Stack-Engineer Full-Stack-Developer We are FlexQ, a two-person team in Mexico City (). Four hours of overlap with UTC-6. TypeScript. 45 to 60 USD per hour depending on experience, 20 hours a week, one to three months to start, extension possible. Remote.",
+   "score": 69
+  },
+  {
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4764674005",
    "company": "Razorpay",
    "title": "Lead Software Development Engineer",
-   "location": "Bengaluru; Platforms | Bengaluru; Payments",
+   "location": "Bengaluru; Payments | Bengaluru; Platforms",
    "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
-   "postedAt": "2026-10-23",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
+   "postedAt": "2026-12-15",
    "source": "greenhouse:razorpaysoftwareprivatelimited",
    "tier": "B",
    "stack": [
     "full-stack"
    ],
    "otherStack": [
-    "scala"
+    "scala",
+    "golang",
+    "java",
+    "python"
    ],
-   "years": null,
+   "years": "5+ years",
    "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
    "score": 23
   },
   {
-   "key": "ashby:tekion:92b0016e-c358-4ddf-93f5-a02270a229e9",
+   "key": "ashby:tekion:bb2f31d9-c9fc-4207-bbea-6965e246fbc5",
    "company": "Tekion",
-   "title": "Senior Performance Engineer",
+   "title": "Senior Software Engineer",
    "location": "Bangalore HQ; India",
    "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/92b0016e-c358-4ddf-93f5-a02270a229e9",
-   "postedAt": "2026-12-15",
+   "url": "https://jobs.ashbyhq.com/Tekion/bb2f31d9-c9fc-4207-bbea-6965e246fbc5",
+   "postedAt": "2026-08-14",
    "source": "ashby:tekion",
    "tier": "B",
    "stack": [
@@ -45,10 +93,11 @@
    ],
    "otherStack": [
     "scala",
+    "java",
     "python"
    ],
-   "years": "5–8 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • 5–8 years of experience in",
+   "years": "5–7 years",
+   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. - 5–7 years of experience in",
    "score": 23
   }
  ]

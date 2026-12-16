@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-15T13:02:34.980Z",
+ "generatedAt": "2026-12-16T06:47:56.741Z",
  "baseline": false,
  "sources": 61,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 62,
- "newCount": 3,
- "closedCount": 2,
+ "matchingNow": 63,
+ "newCount": 2,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -381,34 +381,27 @@
    "score": 79
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india",
-   "company": "Outsourced Pro Global",
-   "title": "Full-Stack AI Engineer (React + NestJS) - INDIA",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/fortive/jobs/software-engineering",
+   "company": "Fortive",
+   "title": "Software Engineering",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api",
-   "postedAt": "2026-12-15",
+   "url": "https://himalayas.app/companies/fortive/jobs/software-engineering?utm_source=api",
+   "postedAt": "2026-12-16",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "full-stack",
+    "openai",
     "react",
-    "nestjs",
-    "typescript",
-    "next.js",
-    "node.js",
-    "express",
-    "llm",
-    "rag",
-    "ai agents",
-    "mcp",
-    "model context protocol"
+    "typescript"
    ],
    "otherStack": [
-    "scala"
+    ".net",
+    "scala",
+    "c#"
    ],
    "years": "3–5 years",
-   "snippet": "Full-Stack-Engineer AI-Engineer Software-Engineer Web-Developer Backend-Engineer Benefits: Service Fee: 150,000 INR per month - 200,000 INR per month (depending on experience) Location: Remote – India Job Type: Full Time | Day Shift (Sydney, Australia Time Zone) 28 days of paid time off per year Clear path for career growth and development Essential Requirements: 3–5 years of full-stack development experience building web applications with TypeScript, React or Next.js, and Node.js (NestJS, Express, or Fastify) , plus solid PostgreSQL and ORM ski lls (ideally Prisma), including schema design, m",
+   "snippet": "Software-Engineer Backend-Engineer Cloud-Software-Engineer .NET-Developer AWS-Engineer Software Engineer: .NET, AWS, Microservices and AI Role Overview We are looking for a Software Engineer with 3–5 years of experience to develop secure, scalable, cloud-native applications using .NET, AWS, microservices, and managed AI services . Build secure REST APIs, backend services, and microservices. Required Skills 3–5years of software-development experience. Strong hands-on knowledge of: C# .NET 6 or later ASP.NET Core REST APIs SQL and Entity Framework Core Understanding of microservices and distribu",
    "score": 79
   },
   {
@@ -684,6 +677,29 @@
    "otherStack": [],
    "years": null,
    "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve the authentication of the right user. Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. With the product now in cu",
+   "score": 69
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript",
+   "company": "FlexQ",
+   "title": "Contract Full-Stack Engineer (Electron, TypeScript)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api",
+   "postedAt": "2026-12-16",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "typescript",
+    "node.js",
+    "node",
+    "react",
+    "javascript"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Full-Stack-Engineer-(Node.Js-TypeScript) Full-Stack-Developer-(Node.Js-TypeScript) Full-Stack-Engineer-(TypeScript-Angular-Node) Full-Stack-Engineer-(Angular-React-Node.Js) Full-Stack-Engineer-React-Node.Js Full-Stack-Developer-(Angular-Node) Full-Stack-JavaScript-Engineer Full-Stack-Engineer Full-Stack-Developer We are FlexQ, a two-person team in Mexico City (). Four hours of overlap with UTC-6. TypeScript. 45 to 60 USD per hour depending on experience, 20 hours a week, one to three months to start, extension possible. Remote.",
    "score": 69
   },
   {
