@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-17T16:57:11.747Z",
+ "generatedAt": "2026-12-17T23:05:36.124Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 100,
+ "matchingNow": 99,
  "newCount": 0,
- "closedCount": 2,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -877,29 +877,6 @@
    "otherStack": [],
    "years": "1-4 years",
    "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve authentication of the right user. Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. With the product now in custom",
-   "score": 69
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences",
-   "company": "Mercury",
-   "title": "Senior Software Engineer - AI Experiences",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-07",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "llm",
-    "llms",
-    "agentic",
-    "typescript",
-    "full stack",
-    "full-stack"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve the authentication of the right user. Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. With the product now in cu",
    "score": 69
   },
   {

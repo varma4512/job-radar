@@ -1,46 +1,22 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-17T16:57:11.747Z",
+ "generatedAt": "2026-12-17T23:05:36.124Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 159,
+ "matchingNow": 155,
  "newCount": 4,
- "closedCount": 1,
+ "closedCount": 4,
  "jobs": [
   {
-   "key": "greenhouse:databricks:8461163002",
-   "company": "Databricks",
-   "title": "Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-   "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Indiana; Los Angeles, California; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C.; Remote - Texas",
-   "where": "remote-india",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461163002",
-   "postedAt": "2026-03-12",
-   "source": "greenhouse:databricks",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java"
-   ],
-   "years": "5+ years",
-   "snippet": "CSQ127R318 Please note: This role is part of the Professional Services team and requires 25% travel to customer sites as needed. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong Engineer with demonstrated proficiency in programming ",
-   "score": 71
-  },
-  {
-   "key": "greenhouse:sezzle:7779204003",
+   "key": "greenhouse:sezzle:7779219003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779219003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -55,17 +31,17 @@
     "go",
     "python"
    ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "years": "8+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7725283003",
+   "key": "greenhouse:sezzle:7725280003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725283003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725280003",
    "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -84,12 +60,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031663003",
+   "key": "greenhouse:sezzle:8031670003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031663003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -105,6 +81,22 @@
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
    "score": 63
+  },
+  {
+   "key": "workday:postman/wd108/careers:/job/Bangalore-India/Staff-Engineer_JR1000195",
+   "company": "Postman",
+   "title": "Staff Engineer",
+   "location": "Bangalore, India",
+   "where": "india-office",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Staff-Engineer_JR1000195",
+   "postedAt": null,
+   "source": "workday:postman/wd108/careers",
+   "tier": "W",
+   "stack": [],
+   "otherStack": [],
+   "years": null,
+   "snippet": "",
+   "score": 25
   }
  ]
 }

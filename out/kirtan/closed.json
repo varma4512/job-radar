@@ -1,34 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-17T16:57:11.747Z",
+ "generatedAt": "2026-12-17T23:05:36.124Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 100,
+ "matchingNow": 99,
  "newCount": 0,
- "closedCount": 2,
- "jobs": [
-  {
-   "key": "ashby:anyone-ai:e825df23-e721-465b-87d7-04a569f7269e",
-   "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-17T07:46:30.857Z",
-   "company": "anyone-ai",
-   "title": "Full-Stack Developer - AI Trainer (India)",
-   "url": "https://jobs.ashbyhq.com/anyone-ai/e825df23-e721-465b-87d7-04a569f7269e",
-   "source": "ashby:anyone-ai",
-   "closedOn": "2026-12-17"
-  },
-  {
-   "key": "ashby:oaknorth:bad0d11f-9d31-4fdc-9b0c-e53c53427958",
-   "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-17T07:46:30.857Z",
-   "company": "oaknorth",
-   "title": "Software Engineer (Application Security)",
-   "url": "https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958",
-   "source": "ashby:oaknorth",
-   "closedOn": "2026-12-17"
-  }
- ]
+ "closedCount": 0,
+ "jobs": []
 }

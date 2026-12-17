@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-17T16:57:11.747Z",
+ "generatedAt": "2026-12-17T23:05:36.124Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 159,
+ "matchingNow": 155,
  "newCount": 4,
- "closedCount": 1,
+ "closedCount": 4,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -318,30 +318,6 @@
    ],
    "years": "5+ years",
    "snippet": "Experience Range Overall experience: 5+ years Who you’ll be working with We build the solutions dreamed up by the product and design teams. We are a large team that spans across three global offices, but we collaborate and integrate front- and back-end components and interfaces to provide a user-centered experience through web and mobile platforms. What you’ll be doing Design, develop, and maintain high-performance, scalable web applications using Next.js / React.js on the frontend and Node.js (NestJS / ExpressJS) on the backend. Build customer-facing UIs and backend services to support divers",
-   "score": 79
-  },
-  {
-   "key": "lever:cin7:cc7361e0-36a9-4584-b047-bdb8fdf4db1d",
-   "company": "Cin7",
-   "title": "Senior Software Engineer",
-   "location": "Ahmedabad, IN | Pune, IN",
-   "where": "ahmedabad",
-   "url": "https://jobs.lever.co/cin7/cc7361e0-36a9-4584-b047-bdb8fdf4db1d",
-   "postedAt": "2026-11-03",
-   "source": "lever:cin7",
-   "tier": "W",
-   "stack": [
-    "full stack",
-    "javascript",
-    "full-stack"
-   ],
-   "otherStack": [
-    ".net",
-    "scala",
-    "c#"
-   ],
-   "years": "8+ years",
-   "snippet": "Cin7 India is proud of our culture and has been officially recognised with Great Place to Work® Certification™. We're looking for a highly experienced full stack Senior Software Engineer who works AI-natively and can help push Cin7's engineering practices forward. This role is primarily focused on .NET development across different types of projects, including applications built with .NET Framework, .NET, and ASP.NET MVC, with frontend technologies, including JavaScript, HTML, and CSS. This position requires that you reside in Ahmedabad or Pune, India. What you'll do:: Collaborate with cross-fu",
    "score": 79
   },
   {
@@ -843,54 +819,6 @@
    "score": 71
   },
   {
-   "key": "greenhouse:databricks:8461163002",
-   "company": "Databricks",
-   "title": "Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-   "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Indiana; Los Angeles, California; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C.; Remote - Texas",
-   "where": "remote-india",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461163002",
-   "postedAt": "2026-03-12",
-   "source": "greenhouse:databricks",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java"
-   ],
-   "years": "5+ years",
-   "snippet": "CSQ127R318 Please note: This role is part of the Professional Services team and requires 25% travel to customer sites as needed. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong Engineer with demonstrated proficiency in programming ",
-   "score": 71
-  },
-  {
-   "key": "greenhouse:databricks:8971681002",
-   "company": "Databricks",
-   "title": "Senior Forward Deployed Engineer (Retail)",
-   "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin; Remote - California",
-   "where": "remote-india",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
-   "postedAt": "2026-12-07",
-   "source": "greenhouse:databricks",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java"
-   ],
-   "years": "5+ years",
-   "snippet": "CSQ427R168 Please note: This role is part of the Professional Services team and requires 25% travel to customer sites as needed. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong Engineer with demonstrated proficiency in programming ",
-   "score": 71
-  },
-  {
    "key": "greenhouse:databricks:8876680002",
    "company": "Databricks",
    "title": "Senior Forward Deployed Engineer (Sr FDE)",
@@ -1085,12 +1013,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779204003",
+   "key": "greenhouse:sezzle:7779219003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779219003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1105,8 +1033,8 @@
     "go",
     "python"
    ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "years": "8+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
    "score": 71
   },
   {
@@ -1174,26 +1102,6 @@
    ],
    "years": "7+ years",
    "snippet": "Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse. Ask why the work exists, then decide whether the right answer is an AI agent, traditional automation, a process change, or eliminating the process. Redesign how the work gets done end to end rather than automating the existing steps, and recommend against building when the case isn't there. Your Professional Qualifications 7+ years of software engineering experien",
-   "score": 69
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences",
-   "company": "Mercury",
-   "title": "Senior Software Engineer - AI Experiences",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-07",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "typescript",
-    "full stack",
-    "full-stack"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve the authentication of the right user. Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. With the product now in cu",
    "score": 69
   },
   {
@@ -1504,12 +1412,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725283003",
+   "key": "greenhouse:sezzle:7725280003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725283003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725280003",
    "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1528,12 +1436,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031663003",
+   "key": "greenhouse:sezzle:8031670003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031663003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -3084,6 +2992,22 @@
    "score": 28
   },
   {
+   "key": "workday:postman/wd108/careers:/job/Bangalore-India/Staff-Engineer_JR1000195",
+   "company": "Postman",
+   "title": "Staff Engineer",
+   "location": "Bangalore, India",
+   "where": "india-office",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Staff-Engineer_JR1000195",
+   "postedAt": null,
+   "source": "workday:postman/wd108/careers",
+   "tier": "W",
+   "stack": [],
+   "otherStack": [],
+   "years": null,
+   "snippet": "",
+   "score": 25
+  },
+  {
    "key": "workday:postman/wd108/careers:/job/Bangalore-India/Senior-Engineer--Search_JR1000017",
    "company": "Postman",
    "title": "Senior Engineer, Search",
@@ -3258,25 +3182,22 @@
    "score": 23
   },
   {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4764674005",
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4746961005",
    "company": "Razorpay",
    "title": "Lead Software Development Engineer",
-   "location": "Bengaluru; Payments | Bengaluru; Platforms",
+   "location": "Bengaluru; Platforms | Bengaluru; Payments",
    "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
-   "postedAt": "2026-12-15",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
+   "postedAt": "2026-10-23",
    "source": "greenhouse:razorpaysoftwareprivatelimited",
    "tier": "B",
    "stack": [
     "full-stack"
    ],
    "otherStack": [
-    "scala",
-    "golang",
-    "java",
-    "python"
+    "scala"
    ],
-   "years": "5+ years",
+   "years": null,
    "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
    "score": 23
   },
@@ -3320,27 +3241,6 @@
    ],
    "years": "8–10 years",
    "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • Participates in the defini",
-   "score": 23
-  },
-  {
-   "key": "ashby:tekion:92b0016e-c358-4ddf-93f5-a02270a229e9",
-   "company": "Tekion",
-   "title": "Senior Performance Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/92b0016e-c358-4ddf-93f5-a02270a229e9",
-   "postedAt": "2026-12-15",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": "5–8 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • 5–8 years of experience in",
    "score": 23
   },
   {

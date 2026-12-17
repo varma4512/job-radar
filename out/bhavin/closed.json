@@ -1,23 +1,53 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-17T16:57:11.747Z",
+ "generatedAt": "2026-12-17T23:05:36.124Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 159,
+ "matchingNow": 155,
  "newCount": 4,
- "closedCount": 1,
+ "closedCount": 4,
  "jobs": [
   {
-   "key": "ashby:oaknorth:bad0d11f-9d31-4fdc-9b0c-e53c53427958",
+   "key": "lever:cin7:cc7361e0-36a9-4584-b047-bdb8fdf4db1d",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-17T16:57:11.747Z",
+   "company": "Cin7",
+   "title": "Senior Software Engineer",
+   "url": "https://jobs.lever.co/cin7/cc7361e0-36a9-4584-b047-bdb8fdf4db1d",
+   "source": "lever:cin7",
+   "closedOn": "2026-12-17"
+  },
+  {
+   "key": "ashby:tekion:92b0016e-c358-4ddf-93f5-a02270a229e9",
+   "firstSeen": "2026-12-15",
+   "lastSeen": "2026-12-17T16:57:11.747Z",
+   "company": "Tekion",
+   "title": "Senior Performance Engineer",
+   "url": "https://jobs.ashbyhq.com/Tekion/92b0016e-c358-4ddf-93f5-a02270a229e9",
+   "source": "ashby:tekion",
+   "closedOn": "2026-12-17"
+  },
+  {
+   "key": "greenhouse:databricks:8971681002",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-17T07:46:30.857Z",
-   "company": "oaknorth",
-   "title": "Software Engineer (Application Security)",
-   "url": "https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958",
-   "source": "ashby:oaknorth",
+   "lastSeen": "2026-12-17T16:57:11.747Z",
+   "company": "Databricks",
+   "title": "Senior Forward Deployed Engineer (Retail)",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
+   "source": "greenhouse:databricks",
+   "closedOn": "2026-12-17"
+  },
+  {
+   "key": "greenhouse:databricks:8461163002",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17T16:57:11.747Z",
+   "company": "Databricks",
+   "title": "Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461163002",
+   "source": "greenhouse:databricks",
    "closedOn": "2026-12-17"
   }
  ]
