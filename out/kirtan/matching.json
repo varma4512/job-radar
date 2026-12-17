@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-17T07:46:30.857Z",
+ "generatedAt": "2026-12-17T16:57:11.747Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 103,
- "newCount": 2,
- "closedCount": 0,
+ "matchingNow": 100,
+ "newCount": 0,
+ "closedCount": 2,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -494,32 +494,6 @@
    "otherStack": [],
    "years": null,
    "snippet": "Agents today fail not because models are weak, but because they're never given the judgment a business builds up over years. You will operate at the intersection of frontend, backend, and infrastructure, owning problems end-to-end — from initial requirements to production rollout. ● 2+ years as a Forward Deployed Engineer, software engineer, ML engineer or equivalent — startup experience preferred; founder or ● Experience building AI-native applications, including: chatbot / ● Solid understanding of backend and infrastructure systems, including APIs, data flow, authentication/authorization, an",
-   "score": 79
-  },
-  {
-   "key": "ashby:anyone-ai:e825df23-e721-465b-87d7-04a569f7269e",
-   "company": "anyone-ai",
-   "title": "Full-Stack Developer - AI Trainer (India)",
-   "location": "India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/anyone-ai/e825df23-e721-465b-87d7-04a569f7269e",
-   "postedAt": "2026-06-11",
-   "source": "ashby:anyone-ai",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "full-stack",
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "python",
-    "java",
-    "c#",
-    "go"
-   ],
-   "years": "3–7 years",
-   "snippet": "Anyone AI is recruiting skilled Full-Stack Developers (Python, Javascript/TypeScript) to work on a project with a leading AI Lab. - 3–7 years of professional software engineering experience - Strong proficiency in Python and JavaScript/TypeScript; working knowledge of Java, C#, or Go - Backend or full‑stack development experience in production systems - Experience with testing frameworks (e.g., pytest, Jest, JUnit, xUnit, Go testing) - Experience with code reviews, refactoring, and production migrations Work Type: Remote Contributors will design and evaluate realistic software engineering task",
    "score": 79
   },
   {
@@ -1315,24 +1289,6 @@
    "score": 53
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/clera/jobs/founding-harness-engineer-2870614690",
-   "company": "Clera",
-   "title": "Founding Harness Engineer",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/clera/jobs/founding-harness-engineer-2870614690?utm_source=api",
-   "postedAt": "2026-12-17",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "llm"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "What We're Looking For Typically 4 to 10 or more years of relevant experience. Experience shipping tool-using LLM agents to production, beyond demos or thin prompt wrappers. Experience building evaluation and regression test harnesses for LLM or agent behavior. Compensation & Benefits Compensation is up to $60,000 USD annually. Location Fully remote, based in Latin America or Eastern Europe. Compensation Range: $60K Originally posted on Himalayas",
-   "score": 53
-  },
-  {
    "key": "greenhouse:databricks:8878948002",
    "company": "Databricks",
    "title": "AI Engineer, AI FDE",
@@ -1680,33 +1636,6 @@
    ],
    "years": null,
    "snippet": "PLATFORM ENGINEER - RELEASE AND DISTRIBUTION Location: Pune, India or Lausanne, Switzerland You will build the tooling that makes customer installs predictable: a clear contract of what customer IT must prepare, checks that validate their infrastructure before we start, release artifacts we can trust, and sign-off tests that catch problems before handover. They must still work when customer IT runs them with restricted permissions or folds them into their own modules. - Turn prerequisites into a contract: a precise list of what customer IT must prepare (node pools and sizing, subnets and IP ra",
-   "score": 44
-  },
-  {
-   "key": "ashby:oaknorth:bad0d11f-9d31-4fdc-9b0c-e53c53427958",
-   "company": "oaknorth",
-   "title": "Software Engineer (Application Security)",
-   "location": "Gurugram; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958",
-   "postedAt": "2026-12-01",
-   "source": "ashby:oaknorth",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "agentic",
-    "full stack",
-    "javascript",
-    "typescript",
-    "ai agents"
-   ],
-   "otherStack": [
-    "java",
-    "python",
-    "c#"
-   ],
-   "years": null,
-   "snippet": "Since 2015, we've lent over $21 billion across the UK and US, helped create more than 58,000 new homes and 36,000 new jobs, and supported hundreds of thousands of personal savers — all while driving economic growth in the markets we serve. - Build and improve our internal coding agent platforms, including remediation agents, by contributing specialist fixes, remediation patterns, evaluation cases and feedback on where agents succeed or fail. - Track remediation progress, including backlog reduction, SLA performance and risk reduction, and provide evidence for audit and regulatory requirements.",
    "score": 44
   },
   {

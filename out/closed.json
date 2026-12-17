@@ -1,23 +1,23 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-17T07:46:30.857Z",
+ "generatedAt": "2026-12-17T16:57:11.747Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 158,
- "newCount": 1,
+ "matchingNow": 159,
+ "newCount": 4,
  "closedCount": 1,
  "jobs": [
   {
-   "key": "ashby:techtorch:db625e79-1dc4-495e-8a16-aa0f4a962a2d",
+   "key": "ashby:oaknorth:bad0d11f-9d31-4fdc-9b0c-e53c53427958",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-17T01:05:44.866Z",
-   "company": "techtorch",
-   "title": "Forward Deployed Engineer ",
-   "url": "https://jobs.ashbyhq.com/techtorch/db625e79-1dc4-495e-8a16-aa0f4a962a2d",
-   "source": "ashby:techtorch",
+   "lastSeen": "2026-12-17T07:46:30.857Z",
+   "company": "oaknorth",
+   "title": "Software Engineer (Application Security)",
+   "url": "https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958",
+   "source": "ashby:oaknorth",
    "closedOn": "2026-12-17"
   }
  ]

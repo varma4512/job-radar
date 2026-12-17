@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-17T07:46:30.857Z",
+ "generatedAt": "2026-12-17T16:57:11.747Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 158,
- "newCount": 1,
+ "matchingNow": 159,
+ "newCount": 4,
  "closedCount": 1,
  "jobs": [
   {
@@ -317,7 +317,7 @@
     "scala"
    ],
    "years": "5+ years",
-   "snippet": "Experience Range Overall experience: 5+ years An introduction to Codal Codal is an award-winning web design and development consultancy that helps enterprise organizations solve complex problems and accelerate growth through elegant, data-driven digital solutions. We are a large team that spans across three global offices, but we collaborate and integrate front- and back-end components and interfaces to provide a user-centered experience through web and mobile platforms. What you’ll be doing Design, develop, and maintain high-performance, scalable web applications using Next.js / React.js on t",
+   "snippet": "Experience Range Overall experience: 5+ years Who you’ll be working with We build the solutions dreamed up by the product and design teams. We are a large team that spans across three global offices, but we collaborate and integrate front- and back-end components and interfaces to provide a user-centered experience through web and mobile platforms. What you’ll be doing Design, develop, and maintain high-performance, scalable web applications using Next.js / React.js on the frontend and Node.js (NestJS / ExpressJS) on the backend. Build customer-facing UIs and backend services to support divers",
    "score": 79
   },
   {
@@ -843,6 +843,54 @@
    "score": 71
   },
   {
+   "key": "greenhouse:databricks:8461163002",
+   "company": "Databricks",
+   "title": "Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
+   "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Indiana; Los Angeles, California; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C.; Remote - Texas",
+   "where": "remote-india",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461163002",
+   "postedAt": "2026-03-12",
+   "source": "greenhouse:databricks",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "javascript",
+    "typescript"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "java"
+   ],
+   "years": "5+ years",
+   "snippet": "CSQ127R318 Please note: This role is part of the Professional Services team and requires 25% travel to customer sites as needed. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong Engineer with demonstrated proficiency in programming ",
+   "score": 71
+  },
+  {
+   "key": "greenhouse:databricks:8971681002",
+   "company": "Databricks",
+   "title": "Senior Forward Deployed Engineer (Retail)",
+   "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin; Remote - California",
+   "where": "remote-india",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
+   "postedAt": "2026-12-07",
+   "source": "greenhouse:databricks",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "javascript",
+    "typescript"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "java"
+   ],
+   "years": "5+ years",
+   "snippet": "CSQ427R168 Please note: This role is part of the Professional Services team and requires 25% travel to customer sites as needed. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong Engineer with demonstrated proficiency in programming ",
+   "score": 71
+  },
+  {
    "key": "greenhouse:databricks:8876680002",
    "company": "Databricks",
    "title": "Senior Forward Deployed Engineer (Sr FDE)",
@@ -1037,12 +1085,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779220003",
+   "key": "greenhouse:sezzle:7779204003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779220003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1057,8 +1105,8 @@
     "go",
     "python"
    ],
-   "years": "8+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
+   "years": "7+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
    "score": 71
   },
   {
@@ -1456,12 +1504,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725284003",
+   "key": "greenhouse:sezzle:7725283003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725284003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725283003",
    "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1480,12 +1528,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031666003",
+   "key": "greenhouse:sezzle:8031663003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031666003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031663003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -2207,31 +2255,6 @@
    ],
    "years": "5+ years",
    "snippet": "We work directly with state-owned distribution and transmission electricity utilities to transform their decades of fragmented operational data into deployable, decision-grade intelligence. As a Senior Full Stack Engineer, you will play a central role in designing, developing, and scaling Pravāh's AI-driven grid intelligence platform end-to-end, from interactive frontends that make complex energy data actionable, to backend services that power real-time forecasting and grid analytics for some of India's largest utilities. - Design and implement high-performance web applications using TypeScrip",
-   "score": 44
-  },
-  {
-   "key": "ashby:oaknorth:bad0d11f-9d31-4fdc-9b0c-e53c53427958",
-   "company": "oaknorth",
-   "title": "Software Engineer (Application Security)",
-   "location": "Gurugram; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958",
-   "postedAt": "2026-12-01",
-   "source": "ashby:oaknorth",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "full stack",
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "java",
-    "python",
-    "c#"
-   ],
-   "years": null,
-   "snippet": "Since 2015, we've lent over $21 billion across the UK and US, helped create more than 58,000 new homes and 36,000 new jobs, and supported hundreds of thousands of personal savers — all while driving economic growth in the markets we serve. - Build and improve our internal coding agent platforms, including remediation agents, by contributing specialist fixes, remediation patterns, evaluation cases and feedback on where agents succeed or fail. - Track remediation progress, including backlog reduction, SLA performance and risk reduction, and provide evidence for audit and regulatory requirements.",
    "score": 44
   },
   {
@@ -3235,22 +3258,25 @@
    "score": 23
   },
   {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4746961005",
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4764674005",
    "company": "Razorpay",
    "title": "Lead Software Development Engineer",
-   "location": "Bengaluru; Platforms | Bengaluru; Payments",
+   "location": "Bengaluru; Payments | Bengaluru; Platforms",
    "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
-   "postedAt": "2026-10-23",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
+   "postedAt": "2026-12-15",
    "source": "greenhouse:razorpaysoftwareprivatelimited",
    "tier": "B",
    "stack": [
     "full-stack"
    ],
    "otherStack": [
-    "scala"
+    "scala",
+    "golang",
+    "java",
+    "python"
    ],
-   "years": null,
+   "years": "5+ years",
    "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
    "score": 23
   },
