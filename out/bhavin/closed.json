@@ -1,23 +1,23 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-17T01:05:44.866Z",
+ "generatedAt": "2026-12-17T07:46:30.857Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 160,
- "newCount": 4,
+ "matchingNow": 158,
+ "newCount": 1,
  "closedCount": 1,
  "jobs": [
   {
-   "key": "greenhouse:databricks:8971681002",
+   "key": "ashby:techtorch:db625e79-1dc4-495e-8a16-aa0f4a962a2d",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16T18:24:11.915Z",
-   "company": "Databricks",
-   "title": "Senior Forward Deployed Engineer (Retail)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
-   "source": "greenhouse:databricks",
+   "lastSeen": "2026-12-17T01:05:44.866Z",
+   "company": "techtorch",
+   "title": "Forward Deployed Engineer ",
+   "url": "https://jobs.ashbyhq.com/techtorch/db625e79-1dc4-495e-8a16-aa0f4a962a2d",
+   "source": "ashby:techtorch",
    "closedOn": "2026-12-17"
   }
  ]

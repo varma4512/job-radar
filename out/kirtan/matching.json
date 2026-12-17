@@ -1,13 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-17T01:05:44.866Z",
+ "generatedAt": "2026-12-17T07:46:30.857Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 101,
- "newCount": 0,
+ "matchingNow": 103,
+ "newCount": 2,
  "closedCount": 0,
  "jobs": [
   {
@@ -345,6 +345,33 @@
    ],
    "years": "4+ years",
    "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. About the Team: The Email team owns the Email platform behind HighLevel's email experience, which powers 40M+ emails a day. We are responsible for: Email Platform: The Vue.js apps used to design, compose and send emails, plus the Node.js/NestJS services behind them. Email Statis",
+   "score": 84
+  },
+  {
+   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
+   "company": "HighLevel",
+   "title": "Sr. SDE (Forward Deployment Engineer)",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
+   "postedAt": "2026-12-17",
+   "source": "lever:gohighlevel",
+   "tier": "W",
+   "stack": [
+    "agentic",
+    "react",
+    "llm",
+    "rag",
+    "node.js",
+    "typescript"
+   ],
+   "otherStack": [
+    "scala",
+    "go",
+    "python"
+   ],
+   "years": "4-7 years",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our PeopleWe’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. As a Forward Deployed Engineer on Managed Agents, you own that outcome end to end - from a customer's workflow to a production agent to measurable results. What You'll Do:: Customer & Affiliate Deployments: Translate customer workflows (lead qualification, booking, follow-up, sup",
    "score": 84
   },
   {
@@ -1285,6 +1312,24 @@
    ],
    "years": null,
    "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. You will work as part of the Product Growt",
+   "score": 53
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/clera/jobs/founding-harness-engineer-2870614690",
+   "company": "Clera",
+   "title": "Founding Harness Engineer",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/clera/jobs/founding-harness-engineer-2870614690?utm_source=api",
+   "postedAt": "2026-12-17",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "llm"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "What We're Looking For Typically 4 to 10 or more years of relevant experience. Experience shipping tool-using LLM agents to production, beyond demos or thin prompt wrappers. Experience building evaluation and regression test harnesses for LLM or agent behavior. Compensation & Benefits Compensation is up to $60,000 USD annually. Location Fully remote, based in Latin America or Eastern Europe. Compensation Range: $60K Originally posted on Himalayas",
    "score": 53
   },
   {

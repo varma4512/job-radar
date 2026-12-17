@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-17T01:05:44.866Z",
+ "generatedAt": "2026-12-17T07:46:30.857Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 160,
- "newCount": 4,
+ "matchingNow": 158,
+ "newCount": 1,
  "closedCount": 1,
  "jobs": [
   {
@@ -442,29 +442,6 @@
    "score": 79
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/med-metrix/jobs/senior-software-engineer-remote-3883013416",
-   "company": "Med-Metrix",
-   "title": "Senior Software Engineer - Remote",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/med-metrix/jobs/senior-software-engineer-remote-3883013416?utm_source=api",
-   "postedAt": "2026-12-16",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "full stack",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "5 years",
-   "snippet": "Software-Engineer Full-Stack-Engineer Full-Stack-Developer Job Purpose The Senior Software Engineer – Full Stack will collaborate to define, design, and ship new features in a production application while simultaneously improving existing functionality. Full Remote, Required Hours: 6 PM - 3 AM IST Duties & Responsibilities Implement all aspects of application design, from initial concepts, spikes, coding, performance, security, scalability, code reviews, testing, and deployment. Write TypeScript, HTML, and SCSS utilizing Angular and rxjs that powers our front-end client applications Write more",
-   "score": 79
-  },
-  {
    "key": "recruitee:tether:2841880",
    "company": "Tether (Holepunch)",
    "title": "AI Research Engineer (Multi-Modal Agents)",
@@ -750,6 +727,29 @@
    ],
    "years": "4+ years",
    "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. The Threads & Composer team owns the inbox and composer surfaces, and the backend services that deliver and store those interactions.You’ll work across Node.js microservices, GCP-based infra (GKE, Pub/Sub, Cloud Tasks), and MongoDB/Firestore storage layers, ensuring every messag",
+   "score": 76
+  },
+  {
+   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
+   "company": "HighLevel",
+   "title": "Sr. SDE (Forward Deployment Engineer)",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
+   "postedAt": "2026-12-17",
+   "source": "lever:gohighlevel",
+   "tier": "W",
+   "stack": [
+    "node.js",
+    "typescript"
+   ],
+   "otherStack": [
+    "scala",
+    "go",
+    "python"
+   ],
+   "years": "4-7 years",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our PeopleWe’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. As a Forward Deployed Engineer on Managed Agents, you own that outcome end to end - from a customer's workflow to a production agent to measurable results. What You'll Do:: Customer & Affiliate Deployments: Translate customer workflows (lead qualification, booking, follow-up, sup",
    "score": 76
   },
   {
@@ -1503,28 +1503,6 @@
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/fortive/jobs/senior-software-engineer",
-   "company": "Fortive",
-   "title": "Senior Software Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/fortive/jobs/senior-software-engineer?utm_source=api",
-   "postedAt": "2026-12-16",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    ".net",
-    "scala",
-    "c#"
-   ],
-   "years": "6+ years",
-   "snippet": "Software-Engineer Cloud-Software-Engineer Backend-Engineer .NET-Developer Senior Software Engineer - .NET, AWS, Microservices and AI Role Overview We are looking for an experienced and hands-on Senior Software Engineer with strong expertise in .NET, AWS, microservices, and AI-enabled application development . The role requires close collaboration with Product, UX, QA, Architecture, Infrastructure, Operations, Mobile, and customer-facing teams. The ideal candidate has 6+ years of software-development experience , strong engineering fundamentals, practical AWS knowledge, and experience integrati",
-   "score": 63
-  },
-  {
    "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer",
    "company": "Dropbox",
    "title": "Senior Backend Product Software Engineer",
@@ -2002,29 +1980,6 @@
    ],
    "years": "5+ year",
    "snippet": "This position will require you to work in close concert, as part of a larger geographically distant team where you will be required to share your insights to drive a better process. - 5+ year of software development and 3+ years of Python development experience - 1+ Ruby experience preferred - 3+ years of experience with web frameworks (preferred: Rails or Rack, Django) - 1+ years of Angular, React, or Vue.js - Demonstrated experience with AWS Services (services preferred: Lambda, SQS, S3) - Experience working in a software product driven environment - Demonstrable knowledge of front-end techn",
-   "score": 44
-  },
-  {
-   "key": "ashby:techtorch:db625e79-1dc4-495e-8a16-aa0f4a962a2d",
-   "company": "techtorch",
-   "title": "Forward Deployed Engineer ",
-   "location": "India; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/techtorch/db625e79-1dc4-495e-8a16-aa0f4a962a2d",
-   "postedAt": "2026-10-23",
-   "source": "ashby:techtorch",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "full-stack",
-    "full stack",
-    "langgraph"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": "5 years",
-   "snippet": "You map the problem, structure the solution, and own the outcome from end to end. - Translate ambiguous client requirements into clear designs and communicate trade-offs to both technical and business audiences. Must Have Minimum 5 years of hands-on professional experience in data engineering, full-stack AI Product development, or related software engineering roles, with a proven track record of delivering production-grade solutions. - Hands-on data pipeline experience — ETL/ELT design across batch and incremental loads, built and maintained in production (not just SQL scripts on a schedule). ",
    "score": 44
   },
   {
