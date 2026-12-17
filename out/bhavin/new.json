@@ -1,44 +1,45 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-16T18:24:11.915Z",
+ "generatedAt": "2026-12-17T01:05:44.866Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 159,
- "newCount": 10,
- "closedCount": 0,
+ "matchingNow": 160,
+ "newCount": 4,
+ "closedCount": 1,
  "jobs": [
   {
-   "key": "ashby:openai:bf036b23-cd23-46d0-a02f-4b1483f4698a",
-   "company": "OpenAI",
-   "title": "Applied AI Engineer",
-   "location": "Delhi, India; Mumbai, India; Bangalore - Remote; India",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/med-metrix/jobs/senior-software-engineer-remote-3883013416",
+   "company": "Med-Metrix",
+   "title": "Senior Software Engineer - Remote",
+   "location": "India",
    "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a",
-   "postedAt": "2026-12-03",
-   "source": "ashby:openai",
-   "via": "iris",
-   "tier": "I",
+   "url": "https://himalayas.app/companies/med-metrix/jobs/senior-software-engineer-remote-3883013416?utm_source=api",
+   "postedAt": "2026-12-16",
+   "source": "Himalayas",
+   "tier": "board",
    "stack": [
-    "javascript",
-    "typescript"
+    "full-stack",
+    "full stack",
+    "typescript",
+    "node.js"
    ],
    "otherStack": [
-    "python"
+    "scala"
    ],
-   "years": null,
-   "snippet": "Enterprise deployments are defined by complexity rather than any one industry: existing architectures, diverse data environments, security and governance requirements, multiple stakeholder groups, and organization-wide change. As an Applied AI Engineer you will partner directly with leading organizations to design, build, and deploy AI systems that deliver measurable business outcomes. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees - Design, build, and deploy AI systems that solve important customer problems and produce measurable b",
-   "score": 71
+   "years": "5 years",
+   "snippet": "Software-Engineer Full-Stack-Engineer Full-Stack-Developer Job Purpose The Senior Software Engineer – Full Stack will collaborate to define, design, and ship new features in a production application while simultaneously improving existing functionality. Full Remote, Required Hours: 6 PM - 3 AM IST Duties & Responsibilities Implement all aspects of application design, from initial concepts, spikes, coding, performance, security, scalability, code reviews, testing, and deployment. Write TypeScript, HTML, and SCSS utilizing Angular and rxjs that powers our front-end client applications Write more",
+   "score": 79
   },
   {
-   "key": "greenhouse:sezzle:7779216003",
+   "key": "greenhouse:sezzle:7779220003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779216003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779220003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -53,61 +54,17 @@
     "go",
     "python"
    ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "years": "8+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
    "score": 71
   },
   {
-   "key": "greenhouse:mariadbplc:4960499101",
-   "company": "MariaDB plc",
-   "title": "Senior Data Analytics Engineer",
-   "location": "Remote - India; Remote - Bulgaria ",
-   "where": "remote-india",
-   "url": "https://job-boards.eu.greenhouse.io/mariadbplc/jobs/4960499101",
-   "postedAt": "2026-09-30",
-   "source": "greenhouse:mariadbplc",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": "7+ years",
-   "snippet": "Whether you’re checking your bank account, buying a coffee, shopping online, making a phone call, listening to music, taking out a loan or ordering takeout – MariaDB is the backbone of applications used everyday. With massive reach through Linux distributions, enterprise deployments and public clouds, MariaDB is uniquely positioned as the leading database for modern application development. Day to day, you'll write sophisticated SQL in BigQuery and MariaDB, architect and build automation and tooling in Python and FastAPI, and use AI-powered development tools like Windsurf, Gemini, and Claude a",
-   "score": 63
-  },
-  {
-   "key": "ashby:openai:28cd6fe2-4096-426b-8b08-52a66458e2c6",
-   "company": "OpenAI",
-   "title": "Applied AI Architect",
-   "location": "Delhi, India; Mumbai, India; Bangalore - Remote; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/openai/28cd6fe2-4096-426b-8b08-52a66458e2c6",
-   "postedAt": "2025-11-17",
-   "source": "ashby:openai",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "go"
-   ],
-   "years": null,
-   "snippet": "The team brings together technical strategy, customer partnership, and practical deployment expertise, working closely with Sales, Product, Engineering, Research, and specialist delivery teams. You will remain accountable for the technical outcome while bringing in the right specialists across deployment, implementation, enablement, security, product, and partners to provide deeper expertise and execute work where needed. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees - Serve as the primary technical advisor and long-term technical ",
-   "score": 63
-  },
-  {
-   "key": "greenhouse:sezzle:7725282003",
+   "key": "greenhouse:sezzle:7725284003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725282003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725284003",
    "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -126,119 +83,26 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031666003",
-   "company": "Sezzle",
-   "title": "Senior Software Engineer, Security Platform",
-   "location": "India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/fortive/jobs/senior-software-engineer",
+   "company": "Fortive",
+   "title": "Senior Software Engineer",
+   "location": "India",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031666003",
-   "postedAt": "2026-10-14",
-   "source": "greenhouse:sezzle",
-   "via": "iris",
-   "tier": "I",
+   "url": "https://himalayas.app/companies/fortive/jobs/senior-software-engineer?utm_source=api",
+   "postedAt": "2026-12-16",
+   "source": "Himalayas",
+   "tier": "board",
    "stack": [
     "typescript"
    ],
    "otherStack": [
-    "go",
-    "python",
-    "golang"
-   ],
-   "years": "6+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
-   "score": 63
-  },
-  {
-   "key": "ashby:oaknorth:bad0d11f-9d31-4fdc-9b0c-e53c53427958",
-   "company": "oaknorth",
-   "title": "Software Engineer (Application Security)",
-   "location": "Gurugram; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958",
-   "postedAt": "2026-12-01",
-   "source": "ashby:oaknorth",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "full stack",
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "java",
-    "python",
+    ".net",
+    "scala",
     "c#"
    ],
-   "years": null,
-   "snippet": "Since 2015, we've lent over $21 billion across the UK and US, helped create more than 58,000 new homes and 36,000 new jobs, and supported hundreds of thousands of personal savers — all while driving economic growth in the markets we serve. - Build and improve our internal coding agent platforms, including remediation agents, by contributing specialist fixes, remediation patterns, evaluation cases and feedback on where agents succeed or fail. - Track remediation progress, including backlog reduction, SLA performance and risk reduction, and provide evidence for audit and regulatory requirements.",
-   "score": 44
-  },
-  {
-   "key": "ashby:kaigentic:145122b7-f76e-47f3-8424-c925af5ccd57",
-   "company": "kaigentic",
-   "title": "Software Development Engineer III",
-   "location": "Bengaluru, India; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/kaigentic/145122b7-f76e-47f3-8424-c925af5ccd57",
-   "postedAt": "2026-05-18",
-   "source": "ashby:kaigentic",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "langgraph"
-   ],
-   "otherStack": [
-    "go",
-    "python"
-   ],
-   "years": null,
-   "snippet": "Headquartered in Singapore with teams in India and Japan, our software platform helps large organizations evolve as fast as technology itself by turning the tacit know-how locked inside their people into safe, governed, AI-powered operations. The outcome is an enterprise that continuously improves. - Progressive years of experience building production backend or infrastructure systems; expert AI-native development capability (mandatory) - Distributed systems at scale; observability and tracing systems gRPC and service mesh architectures; experience with state management in distributed environm",
-   "score": 28
-  },
-  {
-   "key": "ashby:neuralconcept:d55dc112-aa6c-49ae-a088-20c4ecef6fc8",
-   "company": "neuralconcept",
-   "title": "Platform Engineer - Release and Distribution",
-   "location": "Pune; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/neuralconcept/d55dc112-aa6c-49ae-a088-20c4ecef6fc8",
-   "postedAt": "2026-11-24",
-   "source": "ashby:neuralconcept",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "node"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "PLATFORM ENGINEER - RELEASE AND DISTRIBUTION Location: Pune, India or Lausanne, Switzerland You will build the tooling that makes customer installs predictable: a clear contract of what customer IT must prepare, checks that validate their infrastructure before we start, release artifacts we can trust, and sign-off tests that catch problems before handover. They must still work when customer IT runs them with restricted permissions or folds them into their own modules. - Turn prerequisites into a contract: a precise list of what customer IT must prepare (node pools and sizing, subnets and IP ra",
-   "score": 28
-  },
-  {
-   "key": "greenhouse:techgrovebybanyansoftware:5175909007",
-   "company": "TechGrove by Banyan Software",
-   "title": "Senior Principal Engineer",
-   "location": "Bengaluru, India; Bengaluru, India",
-   "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/techgrovebybanyansoftware/jobs/5175909007",
-   "postedAt": "2026-07-01",
-   "source": "greenhouse:techgrovebybanyansoftware",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    ".net",
-    "python",
-    "java"
-   ],
-   "years": "10+ years",
-   "snippet": "TechGrove is the Centre of Excellence for Banyan Software, based in Chennai, India. TechGrove brings together India’s deep pool of technical talent with Banyan’s long-term approach to growth, creating a trusted, developer-focused environment where people can do their best work. Pods are delivered from Banyan’s India-based TechGrove. Lead AI-native development: Define how the pod uses agentic tooling such as Claude Code across the SDLC, establishing patterns for AI-assisted design, implementation, testing, and review that maximize velocity while protecting quality and security. Partner with the",
-   "score": 28
+   "years": "6+ years",
+   "snippet": "Software-Engineer Cloud-Software-Engineer Backend-Engineer .NET-Developer Senior Software Engineer - .NET, AWS, Microservices and AI Role Overview We are looking for an experienced and hands-on Senior Software Engineer with strong expertise in .NET, AWS, microservices, and AI-enabled application development . The role requires close collaboration with Product, UX, QA, Architecture, Infrastructure, Operations, Mobile, and customer-facing teams. The ideal candidate has 6+ years of software-development experience , strong engineering fundamentals, practical AWS knowledge, and experience integrati",
+   "score": 63
   }
  ]
 }

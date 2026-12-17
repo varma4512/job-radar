@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-16T18:24:11.915Z",
+ "generatedAt": "2026-12-17T01:05:44.866Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 159,
- "newCount": 10,
- "closedCount": 0,
+ "matchingNow": 160,
+ "newCount": 4,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -442,6 +442,29 @@
    "score": 79
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/med-metrix/jobs/senior-software-engineer-remote-3883013416",
+   "company": "Med-Metrix",
+   "title": "Senior Software Engineer - Remote",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/med-metrix/jobs/senior-software-engineer-remote-3883013416?utm_source=api",
+   "postedAt": "2026-12-16",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "full stack",
+    "typescript",
+    "node.js"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": "5 years",
+   "snippet": "Software-Engineer Full-Stack-Engineer Full-Stack-Developer Job Purpose The Senior Software Engineer – Full Stack will collaborate to define, design, and ship new features in a production application while simultaneously improving existing functionality. Full Remote, Required Hours: 6 PM - 3 AM IST Duties & Responsibilities Implement all aspects of application design, from initial concepts, spikes, coding, performance, security, scalability, code reviews, testing, and deployment. Write TypeScript, HTML, and SCSS utilizing Angular and rxjs that powers our front-end client applications Write more",
+   "score": 79
+  },
+  {
    "key": "recruitee:tether:2841880",
    "company": "Tether (Holepunch)",
    "title": "AI Research Engineer (Multi-Modal Agents)",
@@ -820,30 +843,6 @@
    "score": 71
   },
   {
-   "key": "greenhouse:databricks:8971681002",
-   "company": "Databricks",
-   "title": "Senior Forward Deployed Engineer (Retail)",
-   "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin; Remote - California",
-   "where": "remote-india",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
-   "postedAt": "2026-12-07",
-   "source": "greenhouse:databricks",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java"
-   ],
-   "years": "5+ years",
-   "snippet": "CSQ427R168 Please note: This role is part of the Professional Services team and requires 25% travel to customer sites as needed. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 5+ years experience in software engineering, data engineering, or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong Engineer with demonstrated proficiency in programming ",
-   "score": 71
-  },
-  {
    "key": "greenhouse:databricks:8876680002",
    "company": "Databricks",
    "title": "Senior Forward Deployed Engineer (Sr FDE)",
@@ -1038,12 +1037,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779216003",
+   "key": "greenhouse:sezzle:7779220003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779216003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779220003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1058,8 +1057,8 @@
     "go",
     "python"
    ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "years": "8+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
    "score": 71
   },
   {
@@ -1457,12 +1456,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725282003",
+   "key": "greenhouse:sezzle:7725284003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725282003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725284003",
    "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1484,7 +1483,7 @@
    "key": "greenhouse:sezzle:8031666003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031666003",
    "postedAt": "2026-10-14",
@@ -1501,6 +1500,28 @@
    ],
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/fortive/jobs/senior-software-engineer",
+   "company": "Fortive",
+   "title": "Senior Software Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/fortive/jobs/senior-software-engineer?utm_source=api",
+   "postedAt": "2026-12-16",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "typescript"
+   ],
+   "otherStack": [
+    ".net",
+    "scala",
+    "c#"
+   ],
+   "years": "6+ years",
+   "snippet": "Software-Engineer Cloud-Software-Engineer Backend-Engineer .NET-Developer Senior Software Engineer - .NET, AWS, Microservices and AI Role Overview We are looking for an experienced and hands-on Senior Software Engineer with strong expertise in .NET, AWS, microservices, and AI-enabled application development . The role requires close collaboration with Product, UX, QA, Architecture, Infrastructure, Operations, Mobile, and customer-facing teams. The ideal candidate has 6+ years of software-development experience , strong engineering fundamentals, practical AWS knowledge, and experience integrati",
    "score": 63
   },
   {
@@ -3259,25 +3280,22 @@
    "score": 23
   },
   {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4764674005",
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4746961005",
    "company": "Razorpay",
    "title": "Lead Software Development Engineer",
-   "location": "Bengaluru; Payments | Bengaluru; Platforms",
+   "location": "Bengaluru; Platforms | Bengaluru; Payments",
    "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
-   "postedAt": "2026-12-15",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
+   "postedAt": "2026-10-23",
    "source": "greenhouse:razorpaysoftwareprivatelimited",
    "tier": "B",
    "stack": [
     "full-stack"
    ],
    "otherStack": [
-    "scala",
-    "golang",
-    "java",
-    "python"
+    "scala"
    ],
-   "years": "5+ years",
+   "years": null,
    "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
    "score": 23
   },
