@@ -1,47 +1,22 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-18T07:13:58.467Z",
+ "generatedAt": "2026-12-18T14:26:24.806Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 154,
- "newCount": 3,
- "closedCount": 3,
+ "newCount": 2,
+ "closedCount": 1,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python",
-   "company": "Opinov8",
-   "title": "Senior Software Engineer (Node.js/Python)",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api",
-   "postedAt": "2026-12-18",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "node.js",
-    "nodejs",
-    "typescript",
-    "express",
-    "nestjs"
-   ],
-   "otherStack": [
-    "python",
-    "scala"
-   ],
-   "years": "7 + years",
-   "snippet": "Backend-Engineer Software-Engineer NodeJS-Developer Python-Developer Node.Js-Engineer Python-Engineer Python-Software-Engineer PROJECT OVERVIEW Our client builds some of the world's most powerful electric motorcycles — championship-winning bikes engineered to outperform traditional combustion engines. Based in Barcelona and growing fast, they're a category leader on a mission to make premium motorcycles more sustainable, cutting plastic and CO2 pollution without compromising on performance, design, or the emotional experience riders expect. You'd be helping build the backend and AI systems pow",
-   "score": 69
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-microsoft-power-automate",
-   "company": "Nagarro",
-   "title": "Associate Staff Engineer (Microsoft Power Automate)",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/exavalu/jobs/sr-developer-azure-app",
+   "company": "Exavalu",
+   "title": "Sr. Developer Azure App",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-microsoft-power-automate?utm_source=api",
+   "url": "https://himalayas.app/companies/exavalu/jobs/sr-developer-azure-app?utm_source=api",
    "postedAt": "2026-12-18",
    "source": "Himalayas",
    "tier": "board",
@@ -49,35 +24,33 @@
     "javascript"
    ],
    "otherStack": [
+    "scala",
     "c#",
-    "scala"
+    ".net"
    ],
-   "years": "4+ years",
-   "snippet": "Software-Engineer Power-Platform-Engineer Application-Developer Integration-Engineer Cloud-Engineer Requirements Experience : 4+ years Strong hands-on experience in Microsoft Power Platform development, designing and delivering enterprise-grade solutions. Strong experience with Microsoft Power Automate for developing complex workflows, business process automation, and automated integrations. Strong experience with Power Apps, including Canvas Apps and Model-Driven Apps development. Hands-on experience with Microsoft Copilot Studio, including developing and customizing intelligent agents and Co",
+   "years": "8 years",
+   "snippet": "Azure-Integration-Developer Cloud-Integration-Developer Azure-Developer Integration-Architect Cloud-Solution-Architect This is a remote position. Overview : We are seeking a highly experienced Senior Azure Integration Developer to lead the architecture, design, and implementation of enterprise-scale cloud integration solutions. With over 8 years of IT experience and extensive hands-on exposure to Azure integration technologies, you will be responsible for defining integration strategies, developing scalable and secure solutions, establishing engineering best practices, and mentoring developmen",
    "score": 63
   },
   {
-   "key": "ashby:nightfall-ai:e52933cf-a0e5-4158-95e2-6d8f2b32ae8f",
-   "company": "Nightfall AI",
-   "title": "Senior Backend Engineer, AI Platform",
-   "location": "Bengaluru; India",
+   "key": "greenhouse:bitwarden:8237396003",
+   "company": "Bitwarden",
+   "title": "Senior Software Engineer (Autofill Coverage)",
+   "location": "Noida; Noida",
    "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/nightfall-ai/e52933cf-a0e5-4158-95e2-6d8f2b32ae8f",
+   "url": "https://bitwarden.com/careers/8237396003/?gh_jid=8237396003",
    "postedAt": "2026-12-18",
-   "source": "ashby:nightfall-ai",
-   "tier": "B",
+   "source": "greenhouse:bitwarden",
+   "tier": "W",
    "stack": [
+    "typescript",
+    "javascript",
     "node.js"
    ],
-   "otherStack": [
-    "scala",
-    "python",
-    "go",
-    "java"
-   ],
-   "years": "8+ years",
-   "snippet": "As a Senior Backend Software Engineer at Nightfall, you’ll enable us to deliver our platform reliably, securely, and at a massive scale. - Architecting distributed systems reliability and scale across microservices, datastores, real-time data ingestion pipelines, and ML inference services Requirements - Experience running scalable (thousands of RPS) and reliable (four 9’s) systems. - Proven experience with building complex distributed systems scaling to substantial data volumes such as several TBs per day, or millions of users with production quality deployment, low latency microservices servi",
-   "score": 23
+   "otherStack": [],
+   "years": "5–8 years",
+   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. Build assistive tooling that speeds up rule authoring, with a human always reviewing and approving the result. WHAT YOU BRING Overall Experience: 5–8 years building and operating production software, with a track record of owning substantial, technically demanding work end to end as an individual contributor. Expertise – TypeScript or JavaScript, and Node.js – The DOM, HTML forms, and CSS selectors, including how real-world pages diverge from sp",
+   "score": 49
   }
  ]
 }

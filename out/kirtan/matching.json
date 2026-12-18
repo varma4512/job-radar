@@ -1,13 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-18T07:13:58.467Z",
+ "generatedAt": "2026-12-18T14:26:24.806Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 99,
- "newCount": 0,
+ "matchingNow": 100,
+ "newCount": 1,
  "closedCount": 1,
  "jobs": [
   {
@@ -60,28 +60,6 @@
    ],
    "years": "3 -6 years",
    "snippet": "Role: Senior Backend Engineer - Search & Recommendations Team: Commerce - Recommendations & Merchandising Experience: 3 -6 years building production systems at scale Location: Remote (India) Employment type: Full-time Role Overview We are looking for experienced Senior Software Engineers who can independently own the design, development, and delivery of scalable software solutions with minimal guidance. While both roles require strong software engineering fundamentals and technical leadership, each focuses on a distinct area: Track A – Backend & Search Engineering: Build and optimize high-thro",
-   "score": 94
-  },
-  {
-   "key": "ashby:kantiv:09204463-408e-4673-9ce7-82c22741497d",
-   "company": "Kantiv",
-   "title": "Senior AI Engineer - Chat & Agent Systems",
-   "location": "Remote - India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/kantiv/09204463-408e-4673-9ce7-82c22741497d",
-   "postedAt": "2026-10-30",
-   "source": "ashby:kantiv",
-   "tier": "A",
-   "stack": [
-    "agentic",
-    "llm",
-    "langgraph"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": "4–5 years",
-   "snippet": "We’re looking for a strong AI engineer with roughly 4–5 years of experience to play a central role in our chat team. This is a hands-on role for someone who combines strong programming fundamentals with practical experience building agentic systems. - Turn product requirements into simple, maintainable system designs. - Approximately 4–5 years of professional software engineering experience. - Strong programming fundamentals and consistently sound engineering judgment. - Experience designing, delivering, and operating production systems. - Experience writing effective automated tests with tool",
    "score": 94
   },
   {
@@ -244,6 +222,33 @@
    ],
    "years": "4+ years",
    "snippet": "Since we are in compliance, verifiable results, provable outcomes, and robust guardrails are all critical aspects of our AI feature development. You have hands-on experience designing and delivering AI applications, managing agents, and optimizing vector databases. You understand that the customer experience is critical, and AI features must deliver business value in order to be worthwhile. Spec-Driven Development: Partner closely with product managers to translate industry requirements into technical specifications, utilizing spec-driven development to build reliable AI features. Backend Arch",
+   "score": 84
+  },
+  {
+   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
+   "company": "HighLevel",
+   "title": "Forward Deployed Engineer(Managed Agents)",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
+   "postedAt": "2026-12-17",
+   "source": "lever:gohighlevel",
+   "tier": "W",
+   "stack": [
+    "agentic",
+    "react",
+    "llm",
+    "rag",
+    "node.js",
+    "typescript"
+   ],
+   "otherStack": [
+    "scala",
+    "go",
+    "python"
+   ],
+   "years": "4-7 years",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our PeopleWe’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. As a Forward Deployed Engineer on Managed Agents, you own that outcome end to end - from a customer's workflow to a production agent to measurable results. What You'll Do:: Customer & Affiliate Deployments: Translate customer workflows (lead qualification, booking, follow-up, sup",
    "score": 84
   },
   {
@@ -853,6 +858,27 @@
    "score": 69
   },
   {
+   "key": "lever:gohighlevel:13c8402f-8cf0-4b09-b666-43e71b8b525e",
+   "company": "HighLevel",
+   "title": "Software Development Engineer - Backend",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/gohighlevel/13c8402f-8cf0-4b09-b666-43e71b8b525e",
+   "postedAt": "2026-09-09",
+   "source": "lever:gohighlevel",
+   "tier": "W",
+   "stack": [
+    "agentic"
+   ],
+   "otherStack": [
+    "scala",
+    "go"
+   ],
+   "years": "2+ years",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. About the Role:: We're building a global commerce platform to power $1T+ in annual transactions for millions of SMEs. You'll define event contracts, data policies, and consistency guarantees to ensure every transaction is correct by design, traceable, and delightful at scale. Re",
+   "score": 68
+  },
+  {
    "key": "ashby:sophos:f34c05ba-361c-4096-9982-1541ac8b4ed1",
    "company": "Sophos",
    "title": "Senior Identity Engineer",
@@ -1255,7 +1281,7 @@
    ],
    "otherStack": [],
    "years": "4–8 years",
-   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise- UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and handling flak",
+   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and handling flaky",
    "score": 49
   },
   {

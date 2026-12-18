@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-18T07:13:58.467Z",
+ "generatedAt": "2026-12-18T14:26:24.806Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 154,
- "newCount": 3,
- "closedCount": 3,
+ "newCount": 2,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -477,26 +477,6 @@
    "score": 78
   },
   {
-   "key": "ashby:kantiv:09204463-408e-4673-9ce7-82c22741497d",
-   "company": "Kantiv",
-   "title": "Senior AI Engineer - Chat & Agent Systems",
-   "location": "Remote - India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/kantiv/09204463-408e-4673-9ce7-82c22741497d",
-   "postedAt": "2026-10-30",
-   "source": "ashby:kantiv",
-   "tier": "A",
-   "stack": [
-    "langgraph"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": "4–5 years",
-   "snippet": "We’re looking for a strong AI engineer with roughly 4–5 years of experience to play a central role in our chat team. This is a hands-on role for someone who combines strong programming fundamentals with practical experience building agentic systems. - Turn product requirements into simple, maintainable system designs. - Approximately 4–5 years of professional software engineering experience. - Strong programming fundamentals and consistently sound engineering judgment. - Experience designing, delivering, and operating production systems. - Experience writing effective automated tests with tool",
-   "score": 78
-  },
-  {
    "key": "ashby:diagrid:ac563b95-4910-4124-9441-ef0f8cf3d2c5",
    "company": "Diagrid",
    "title": "Senior Software Engineer",
@@ -614,6 +594,29 @@
    ],
    "years": "4+ years",
    "snippet": "Since we are in compliance, verifiable results, provable outcomes, and robust guardrails are all critical aspects of our AI feature development. You have hands-on experience designing and delivering AI applications, managing agents, and optimizing vector databases. You understand that the customer experience is critical, and AI features must deliver business value in order to be worthwhile. Spec-Driven Development: Partner closely with product managers to translate industry requirements into technical specifications, utilizing spec-driven development to build reliable AI features. Backend Arch",
+   "score": 76
+  },
+  {
+   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
+   "company": "HighLevel",
+   "title": "Forward Deployed Engineer(Managed Agents)",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
+   "postedAt": "2026-12-17",
+   "source": "lever:gohighlevel",
+   "tier": "W",
+   "stack": [
+    "node.js",
+    "typescript"
+   ],
+   "otherStack": [
+    "scala",
+    "go",
+    "python"
+   ],
+   "years": "4-7 years",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our PeopleWe’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. As a Forward Deployed Engineer on Managed Agents, you own that outcome end to end - from a customer's workflow to a production agent to measurable results. What You'll Do:: Customer & Affiliate Deployments: Translate customer workflows (lead qualification, booking, follow-up, sup",
    "score": 76
   },
   {
@@ -990,12 +993,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779204003",
+   "key": "greenhouse:sezzle:7779219003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779219003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1010,8 +1013,8 @@
     "go",
     "python"
    ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "years": "8+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
    "score": 71
   },
   {
@@ -1079,31 +1082,6 @@
    ],
    "years": "7+ years",
    "snippet": "Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse. Ask why the work exists, then decide whether the right answer is an AI agent, traditional automation, a process change, or eliminating the process. Redesign how the work gets done end to end rather than automating the existing steps, and recommend against building when the case isn't there. Your Professional Qualifications 7+ years of software engineering experien",
-   "score": 69
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python",
-   "company": "Opinov8",
-   "title": "Senior Software Engineer (Node.js/Python)",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api",
-   "postedAt": "2026-12-18",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "node.js",
-    "nodejs",
-    "typescript",
-    "express",
-    "nestjs"
-   ],
-   "otherStack": [
-    "python",
-    "scala"
-   ],
-   "years": "7 + years",
-   "snippet": "Backend-Engineer Software-Engineer NodeJS-Developer Python-Developer Node.Js-Engineer Python-Engineer Python-Software-Engineer PROJECT OVERVIEW Our client builds some of the world's most powerful electric motorcycles — championship-winning bikes engineered to outperform traditional combustion engines. Based in Barcelona and growing fast, they're a category leader on a mission to make premium motorcycles more sustainable, cutting plastic and CO2 pollution without compromising on performance, design, or the emotional experience riders expect. You'd be helping build the backend and AI systems pow",
    "score": 69
   },
   {
@@ -1414,12 +1392,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725283003",
+   "key": "greenhouse:sezzle:7725280003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725283003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725280003",
    "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1438,12 +1416,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031666003",
+   "key": "greenhouse:sezzle:8031670003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031666003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1461,12 +1439,12 @@
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-microsoft-power-automate",
-   "company": "Nagarro",
-   "title": "Associate Staff Engineer (Microsoft Power Automate)",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/exavalu/jobs/sr-developer-azure-app",
+   "company": "Exavalu",
+   "title": "Sr. Developer Azure App",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-microsoft-power-automate?utm_source=api",
+   "url": "https://himalayas.app/companies/exavalu/jobs/sr-developer-azure-app?utm_source=api",
    "postedAt": "2026-12-18",
    "source": "Himalayas",
    "tier": "board",
@@ -1474,11 +1452,12 @@
     "javascript"
    ],
    "otherStack": [
+    "scala",
     "c#",
-    "scala"
+    ".net"
    ],
-   "years": "4+ years",
-   "snippet": "Software-Engineer Power-Platform-Engineer Application-Developer Integration-Engineer Cloud-Engineer Requirements Experience : 4+ years Strong hands-on experience in Microsoft Power Platform development, designing and delivering enterprise-grade solutions. Strong experience with Microsoft Power Automate for developing complex workflows, business process automation, and automated integrations. Strong experience with Power Apps, including Canvas Apps and Model-Driven Apps development. Hands-on experience with Microsoft Copilot Studio, including developing and customizing intelligent agents and Co",
+   "years": "8 years",
+   "snippet": "Azure-Integration-Developer Cloud-Integration-Developer Azure-Developer Integration-Architect Cloud-Solution-Architect This is a remote position. Overview : We are seeking a highly experienced Senior Azure Integration Developer to lead the architecture, design, and implementation of enterprise-scale cloud integration solutions. With over 8 years of IT experience and extensive hands-on exposure to Azure integration technologies, you will be responsible for defining integration strategies, developing scalable and secure solutions, establishing engineering best practices, and mentoring developmen",
    "score": 63
   },
   {
@@ -1847,6 +1826,26 @@
    "score": 53
   },
   {
+   "key": "greenhouse:bitwarden:8237396003",
+   "company": "Bitwarden",
+   "title": "Senior Software Engineer (Autofill Coverage)",
+   "location": "Noida; Noida",
+   "where": "india-office",
+   "url": "https://bitwarden.com/careers/8237396003/?gh_jid=8237396003",
+   "postedAt": "2026-12-18",
+   "source": "greenhouse:bitwarden",
+   "tier": "W",
+   "stack": [
+    "typescript",
+    "javascript",
+    "node.js"
+   ],
+   "otherStack": [],
+   "years": "5–8 years",
+   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. Build assistive tooling that speeds up rule authoring, with a human always reviewing and approving the result. WHAT YOU BRING Overall Experience: 5–8 years building and operating production software, with a track record of owning substantial, technically demanding work end to end as an individual contributor. Expertise – TypeScript or JavaScript, and Node.js – The DOM, HTML forms, and CSS selectors, including how real-world pages diverge from sp",
+   "score": 49
+  },
+  {
    "key": "greenhouse:bitwarden:7886272003",
    "company": "Bitwarden",
    "title": "Senior Software Engineer - Automation (AutoFill Coverage)",
@@ -1863,7 +1862,7 @@
    ],
    "otherStack": [],
    "years": "4–8 years",
-   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise- UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and handling flak",
+   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and handling flaky",
    "score": 49
   },
   {
@@ -3164,25 +3163,22 @@
    "score": 23
   },
   {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4764674005",
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4746961005",
    "company": "Razorpay",
    "title": "Lead Software Development Engineer",
-   "location": "Bengaluru; Payments | Bengaluru; Platforms",
+   "location": "Bengaluru; Platforms | Bengaluru; Payments",
    "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
-   "postedAt": "2026-12-15",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
+   "postedAt": "2026-10-23",
    "source": "greenhouse:razorpaysoftwareprivatelimited",
    "tier": "B",
    "stack": [
     "full-stack"
    ],
    "otherStack": [
-    "scala",
-    "golang",
-    "java",
-    "python"
+    "scala"
    ],
-   "years": "5+ years",
+   "years": null,
    "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
    "score": 23
   },
@@ -3412,7 +3408,7 @@
     "java"
    ],
    "years": "8+ years",
-   "snippet": "As a Senior Backend Software Engineer at Nightfall, you’ll enable us to deliver our platform reliably, securely, and at a massive scale. - Architecting distributed systems reliability and scale across microservices, datastores, real-time data ingestion pipelines, and ML inference services Requirements - Experience running scalable (thousands of RPS) and reliable (four 9’s) systems. - Proven experience with building complex distributed systems scaling to substantial data volumes such as several TBs per day, or millions of users with production quality deployment, low latency microservices servi",
+   "snippet": "As a Senior Backend Software Engineer at Nightfall, you’ll enable us to deliver our platform reliably, securely, and at a massive scale. - Architecting distributed systems for reliability and scale across microservices, datastores, ML inference services and real-time data ingestion pipelines Requirements - 8+ years of experience with proven technical leadership and prowess in scalable, distributed architectures, raising the engineering bar of the team on productivity and quality - Experience running scalable (thousands of RPS) and reliable (four 9’s) systems. - Proven experience with building ",
    "score": 23
   },
   {

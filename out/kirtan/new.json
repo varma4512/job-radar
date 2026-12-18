@@ -1,13 +1,35 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-18T07:13:58.467Z",
+ "generatedAt": "2026-12-18T14:26:24.806Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 99,
- "newCount": 0,
+ "matchingNow": 100,
+ "newCount": 1,
  "closedCount": 1,
- "jobs": []
+ "jobs": [
+  {
+   "key": "lever:gohighlevel:13c8402f-8cf0-4b09-b666-43e71b8b525e",
+   "company": "HighLevel",
+   "title": "Software Development Engineer - Backend",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/gohighlevel/13c8402f-8cf0-4b09-b666-43e71b8b525e",
+   "postedAt": "2026-09-09",
+   "source": "lever:gohighlevel",
+   "tier": "W",
+   "stack": [
+    "agentic"
+   ],
+   "otherStack": [
+    "scala",
+    "go"
+   ],
+   "years": "2+ years",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. About the Role:: We're building a global commerce platform to power $1T+ in annual transactions for millions of SMEs. You'll define event contracts, data policies, and consistency guarantees to ensure every transaction is correct by design, traceable, and delightful at scale. Re",
+   "score": 68
+  }
+ ]
 }
