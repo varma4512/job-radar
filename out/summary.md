@@ -1,13 +1,12 @@
-# Job radar for Bhavin Varma: 2026-12-17T23:05:36.124Z
+# Job radar for Bhavin Varma: 2026-12-18T07:13:58.467Z
 
-New: 4 · Matching now: 155 · Closed since last run: 4 · Sources failing: 0/136 · Loaded but empty: 0
+New: 3 · Matching now: 154 · Closed since last run: 3 · Sources failing: 0/136 · Loaded but empty: 0
 
 | Score | Company | Role | Where | Stack | Years | Posted | Link |
 |---|---|---|---|---|---|---|---|
-| 71 | Sezzle | Senior Payments Engineer — Acquiring & Payment Processing | remote-india | full-stack, typescript | 8+ years | 2026-06-22 | [open](https://job-boards.greenhouse.io/sezzle/jobs/7779219003) |
-| 63 | Sezzle | Senior Database Reliability Engineer  | remote-india | typescript | 6+ years | 2026-05-05 | [open](https://job-boards.greenhouse.io/sezzle/jobs/7725280003) |
-| 63 | Sezzle | Senior Software Engineer, Security Platform | remote-india | typescript | 6+ years | 2026-10-14 | [open](https://job-boards.greenhouse.io/sezzle/jobs/8031670003) |
-| 25 | Postman | Staff Engineer | india-office | - | - | - | [open](https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Staff-Engineer_JR1000195) |
+| 69 | Opinov8 | Senior Software Engineer (Node.js/Python) | remote-global | node.js, nodejs, typescript, express, nestjs | 7 + years | 2026-12-18 | [open](https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api) |
+| 63 | Nagarro | Associate Staff Engineer (Microsoft Power Automate) | remote-india | javascript | 4+ years | 2026-12-18 | [open](https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-microsoft-power-automate?utm_source=api) |
+| 23 | Nightfall AI | Senior Backend Engineer, AI Platform | india-office | node.js | 8+ years | 2026-12-18 | [open](https://jobs.ashbyhq.com/nightfall-ai/e52933cf-a0e5-4158-95e2-6d8f2b32ae8f) |
 
 
 

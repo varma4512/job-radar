@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-17T23:05:36.124Z",
+ "generatedAt": "2026-12-18T07:13:58.467Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 155,
- "newCount": 4,
- "closedCount": 4,
+ "matchingNow": 154,
+ "newCount": 3,
+ "closedCount": 3,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -706,29 +706,6 @@
    "score": 76
   },
   {
-   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
-   "company": "HighLevel",
-   "title": "Sr. SDE (Forward Deployment Engineer)",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
-   "postedAt": "2026-12-17",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [
-    "node.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "go",
-    "python"
-   ],
-   "years": "4-7 years",
-   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our PeopleWe’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. As a Forward Deployed Engineer on Managed Agents, you own that outcome end to end - from a customer's workflow to a production agent to measurable results. What You'll Do:: Customer & Affiliate Deployments: Translate customer workflows (lead qualification, booking, follow-up, sup",
-   "score": 76
-  },
-  {
    "key": "lever:gohighlevel:0dcefcc6-3306-40d5-a8b2-3a227718e51c",
    "company": "HighLevel",
    "title": "Staff Engineer - Backend",
@@ -1013,12 +990,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779219003",
+   "key": "greenhouse:sezzle:7779204003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779219003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1033,8 +1010,8 @@
     "go",
     "python"
    ],
-   "years": "8+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
+   "years": "7+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
    "score": 71
   },
   {
@@ -1102,6 +1079,31 @@
    ],
    "years": "7+ years",
    "snippet": "Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse. Ask why the work exists, then decide whether the right answer is an AI agent, traditional automation, a process change, or eliminating the process. Redesign how the work gets done end to end rather than automating the existing steps, and recommend against building when the case isn't there. Your Professional Qualifications 7+ years of software engineering experien",
+   "score": 69
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python",
+   "company": "Opinov8",
+   "title": "Senior Software Engineer (Node.js/Python)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/opinov8/jobs/senior-software-engineer-node-js-python?utm_source=api",
+   "postedAt": "2026-12-18",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "node.js",
+    "nodejs",
+    "typescript",
+    "express",
+    "nestjs"
+   ],
+   "otherStack": [
+    "python",
+    "scala"
+   ],
+   "years": "7 + years",
+   "snippet": "Backend-Engineer Software-Engineer NodeJS-Developer Python-Developer Node.Js-Engineer Python-Engineer Python-Software-Engineer PROJECT OVERVIEW Our client builds some of the world's most powerful electric motorcycles — championship-winning bikes engineered to outperform traditional combustion engines. Based in Barcelona and growing fast, they're a category leader on a mission to make premium motorcycles more sustainable, cutting plastic and CO2 pollution without compromising on performance, design, or the emotional experience riders expect. You'd be helping build the backend and AI systems pow",
    "score": 69
   },
   {
@@ -1412,12 +1414,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725280003",
+   "key": "greenhouse:sezzle:7725283003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725280003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725283003",
    "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1436,12 +1438,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031670003",
+   "key": "greenhouse:sezzle:8031666003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031666003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1456,6 +1458,27 @@
    ],
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-microsoft-power-automate",
+   "company": "Nagarro",
+   "title": "Associate Staff Engineer (Microsoft Power Automate)",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-microsoft-power-automate?utm_source=api",
+   "postedAt": "2026-12-18",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "javascript"
+   ],
+   "otherStack": [
+    "c#",
+    "scala"
+   ],
+   "years": "4+ years",
+   "snippet": "Software-Engineer Power-Platform-Engineer Application-Developer Integration-Engineer Cloud-Engineer Requirements Experience : 4+ years Strong hands-on experience in Microsoft Power Platform development, designing and delivering enterprise-grade solutions. Strong experience with Microsoft Power Automate for developing complex workflows, business process automation, and automated integrations. Strong experience with Power Apps, including Canvas Apps and Model-Driven Apps development. Hands-on experience with Microsoft Copilot Studio, including developing and customizing intelligent agents and Co",
    "score": 63
   },
   {
@@ -1824,45 +1847,24 @@
    "score": 53
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering",
-   "company": "Twilio",
-   "title": "Architect, Software Engineering",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-08",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
+   "key": "greenhouse:bitwarden:7886272003",
+   "company": "Bitwarden",
+   "title": "Senior Software Engineer - Automation (AutoFill Coverage)",
+   "location": "Noida; Noida",
+   "where": "india-office",
+   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
+   "postedAt": "2026-09-21",
+   "source": "greenhouse:bitwarden",
+   "tier": "W",
    "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java",
-    "go"
-   ],
-   "years": "15+ years",
-   "snippet": "Headquarters: Remote - US Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experienc",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments",
-   "company": "Mercury",
-   "title": "Senior Software Engineer - Investments",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-08",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
+    "javascript",
+    "typescript",
+    "node.js"
    ],
    "otherStack": [],
-   "years": "5-7+ years",
-   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States During the Renaissance in Florence, affluent merchants sought a way to protect their gold while ensuring it remained productive. Mercury captures this innovative spirit to provide an exceptional banking* experience for everyone. The Investments Team consists of backend and frontend engineers dedicated to crafting sophisticated products that oversee billions in customer assets as Mercury expands. The ideal candidate for the role: Has 5-7+ years of backend experience with a strong sense of owner",
-   "score": 53
+   "years": "4–8 years",
+   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise- UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and handling flak",
+   "score": 49
   },
   {
    "key": "greenhouse:databricks:8679982002",
@@ -3120,26 +3122,6 @@
    "score": 25
   },
   {
-   "key": "ashby:composio:74cf1b48-86e9-4454-8c4e-cb2038ed0049",
-   "company": "Composio",
-   "title": "Member of Technical Staff - Enterprise Platform",
-   "location": "Bangalore; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/composio/74cf1b48-86e9-4454-8c4e-cb2038ed0049",
-   "postedAt": "2026-05-08",
-   "source": "ashby:composio",
-   "tier": "B",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "go"
-   ],
-   "years": null,
-   "snippet": "We raised a $25M Series A from Lightspeed https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/ with some incredible angels like Guillermo Rauch (CEO of Vercel), Dharmesh Shah (CTO of Hubspot), Gokul Rajaram. Beginning of this year we 3x our ARR, our customers range from your friends in the YC batch to Wabi, Glean, Zoom and many more. - turn enterprise onboarding from a services engagement into a repeatable product experience \"MUST HAVES\" if you are very good, nothing is a must per-se - you can separate one-off customer requests from primitives that sho",
-   "score": 23
-  },
-  {
    "key": "ashby:surveymonkey:faea2da5-d203-4482-a12d-44a46780bb2d",
    "company": "SurveyMonkey (Ashby)",
    "title": "Staff Software Engineer - Backend",
@@ -3182,22 +3164,25 @@
    "score": 23
   },
   {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4746961005",
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4764674005",
    "company": "Razorpay",
    "title": "Lead Software Development Engineer",
-   "location": "Bengaluru; Platforms | Bengaluru; Payments",
+   "location": "Bengaluru; Payments | Bengaluru; Platforms",
    "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
-   "postedAt": "2026-10-23",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
+   "postedAt": "2026-12-15",
    "source": "greenhouse:razorpaysoftwareprivatelimited",
    "tier": "B",
    "stack": [
     "full-stack"
    ],
    "otherStack": [
-    "scala"
+    "scala",
+    "golang",
+    "java",
+    "python"
    ],
-   "years": null,
+   "years": "5+ years",
    "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
    "score": 23
   },
@@ -3408,25 +3393,26 @@
    "score": 23
   },
   {
-   "key": "ashby:headout:f445d172-27b1-420c-b4a9-d0517bca0f8b",
-   "company": "Headout",
-   "title": "Staff Engineer, Backend",
+   "key": "ashby:nightfall-ai:e52933cf-a0e5-4158-95e2-6d8f2b32ae8f",
+   "company": "Nightfall AI",
+   "title": "Senior Backend Engineer, AI Platform",
    "location": "Bengaluru; India",
    "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/headout/f445d172-27b1-420c-b4a9-d0517bca0f8b",
-   "postedAt": "2025-11-26",
-   "source": "ashby:headout",
+   "url": "https://jobs.ashbyhq.com/nightfall-ai/e52933cf-a0e5-4158-95e2-6d8f2b32ae8f",
+   "postedAt": "2026-12-18",
+   "source": "ashby:nightfall-ai",
    "tier": "B",
    "stack": [
-    "full stack"
+    "node.js"
    ],
    "otherStack": [
-    "kotlin",
-    "java",
-    "scala"
+    "scala",
+    "python",
+    "go",
+    "java"
    ],
    "years": "8+ years",
-   "snippet": "- Modern Distributed Systems Stack: Build with cutting-edge technologies solving real distributed systems challenges: Kafka for event-driven architectures, Kotlin and Spring Boot for backend excellence, PostgreSQL and MongoDB for complex data models, and AWS for cloud-native infrastructure. 💝 WHAT SKILLS & EXPERIENCE DO YOU NEED? - 8+ years of software development experience with at least 5+ years in backend systems and distributed architectures. Prior experience mentoring engineers and driving technical initiatives across organizational boundaries without direct authority. - Deep expertise i",
+   "snippet": "As a Senior Backend Software Engineer at Nightfall, you’ll enable us to deliver our platform reliably, securely, and at a massive scale. - Architecting distributed systems reliability and scale across microservices, datastores, real-time data ingestion pipelines, and ML inference services Requirements - Experience running scalable (thousands of RPS) and reliable (four 9’s) systems. - Proven experience with building complex distributed systems scaling to substantial data volumes such as several TBs per day, or millions of users with production quality deployment, low latency microservices servi",
    "score": 23
   },
   {

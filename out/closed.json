@@ -1,54 +1,44 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-17T23:05:36.124Z",
+ "generatedAt": "2026-12-18T07:13:58.467Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 155,
- "newCount": 4,
- "closedCount": 4,
+ "matchingNow": 154,
+ "newCount": 3,
+ "closedCount": 3,
  "jobs": [
   {
-   "key": "lever:cin7:cc7361e0-36a9-4584-b047-bdb8fdf4db1d",
+   "key": "ashby:composio:74cf1b48-86e9-4454-8c4e-cb2038ed0049",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-17T16:57:11.747Z",
-   "company": "Cin7",
-   "title": "Senior Software Engineer",
-   "url": "https://jobs.lever.co/cin7/cc7361e0-36a9-4584-b047-bdb8fdf4db1d",
-   "source": "lever:cin7",
-   "closedOn": "2026-12-17"
+   "lastSeen": "2026-12-17T23:05:36.124Z",
+   "company": "Composio",
+   "title": "Member of Technical Staff - Enterprise Platform",
+   "url": "https://jobs.ashbyhq.com/composio/74cf1b48-86e9-4454-8c4e-cb2038ed0049",
+   "source": "ashby:composio",
+   "closedOn": "2026-12-18"
   },
   {
-   "key": "ashby:tekion:92b0016e-c358-4ddf-93f5-a02270a229e9",
-   "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-17T16:57:11.747Z",
-   "company": "Tekion",
-   "title": "Senior Performance Engineer",
-   "url": "https://jobs.ashbyhq.com/Tekion/92b0016e-c358-4ddf-93f5-a02270a229e9",
-   "source": "ashby:tekion",
-   "closedOn": "2026-12-17"
-  },
-  {
-   "key": "greenhouse:databricks:8971681002",
+   "key": "ashby:headout:f445d172-27b1-420c-b4a9-d0517bca0f8b",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-17T16:57:11.747Z",
-   "company": "Databricks",
-   "title": "Senior Forward Deployed Engineer (Retail)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
-   "source": "greenhouse:databricks",
-   "closedOn": "2026-12-17"
+   "lastSeen": "2026-12-17T23:05:36.124Z",
+   "company": "Headout",
+   "title": "Staff Engineer, Backend",
+   "url": "https://jobs.ashbyhq.com/headout/f445d172-27b1-420c-b4a9-d0517bca0f8b",
+   "source": "ashby:headout",
+   "closedOn": "2026-12-18"
   },
   {
-   "key": "greenhouse:databricks:8461163002",
+   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17T16:57:11.747Z",
-   "company": "Databricks",
-   "title": "Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461163002",
-   "source": "greenhouse:databricks",
-   "closedOn": "2026-12-17"
+   "lastSeen": "2026-12-17T23:05:36.124Z",
+   "company": "HighLevel",
+   "title": "Sr. SDE (Forward Deployment Engineer)",
+   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
+   "source": "lever:gohighlevel",
+   "closedOn": "2026-12-18"
   }
  ]
 }

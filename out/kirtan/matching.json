@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-17T23:05:36.124Z",
+ "generatedAt": "2026-12-18T07:13:58.467Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 99,
  "newCount": 0,
- "closedCount": 0,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -345,33 +345,6 @@
    ],
    "years": "4+ years",
    "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. About the Team: The Email team owns the Email platform behind HighLevel's email experience, which powers 40M+ emails a day. We are responsible for: Email Platform: The Vue.js apps used to design, compose and send emails, plus the Node.js/NestJS services behind them. Email Statis",
-   "score": 84
-  },
-  {
-   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
-   "company": "HighLevel",
-   "title": "Sr. SDE (Forward Deployment Engineer)",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
-   "postedAt": "2026-12-17",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [
-    "agentic",
-    "react",
-    "llm",
-    "rag",
-    "node.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "go",
-    "python"
-   ],
-   "years": "4-7 years",
-   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our PeopleWe’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. As a Forward Deployed Engineer on Managed Agents, you own that outcome end to end - from a customer's workflow to a production agent to measurable results. What You'll Do:: Customer & Affiliate Deployments: Translate customer workflows (lead qualification, booking, follow-up, sup",
    "score": 84
   },
   {
@@ -1264,6 +1237,26 @@
    "years": null,
    "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. You will work as part of the Product Growt",
    "score": 53
+  },
+  {
+   "key": "greenhouse:bitwarden:7886272003",
+   "company": "Bitwarden",
+   "title": "Senior Software Engineer - Automation (AutoFill Coverage)",
+   "location": "Noida; Noida",
+   "where": "india-office",
+   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
+   "postedAt": "2026-09-21",
+   "source": "greenhouse:bitwarden",
+   "tier": "W",
+   "stack": [
+    "javascript",
+    "typescript",
+    "node.js"
+   ],
+   "otherStack": [],
+   "years": "4–8 years",
+   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise- UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and handling flak",
+   "score": 49
   },
   {
    "key": "greenhouse:databricks:8878948002",

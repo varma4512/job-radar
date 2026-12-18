@@ -1,13 +1,24 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-17T23:05:36.124Z",
+ "generatedAt": "2026-12-18T07:13:58.467Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 99,
  "newCount": 0,
- "closedCount": 0,
- "jobs": []
+ "closedCount": 1,
+ "jobs": [
+  {
+   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17T23:05:36.124Z",
+   "company": "HighLevel",
+   "title": "Sr. SDE (Forward Deployment Engineer)",
+   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
+   "source": "lever:gohighlevel",
+   "closedOn": "2026-12-18"
+  }
+ ]
 }
