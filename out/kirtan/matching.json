@@ -1,13 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-18T14:26:24.806Z",
+ "generatedAt": "2026-12-18T20:49:39.566Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 100,
- "newCount": 1,
+ "matchingNow": 99,
+ "newCount": 0,
  "closedCount": 1,
  "jobs": [
   {
@@ -194,35 +194,6 @@
    "years": "4+ years",
    "snippet": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. We operate globally with offices in the US (NYC, Austin, Miami, Mountain View) APAC (Hong Kong, Shanghai, Beijing, Guangzhou, Singapore), and India. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery. Why Top Talent Chooses YipitData: Ownership That Matters : You’ll lead high-impact projects with real business outcomes Rapid Growth : We compress years of learning",
    "score": 86
-  },
-  {
-   "key": "greenhouse:hyperproof:4624319005",
-   "company": "Hyperproof",
-   "title": "AI Software Engineer",
-   "location": "India; Remote (APAC)",
-   "where": "remote-india",
-   "url": "https://hyperproof.io/job-listings/?gh_jid=4624319005",
-   "postedAt": "2026-09-24",
-   "source": "greenhouse:hyperproof",
-   "tier": "W",
-   "stack": [
-    "rag",
-    "agentic",
-    "ai agents",
-    "llm",
-    "ai agent",
-    "node.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "python",
-    "go",
-    "java",
-    "scala"
-   ],
-   "years": "4+ years",
-   "snippet": "Since we are in compliance, verifiable results, provable outcomes, and robust guardrails are all critical aspects of our AI feature development. You have hands-on experience designing and delivering AI applications, managing agents, and optimizing vector databases. You understand that the customer experience is critical, and AI features must deliver business value in order to be worthwhile. Spec-Driven Development: Partner closely with product managers to translate industry requirements into technical specifications, utilizing spec-driven development to build reliable AI features. Backend Arch",
-   "score": 84
   },
   {
    "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",

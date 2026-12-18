@@ -1,23 +1,23 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-18T14:26:24.806Z",
+ "generatedAt": "2026-12-18T20:49:39.566Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 100,
- "newCount": 1,
+ "matchingNow": 99,
+ "newCount": 0,
  "closedCount": 1,
  "jobs": [
   {
-   "key": "ashby:kantiv:09204463-408e-4673-9ce7-82c22741497d",
-   "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-18T07:13:58.467Z",
-   "company": "Kantiv",
-   "title": "Senior AI Engineer - Chat & Agent Systems",
-   "url": "https://jobs.ashbyhq.com/kantiv/09204463-408e-4673-9ce7-82c22741497d",
-   "source": "ashby:kantiv",
+   "key": "greenhouse:hyperproof:4624319005",
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-18T14:26:24.806Z",
+   "company": "Hyperproof",
+   "title": "AI Software Engineer",
+   "url": "https://hyperproof.io/job-listings/?gh_jid=4624319005",
+   "source": "greenhouse:hyperproof",
    "closedOn": "2026-12-18"
   }
  ]

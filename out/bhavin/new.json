@@ -1,56 +1,38 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-18T14:26:24.806Z",
+ "generatedAt": "2026-12-18T20:49:39.566Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 154,
- "newCount": 2,
- "closedCount": 1,
+ "matchingNow": 148,
+ "newCount": 1,
+ "closedCount": 5,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/exavalu/jobs/sr-developer-azure-app",
-   "company": "Exavalu",
-   "title": "Sr. Developer Azure App",
-   "location": "India",
+   "key": "greenhouse:sezzle:7725285003",
+   "company": "Sezzle",
+   "title": "Senior Database Reliability Engineer ",
+   "location": "Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/exavalu/jobs/sr-developer-azure-app?utm_source=api",
-   "postedAt": "2026-12-18",
-   "source": "Himalayas",
-   "tier": "board",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725285003",
+   "postedAt": "2026-08-24",
+   "source": "greenhouse:sezzle",
+   "via": "iris",
+   "tier": "I",
    "stack": [
-    "javascript"
+    "typescript"
    ],
    "otherStack": [
     "scala",
-    "c#",
-    ".net"
+    "go",
+    "python",
+    "golang"
    ],
-   "years": "8 years",
-   "snippet": "Azure-Integration-Developer Cloud-Integration-Developer Azure-Developer Integration-Architect Cloud-Solution-Architect This is a remote position. Overview : We are seeking a highly experienced Senior Azure Integration Developer to lead the architecture, design, and implementation of enterprise-scale cloud integration solutions. With over 8 years of IT experience and extensive hands-on exposure to Azure integration technologies, you will be responsible for defining integration strategies, developing scalable and secure solutions, establishing engineering best practices, and mentoring developmen",
+   "years": "6+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 6+ years of experi",
    "score": 63
-  },
-  {
-   "key": "greenhouse:bitwarden:8237396003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer (Autofill Coverage)",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/8237396003/?gh_jid=8237396003",
-   "postedAt": "2026-12-18",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
-   "stack": [
-    "typescript",
-    "javascript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": "5–8 years",
-   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. Build assistive tooling that speeds up rule authoring, with a human always reviewing and approving the result. WHAT YOU BRING Overall Experience: 5–8 years building and operating production software, with a track record of owning substantial, technically demanding work end to end as an individual contributor. Expertise – TypeScript or JavaScript, and Node.js – The DOM, HTML forms, and CSS selectors, including how real-world pages diverge from sp",
-   "score": 49
   }
  ]
 }

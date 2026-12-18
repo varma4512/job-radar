@@ -1,23 +1,63 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-18T14:26:24.806Z",
+ "generatedAt": "2026-12-18T20:49:39.566Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 154,
- "newCount": 2,
- "closedCount": 1,
+ "matchingNow": 148,
+ "newCount": 1,
+ "closedCount": 5,
  "jobs": [
   {
-   "key": "ashby:kantiv:09204463-408e-4673-9ce7-82c22741497d",
+   "key": "ashby:zapier:b942f43e-6684-47f5-8caf-36af4cbfa7e8",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-18T14:26:24.806Z",
+   "company": "Zapier",
+   "title": "Sr. Backend Engineer",
+   "url": "https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8",
+   "source": "ashby:zapier",
+   "closedOn": "2026-12-18"
+  },
+  {
+   "key": "greenhouse:hyperproof:4624319005",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-18T14:26:24.806Z",
+   "company": "Hyperproof",
+   "title": "AI Software Engineer",
+   "url": "https://hyperproof.io/job-listings/?gh_jid=4624319005",
+   "source": "greenhouse:hyperproof",
+   "closedOn": "2026-12-18"
+  },
+  {
+   "key": "greenhouse:fingerprint:6211375004",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-18T14:26:24.806Z",
+   "company": "Fingerprint",
+   "title": "Strategic Implementation Engineer - US",
+   "url": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6211375004",
+   "source": "greenhouse:fingerprint",
+   "closedOn": "2026-12-18"
+  },
+  {
+   "key": "ashby:junipersquare:0baacd60-460d-4379-8361-c6851c2a3ffc",
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-18T07:13:58.467Z",
-   "company": "Kantiv",
-   "title": "Senior AI Engineer - Chat & Agent Systems",
-   "url": "https://jobs.ashbyhq.com/kantiv/09204463-408e-4673-9ce7-82c22741497d",
-   "source": "ashby:kantiv",
+   "lastSeen": "2026-12-18T14:26:24.806Z",
+   "company": "Juniper Square",
+   "title": "Senior Technical Lead - India (Remote)",
+   "url": "https://jobs.ashbyhq.com/junipersquare/0baacd60-460d-4379-8361-c6851c2a3ffc",
+   "source": "ashby:junipersquare",
+   "closedOn": "2026-12-18"
+  },
+  {
+   "key": "ashby:junipersquare:92a6d781-0bfe-4712-9fd2-56e2cffb6072",
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-18T14:26:24.806Z",
+   "company": "Juniper Square",
+   "title": "Principal Software Engineer - India ",
+   "url": "https://jobs.ashbyhq.com/junipersquare/92a6d781-0bfe-4712-9fd2-56e2cffb6072",
+   "source": "ashby:junipersquare",
    "closedOn": "2026-12-18"
   }
  ]

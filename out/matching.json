@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-18T14:26:24.806Z",
+ "generatedAt": "2026-12-18T20:49:39.566Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 154,
- "newCount": 2,
- "closedCount": 1,
+ "matchingNow": 148,
+ "newCount": 1,
+ "closedCount": 5,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -53,28 +53,6 @@
    ],
    "years": "12+ years",
    "snippet": "We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Also, while we are a remote-first company, you may be asked to report in person on an a",
-   "score": 86
-  },
-  {
-   "key": "ashby:zapier:b942f43e-6684-47f5-8caf-36af4cbfa7e8",
-   "company": "Zapier",
-   "title": "Sr. Backend Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8",
-   "postedAt": "2026-12-02",
-   "source": "ashby:zapier",
-   "tier": "A",
-   "stack": [
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [
-    "go",
-    "python"
-   ],
-   "years": "8+ years",
-   "snippet": "- Location: Remote, anywhere in India - Hours: India time zone, with at least two days a week of overlap with US partners We're hiring a Senior Software Engineer to join our Platform Experience team. Platform Experience is part of ZIP (Zapier Internal Platforms), the group that builds the foundations everyone else at Zapier builds on: how services get created, tested, deployed, watched and fixed. Our team, a small one based in India, owns Zapier's Internal Developer Platform: the tools, templates and automations that 200+ Zapier engineers use every day to build, ship and run services. Do you w",
    "score": 86
   },
   {
@@ -368,56 +346,6 @@
    "score": 79
   },
   {
-   "key": "ashby:junipersquare:0baacd60-460d-4379-8361-c6851c2a3ffc",
-   "company": "Juniper Square",
-   "title": "Senior Technical Lead - India (Remote)",
-   "location": "India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/junipersquare/0baacd60-460d-4379-8361-c6851c2a3ffc",
-   "postedAt": "2026-10-27",
-   "source": "ashby:junipersquare",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "full stack",
-    "typescript",
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java"
-   ],
-   "years": "10-13 years",
-   "snippet": "We’re the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, we’ve built the scale to match our ambition. Founder-led since 2014, backed by $350M+ in funding, and now 1,000+ employees strong, we’re building a company designed to shape the future of private markets for decades to come. Juniper Square offers employees a variety of ways to work, ranging from a fully remote experience to",
-   "score": 79
-  },
-  {
-   "key": "ashby:junipersquare:92a6d781-0bfe-4712-9fd2-56e2cffb6072",
-   "company": "Juniper Square",
-   "title": "Principal Software Engineer - India ",
-   "location": "India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/junipersquare/92a6d781-0bfe-4712-9fd2-56e2cffb6072",
-   "postedAt": "2026-11-27",
-   "source": "ashby:junipersquare",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "full stack",
-    "typescript",
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java"
-   ],
-   "years": "12+ years",
-   "snippet": "We’re the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, we’ve built the scale to match our ambition. Founder-led since 2014, backed by $350M+ in funding, and now 1,000+ employees strong, we’re building a company designed to shape the future of private markets for decades to come. Juniper Square offers employees a variety of ways to work, ranging from a fully remote experience to",
-   "score": 79
-  },
-  {
    "key": "recruitee:tether:2841880",
    "company": "Tether (Holepunch)",
    "title": "AI Research Engineer (Multi-Modal Agents)",
@@ -571,30 +499,6 @@
    "years": "10+ years",
    "snippet": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. We operate globally with offices in the US (NYC, Austin, Miami, Mountain View) APAC (Hong Kong, Shanghai, Beijing, Guangzhou, Singapore), and India. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery. Why Top Talent Chooses YipitData: Ownership That Matters : You’ll lead high-impact projects with real business outcomes Rapid Growth : We compress years of learning",
    "score": 78
-  },
-  {
-   "key": "greenhouse:hyperproof:4624319005",
-   "company": "Hyperproof",
-   "title": "AI Software Engineer",
-   "location": "India; Remote (APAC)",
-   "where": "remote-india",
-   "url": "https://hyperproof.io/job-listings/?gh_jid=4624319005",
-   "postedAt": "2026-09-24",
-   "source": "greenhouse:hyperproof",
-   "tier": "W",
-   "stack": [
-    "node.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "python",
-    "go",
-    "java",
-    "scala"
-   ],
-   "years": "4+ years",
-   "snippet": "Since we are in compliance, verifiable results, provable outcomes, and robust guardrails are all critical aspects of our AI feature development. You have hands-on experience designing and delivering AI applications, managing agents, and optimizing vector databases. You understand that the customer experience is critical, and AI features must deliver business value in order to be worthwhile. Spec-Driven Development: Partner closely with product managers to translate industry requirements into technical specifications, utilizing spec-driven development to build reliable AI features. Backend Arch",
-   "score": 76
   },
   {
    "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
@@ -993,12 +897,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779219003",
+   "key": "greenhouse:sezzle:7779204003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779219003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1013,8 +917,8 @@
     "go",
     "python"
    ],
-   "years": "8+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
+   "years": "7+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
    "score": 71
   },
   {
@@ -1392,13 +1296,13 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725280003",
+   "key": "greenhouse:sezzle:7725285003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725280003",
-   "postedAt": "2026-05-05",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725285003",
+   "postedAt": "2026-08-24",
    "source": "greenhouse:sezzle",
    "via": "iris",
    "tier": "I",
@@ -1416,12 +1320,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031670003",
+   "key": "greenhouse:sezzle:8031663003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031663003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1436,28 +1340,6 @@
    ],
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
-   "score": 63
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/exavalu/jobs/sr-developer-azure-app",
-   "company": "Exavalu",
-   "title": "Sr. Developer Azure App",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/exavalu/jobs/sr-developer-azure-app?utm_source=api",
-   "postedAt": "2026-12-18",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "scala",
-    "c#",
-    ".net"
-   ],
-   "years": "8 years",
-   "snippet": "Azure-Integration-Developer Cloud-Integration-Developer Azure-Developer Integration-Architect Cloud-Solution-Architect This is a remote position. Overview : We are seeking a highly experienced Senior Azure Integration Developer to lead the architecture, design, and implementation of enterprise-scale cloud integration solutions. With over 8 years of IT experience and extensive hands-on exposure to Azure integration technologies, you will be responsible for defining integration strategies, developing scalable and secure solutions, establishing engineering best practices, and mentoring developmen",
    "score": 63
   },
   {
@@ -1526,27 +1408,6 @@
    ],
    "years": "5+ years",
    "snippet": "Headquarters: Remote - Canada Clover is reinventing health insurance by working to keep people healthier. We value diversity — in backgrounds and in experiences. You will work with other developers, data scientists, and healthcare professionals and build tools to improve the health of real people. You should get in touch if: You have hands-on experience building production software with FHIR and HL7. You have been a Software developer for 5+ years and have experience in Python, Javascript, or Go. You have experience writing SQL queries in Postgres, MySQL, BigQuery, Snowflake, or other database",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury",
-   "company": "Mercury",
-   "title": "Senior Software Engineer - Treasury",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-08",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "full stack"
-   ],
-   "otherStack": [
-    "go"
-   ],
-   "years": "5+ years",
-   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In Renaissance Florence, wealthy merchants faced a dilemma: where could they safely store their gold without it sitting idle. This groundbreaking approach allowed depositors to earn tangible returns on their wealth, offering a sophisticated alternative to traditional, static storage. Mercury brings that same spirit to building an exceptional banking* experience for all. Treasury is a team of full-stack engineers that are building the end to end onboarding, portfolio recommendation, dashboard, ",
    "score": 61
   },
   {
@@ -3163,22 +3024,25 @@
    "score": 23
   },
   {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4746961005",
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4764674005",
    "company": "Razorpay",
    "title": "Lead Software Development Engineer",
-   "location": "Bengaluru; Platforms | Bengaluru; Payments",
+   "location": "Bengaluru; Payments | Bengaluru; Platforms",
    "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
-   "postedAt": "2026-10-23",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
+   "postedAt": "2026-12-15",
    "source": "greenhouse:razorpaysoftwareprivatelimited",
    "tier": "B",
    "stack": [
     "full-stack"
    ],
    "otherStack": [
-    "scala"
+    "scala",
+    "golang",
+    "java",
+    "python"
    ],
-   "years": null,
+   "years": "5+ years",
    "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
    "score": 23
   },
