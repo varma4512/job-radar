@@ -1,10 +1,10 @@
-# Job radar for Bhavin Varma: 2026-12-18T20:49:39.566Z
+# Job radar for Bhavin Varma: 2026-12-19T01:41:36.732Z
 
-New: 1 · Matching now: 148 · Closed since last run: 5 · Sources failing: 0/136 · Loaded but empty: 0
+New: 1 · Matching now: 150 · Closed since last run: 0 · Sources failing: 0/136 · Loaded but empty: 0
 
 | Score | Company | Role | Where | Stack | Years | Posted | Link |
 |---|---|---|---|---|---|---|---|
-| 63 | Sezzle | Senior Database Reliability Engineer  | remote-india | typescript | 6+ years | 2026-08-24 | [open](https://job-boards.greenhouse.io/sezzle/jobs/7725285003) |
+| 61 | Wansom AI | Senior Full-Stack Engineer (Next.js / TypeScript) | remote-global | full-stack, typescript | - | 2026-12-18 | [open](https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript?utm_source=api) |
 
 
 

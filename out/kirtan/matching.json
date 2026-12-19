@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-18T20:49:39.566Z",
+ "generatedAt": "2026-12-19T01:41:36.732Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 99,
- "newCount": 0,
- "closedCount": 1,
+ "matchingNow": 101,
+ "newCount": 2,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -829,6 +829,27 @@
    "score": 69
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript",
+   "company": "Wansom AI",
+   "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript?utm_source=api",
+   "postedAt": "2026-12-18",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "next.js",
+    "typescript",
+    "react"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "You will ship features end to end in a TypeScript, Next.js, and Postgres stack, working closely with product, design, and the AI team to turn legal workflows into fast, reliable software.",
+   "score": 69
+  },
+  {
    "key": "lever:gohighlevel:13c8402f-8cf0-4b09-b666-43e71b8b525e",
    "company": "HighLevel",
    "title": "Software Development Engineer - Backend",
@@ -1233,6 +1254,24 @@
    ],
    "years": null,
    "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. You will work as part of the Product Growt",
+   "score": 53
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications",
+   "company": "Wansom AI",
+   "title": "AI Engineer (LLM Applications)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api",
+   "postedAt": "2026-12-18",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "llm"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "AI-LLM-Engineer LLM-Applications-Engineer AI-LLM-Software-Engineer LLM-Engineer AI-LLM-Research-Engineer LLM-Applications-Engineering AI-Applications-Engineer AI-Application-Engineer AI-Engineer Applied-AI-Engineer Build and evaluate the retrieval, drafting, and summarization systems behind Wansom AI’s legal research and Briefly’s automated court and regulatory coverage. Wansom AI ingests thousands of court decisions, statutes, and regulatory updates each week. As an AI Engineer you will build the pipelines, retrieval, and evaluation harnesses that make model output accurate enough for lawyers",
    "score": 53
   },
   {

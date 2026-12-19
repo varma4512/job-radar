@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-18T20:49:39.566Z",
+ "generatedAt": "2026-12-19T01:41:36.732Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 148,
+ "matchingNow": 150,
  "newCount": 1,
- "closedCount": 5,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -53,6 +53,28 @@
    ],
    "years": "12+ years",
    "snippet": "We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Also, while we are a remote-first company, you may be asked to report in person on an a",
+   "score": 86
+  },
+  {
+   "key": "ashby:zapier:b942f43e-6684-47f5-8caf-36af4cbfa7e8",
+   "company": "Zapier",
+   "title": "Sr. Backend Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8",
+   "postedAt": "2026-12-18",
+   "source": "ashby:zapier",
+   "tier": "A",
+   "stack": [
+    "typescript",
+    "node.js"
+   ],
+   "otherStack": [
+    "go",
+    "python"
+   ],
+   "years": "8+ years",
+   "snippet": "- Location: Remote, anywhere in India - Hours: India time zone, with at least two days a week of overlap with US partners We're hiring a Senior Software Engineer to join our Platform Experience team. Platform Experience is part of ZIP (Zapier Internal Platforms), the group that builds the foundations everyone else at Zapier builds on: how services get created, tested, deployed, watched and fixed. Our team, a small one based in India, owns Zapier's Internal Developer Platform: the tools, templates and automations that 200+ Zapier engineers use every day to build, ship and run services. Do you w",
    "score": 86
   },
   {
@@ -1408,6 +1430,25 @@
    ],
    "years": "5+ years",
    "snippet": "Headquarters: Remote - Canada Clover is reinventing health insurance by working to keep people healthier. We value diversity — in backgrounds and in experiences. You will work with other developers, data scientists, and healthcare professionals and build tools to improve the health of real people. You should get in touch if: You have hands-on experience building production software with FHIR and HL7. You have been a Software developer for 5+ years and have experience in Python, Javascript, or Go. You have experience writing SQL queries in Postgres, MySQL, BigQuery, Snowflake, or other database",
+   "score": 61
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript",
+   "company": "Wansom AI",
+   "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript?utm_source=api",
+   "postedAt": "2026-12-18",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "typescript"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "You will ship features end to end in a TypeScript, Next.js, and Postgres stack, working closely with product, design, and the AI team to turn legal workflows into fast, reliable software.",
    "score": 61
   },
   {

@@ -1,64 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-18T20:49:39.566Z",
+ "generatedAt": "2026-12-19T01:41:36.732Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 148,
+ "matchingNow": 150,
  "newCount": 1,
- "closedCount": 5,
- "jobs": [
-  {
-   "key": "ashby:zapier:b942f43e-6684-47f5-8caf-36af4cbfa7e8",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-18T14:26:24.806Z",
-   "company": "Zapier",
-   "title": "Sr. Backend Engineer",
-   "url": "https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8",
-   "source": "ashby:zapier",
-   "closedOn": "2026-12-18"
-  },
-  {
-   "key": "greenhouse:hyperproof:4624319005",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-18T14:26:24.806Z",
-   "company": "Hyperproof",
-   "title": "AI Software Engineer",
-   "url": "https://hyperproof.io/job-listings/?gh_jid=4624319005",
-   "source": "greenhouse:hyperproof",
-   "closedOn": "2026-12-18"
-  },
-  {
-   "key": "greenhouse:fingerprint:6211375004",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-18T14:26:24.806Z",
-   "company": "Fingerprint",
-   "title": "Strategic Implementation Engineer - US",
-   "url": "https://fingerprint.com/careers/jobs/apply/?gh_jid=6211375004",
-   "source": "greenhouse:fingerprint",
-   "closedOn": "2026-12-18"
-  },
-  {
-   "key": "ashby:junipersquare:0baacd60-460d-4379-8361-c6851c2a3ffc",
-   "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-18T14:26:24.806Z",
-   "company": "Juniper Square",
-   "title": "Senior Technical Lead - India (Remote)",
-   "url": "https://jobs.ashbyhq.com/junipersquare/0baacd60-460d-4379-8361-c6851c2a3ffc",
-   "source": "ashby:junipersquare",
-   "closedOn": "2026-12-18"
-  },
-  {
-   "key": "ashby:junipersquare:92a6d781-0bfe-4712-9fd2-56e2cffb6072",
-   "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-18T14:26:24.806Z",
-   "company": "Juniper Square",
-   "title": "Principal Software Engineer - India ",
-   "url": "https://jobs.ashbyhq.com/junipersquare/92a6d781-0bfe-4712-9fd2-56e2cffb6072",
-   "source": "ashby:junipersquare",
-   "closedOn": "2026-12-18"
-  }
- ]
+ "closedCount": 0,
+ "jobs": []
 }
