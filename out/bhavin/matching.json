@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-19T01:41:36.732Z",
+ "generatedAt": "2026-12-19T07:00:33.708Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 150,
- "newCount": 1,
- "closedCount": 0,
+ "matchingNow": 145,
+ "newCount": 0,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -987,30 +987,6 @@
    "score": 69
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer",
-   "company": "Tebra",
-   "title": "AI Senior Forward Deployed Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "typescript",
-    "node.js",
-    "express",
-    "full-stack"
-   ],
-   "otherStack": [
-    "python",
-    "scala"
-   ],
-   "years": "7+ years",
-   "snippet": "Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse. Ask why the work exists, then decide whether the right answer is an AI agent, traditional automation, a process change, or eliminating the process. Redesign how the work gets done end to end rather than automating the existing steps, and recommend against building when the case isn't there. Your Professional Qualifications 7+ years of software engineering experien",
-   "score": 69
-  },
-  {
    "key": "lever:gohighlevel:ab0b9373-1219-4194-ae9a-6bdf50891749",
    "company": "HighLevel",
    "title": "Software Development Engineer III (CRM - Opportunities)",
@@ -1411,47 +1387,6 @@
    "score": 61
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability",
-   "company": "Clover Health",
-   "title": "Senior Software Developer, Interoperability",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-interoperability?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "javascript",
-    "full-stack"
-   ],
-   "otherStack": [
-    "python",
-    "go"
-   ],
-   "years": "5+ years",
-   "snippet": "Headquarters: Remote - Canada Clover is reinventing health insurance by working to keep people healthier. We value diversity — in backgrounds and in experiences. You will work with other developers, data scientists, and healthcare professionals and build tools to improve the health of real people. You should get in touch if: You have hands-on experience building production software with FHIR and HL7. You have been a Software developer for 5+ years and have experience in Python, Javascript, or Go. You have experience writing SQL queries in Postgres, MySQL, BigQuery, Snowflake, or other database",
-   "score": 61
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript",
-   "company": "Wansom AI",
-   "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript?utm_source=api",
-   "postedAt": "2026-12-18",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "You will ship features end to end in a TypeScript, Next.js, and Postgres stack, working closely with product, design, and the AI team to turn legal workflows into fast, reliable software.",
-   "score": 61
-  },
-  {
    "key": "greenhouse:bitgo:8869949002",
    "company": "BitGo",
    "title": "Backend Engineer E3 - India",
@@ -1704,27 +1639,6 @@
    ],
    "years": null,
    "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. iOS, Android, web, Windows, macOS, Linux) ",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer",
-   "company": "Tailscale",
-   "title": "Product Growth Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "golang",
-    "scala"
-   ],
-   "years": null,
-   "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. You will work as part of the Product Growt",
    "score": 53
   },
   {
@@ -2110,29 +2024,6 @@
    ],
    "years": "10+ years",
    "snippet": "The result is trusted decisions, consistent buyer experiences, and profitable growth. Your impact will extend beyond individual code contributions: you will mentor senior technical talent, build alignment across teams, and serve as the AI engineering champion for our India organization while keeping solutions secure, responsible, maintainable, and grounded in measurable business outcomes. Identify and prioritize opportunities to apply AI across discovery, requirements refinement, architecture, coding, testing, code review, documentation, release, troubleshooting, and support workflows. Establi",
-   "score": 41
-  },
-  {
-   "key": "greenhouse:bitwarden:8001613003",
-   "company": "Bitwarden",
-   "title": "Staff Software Engineer (Architecture)",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/8001613003/?gh_jid=8001613003",
-   "postedAt": "2026-09-29",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
-   "stack": [
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    ".net",
-    "c#"
-   ],
-   "years": "10+ years",
-   "snippet": "As we establish our India Engineering Center of Excellence (COE), we are looking for an experienced Staff Software Engineer. WHAT YOU WILL DO Become an expert and authority on the Bitwarden codebase, including: backend infrastructure, APIs, database, web app, mobile apps, browser extensions, desktop apps, and more Participate in hands-on development of the Bitwarden product Communicate clearly and effectively with all levels of the organization Shepherd development activities from the idea phase to execution, assisting all teams via code and architectural review, community engagement, demonstr",
    "score": 41
   },
   {

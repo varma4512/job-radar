@@ -1,33 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-19T01:41:36.732Z",
+ "generatedAt": "2026-12-19T07:00:33.708Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 150,
- "newCount": 1,
- "closedCount": 0,
- "jobs": [
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript",
-   "company": "Wansom AI",
-   "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript?utm_source=api",
-   "postedAt": "2026-12-18",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "You will ship features end to end in a TypeScript, Next.js, and Postgres stack, working closely with product, design, and the AI team to turn legal workflows into fast, reliable software.",
-   "score": 61
-  }
- ]
+ "matchingNow": 145,
+ "newCount": 0,
+ "closedCount": 1,
+ "jobs": []
 }
