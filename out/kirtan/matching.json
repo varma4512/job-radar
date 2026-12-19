@@ -1,12 +1,12 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-19T17:55:21.323Z",
+ "generatedAt": "2026-12-19T22:33:28.292Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 97,
+ "matchingNow": 95,
  "newCount": 0,
  "closedCount": 0,
  "jobs": [
@@ -787,26 +787,6 @@
    "score": 69
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/mercury-software-engineer-product",
-   "company": "Mercury",
-   "title": "Software Engineer - Product",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "react",
-    "typescript"
-   ],
-   "otherStack": [],
-   "years": "1-4 years",
-   "snippet": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. At Mercury, we are committed to crafting an exceptional banking* experience for startups. Our product engineering group is growing and we’re looking to hire backend and full-stack engineers. Partner closely with designers and product leaders to ship lovable experiences. Join a small but mighty team of experienced product engineers within one of our Mercury",
-   "score": 69
-  },
-  {
    "key": "lever:gohighlevel:13c8402f-8cf0-4b09-b666-43e71b8b525e",
    "company": "HighLevel",
    "title": "Software Development Engineer - Backend",
@@ -1169,27 +1149,6 @@
    ],
    "years": null,
    "snippet": "Headquarters: PHL - Remote From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. As we bring our teams and technology together, we’re building on the strengths of both companies while continuing to deliver the products and experiences our customers know and trust. This is a full-time remote position based in the Philippines. With Fivetran and dbt Labs now one company, there are open qu",
-   "score": 53
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1",
-   "company": "Tailscale",
-   "title": "Security Software Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-09",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "go",
-    "scala"
-   ],
-   "years": null,
-   "snippet": "Headquarters: Remote (United States) Thank you for considering Tailscale. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. iOS, Android, web, Windows, macOS, Linux) ",
    "score": 53
   },
   {
