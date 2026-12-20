@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-20T07:06:29.841Z",
+ "generatedAt": "2026-12-20T13:47:50.304Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 147,
- "newCount": 3,
+ "matchingNow": 145,
+ "newCount": 1,
  "closedCount": 0,
  "jobs": [
   {
@@ -365,33 +365,6 @@
    ],
    "years": "5 years",
    "snippet": "Provenir is the unified Decision Intelligence Platform that gives enterprises full control over end- to-end customer decisioning — to manage risk, drive growth, and transform business outcomes. This is a backend-heavy full-stack role: you should be an engineer who is at home in distributed, server-side systems first, with the range to also work competently across the stack when a feature calls for it. This role requires deep, hands-on backend expertise and extends into full ownership of features end to end — from service design through UI integration and deployment. • Build and maintain event-",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/hyre/jobs/full-stack-developer-agentic-ai-automation",
-   "company": "Hyre",
-   "title": "Full Stack Developer – Agentic AI & Automation",
-   "location": "Argentina; Belize; Brazil; Cameroon; Colombia; Guatemala; India; Kenya; Mexico; Pakistan; Peru; Philippines; Venezuela",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/hyre/jobs/full-stack-developer-agentic-ai-automation?utm_source=api",
-   "postedAt": "2026-12-20",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full stack",
-    "full-stack",
-    "javascript",
-    "typescript",
-    "node.js",
-    "langchain",
-    "langgraph"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": null,
-   "snippet": "Full-Stack-Developer Software-Engineer AI-Developer Automation-Developer Backend-Engineer Full Stack Developer – Agentic AI & Automation About the Role We are looking for a Full Stack Developer with strong experience in application development, AI integration, and workflow automation. The ideal candidate combines frontend and backend development expertise with hands-on experience building AI agents, orchestrating automated processes, integrating multiple systems, and developing solutions that can independently execute tasks, make decisions, and interact with external tools. Implement Retrieval",
    "score": 79
   },
   {
@@ -971,6 +944,37 @@
    "score": 71
   },
   {
+   "key": "remotive:Remotive:2091138",
+   "company": "Lemon.io",
+   "title": "Senior React Full-stack Developer",
+   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+   "where": "remote-global",
+   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+   "postedAt": "2026-12-18",
+   "source": "Remotive",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "fullstack",
+    "node.js",
+    "typescript",
+    "node"
+   ],
+   "otherStack": [
+    ".net",
+    "golang",
+    "java",
+    "php",
+    "python",
+    "ruby",
+    "scala",
+    "rust"
+   ],
+   "years": "5+ years",
+   "snippet": ".Net android AWS C++ fullstack golang ios java magento node.js php python react react js ruby/rails scala security shopify UI/UX wordpress blockchain AI/ML automation project management react native rust product management electron solidity Typescript angular Site Reliability infrastructure security next.js infrastructure Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your appli",
+   "score": 69
+  },
+  {
    "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces",
    "company": "Okta",
    "title": "Senior Software Engineer, Core Service Interfaces",
@@ -1368,24 +1372,6 @@
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/cellexia-ltd/jobs/software-developer-cellexia-labs",
-   "company": "Cellexia Ltd",
-   "title": "Software Developer | Cellexia Labs",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/cellexia-ltd/jobs/software-developer-cellexia-labs?utm_source=api",
-   "postedAt": "2026-12-20",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Software-Developer Full-Stack-Developer Backend-Engineer Front-End-Developer Web-Developer Pay: INR 240k to 290k per month Cellexia Labs currently serves customers in markets all over the world, with our fastest-growing communities in Europe, the US, Canada, and Australia. We’re a fully remote, international team, small by design, where everyone owns something real and decisions are made by the people closest to the work. You’ll write the software that sits behind the brand: the tools our teams use, the integrations that connect our systems, and the experiences our customers see. Improve the c",
-   "score": 63
-  },
-  {
    "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer",
    "company": "Dropbox",
    "title": "Senior Backend Product Software Engineer",
@@ -1429,27 +1415,6 @@
    ],
    "years": "5+ years",
    "snippet": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Onboard external MCP clients, AI assistants, agent platforms, and partners. What You'll Bring 5+ years of experience building and operating production software systems, with strong distributed systems fundamentals including idempotency, fault tolerance, backpressure, and failure recovery. 2+ years of experience building production LLM-power",
-   "score": 61
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd",
-   "company": "Elvoro",
-   "title": "AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd?utm_source=api",
-   "postedAt": "2026-12-20",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "AI-Application-Developer Software-Developer Full-Stack-Developer Integration-Developer AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd Engagement: One-time freelance / fixed project-based contract Location: Remote, Global Compensation: To be agreed About & Mission Elvoro is a founder-led AI social media marketing and advertising company. We are now looking for a developer to connect our existing technology into Elvoro 's own app/connector inside ChatGPT, Claude and Grok , so users can request, preview, and publish or download finished social media content right in the chat. R",
    "score": 61
   },
   {

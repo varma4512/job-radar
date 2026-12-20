@@ -1,24 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-20T07:06:29.841Z",
+ "generatedAt": "2026-12-20T13:47:50.304Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 99,
- "newCount": 5,
- "closedCount": 1,
- "jobs": [
-  {
-   "key": "lever:Sprinto:ee4bc6df-2ada-447e-a407-904a3ef0cb9a",
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-20T01:27:42.261Z",
-   "company": "Sprinto",
-   "title": "Full-Stack Engineer - Remote",
-   "url": "https://jobs.lever.co/Sprinto/ee4bc6df-2ada-447e-a407-904a3ef0cb9a",
-   "source": "lever:Sprinto",
-   "closedOn": "2026-12-20"
-  }
- ]
+ "matchingNow": 95,
+ "newCount": 0,
+ "closedCount": 0,
+ "jobs": []
 }
