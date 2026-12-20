@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-20T01:27:42.261Z",
+ "generatedAt": "2026-12-20T07:06:29.841Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 95,
- "newCount": 0,
- "closedCount": 0,
+ "matchingNow": 99,
+ "newCount": 5,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -469,6 +469,65 @@
    "score": 79
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/hyre/jobs/full-stack-developer-agentic-ai-automation",
+   "company": "Hyre",
+   "title": "Full Stack Developer – Agentic AI & Automation",
+   "location": "Argentina; Belize; Brazil; Cameroon; Colombia; Guatemala; India; Kenya; Mexico; Pakistan; Peru; Philippines; Venezuela",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/hyre/jobs/full-stack-developer-agentic-ai-automation?utm_source=api",
+   "postedAt": "2026-12-20",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full stack",
+    "agentic",
+    "full-stack",
+    "ai agents",
+    "llms",
+    "rag",
+    "javascript",
+    "typescript",
+    "react",
+    "next.js",
+    "node.js",
+    "openai",
+    "langchain",
+    "langgraph",
+    "model context protocol",
+    "mcp"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": null,
+   "snippet": "Full-Stack-Developer Software-Engineer AI-Developer Automation-Developer Backend-Engineer Full Stack Developer – Agentic AI & Automation About the Role We are looking for a Full Stack Developer with strong experience in application development, AI integration, and workflow automation. The ideal candidate combines frontend and backend development expertise with hands-on experience building AI agents, orchestrating automated processes, integrating multiple systems, and developing solutions that can independently execute tasks, make decisions, and interact with external tools. Implement Retrieval",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/sproutsai-inc/jobs/senior-backend-developer",
+   "company": "SproutsAI, Inc.",
+   "title": "Senior Backend Developer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/sproutsai-inc/jobs/senior-backend-developer?utm_source=api",
+   "postedAt": "2026-12-20",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "nodejs",
+    "reactjs",
+    "node.js",
+    "typescript"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": "3-6 years",
+   "snippet": "Backend-Engineer NodeJS-Developer API-Developer Software-Engineer About the Role You will be our back-end developer for our web and mobile applications. Our front end is ReactJS and backend is built using NodeJS with MongoDB and PostgreSQL as storage. This role is remote in India. Youll Get To Develop Backend application logic using Node.js with Typescript or Python Closely work with partners and contractors, maintain the overall integrity of the DevOps process Closely work with key business leaders to understand product roadmaps and continuously evaluate Tailorbird design choices Were Looking",
+   "score": 79
+  },
+  {
    "key": "recruitee:tether:2609045",
    "company": "Tether (Holepunch)",
    "title": "AI Research Engineer (Model Compression & Quantization)",
@@ -511,13 +570,13 @@
    "score": 78
   },
   {
-   "key": "lever:Sprinto:ee4bc6df-2ada-447e-a407-904a3ef0cb9a",
+   "key": "lever:Sprinto:87917894-f1b7-4921-93aa-d28129783a63",
    "company": "Sprinto",
    "title": "Full-Stack Engineer - Remote",
    "location": "Bengaluru",
    "where": "remote-india",
-   "url": "https://jobs.lever.co/Sprinto/ee4bc6df-2ada-447e-a407-904a3ef0cb9a",
-   "postedAt": "2022-01-18",
+   "url": "https://jobs.lever.co/Sprinto/87917894-f1b7-4921-93aa-d28129783a63",
+   "postedAt": "2026-12-20",
    "source": "lever:Sprinto",
    "tier": "B",
    "stack": [
@@ -787,6 +846,32 @@
    "score": 69
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd",
+   "company": "Elvoro",
+   "title": "AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd?utm_source=api",
+   "postedAt": "2026-12-20",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "openai",
+    "typescript",
+    "react",
+    "model context protocol",
+    "mcp",
+    "next.js"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "AI-Application-Developer Software-Developer Full-Stack-Developer Integration-Developer AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd Engagement: One-time freelance / fixed project-based contract Location: Remote, Global Compensation: To be agreed About & Mission Elvoro is a founder-led AI social media marketing and advertising company. We are now looking for a developer to connect our existing technology into Elvoro 's own app/connector inside ChatGPT, Claude and Grok , so users can request, preview, and publish or download finished social media content right in the chat. R",
+   "score": 69
+  },
+  {
    "key": "lever:gohighlevel:13c8402f-8cf0-4b09-b666-43e71b8b525e",
    "company": "HighLevel",
    "title": "Software Development Engineer - Backend",
@@ -933,6 +1018,24 @@
    ],
    "years": null,
    "snippet": "Team and Responsibilities Apache Pinot is a distributed analytics database built for real-time applications at massive scale . These aren't just benchmarks—they are production systems powering real customer experiences. At StarTree, you’ll work on the distributed systems behind this scale—solving hard problems in performance, reliability, concurrency, and data infrastructure. You Will Own and drive impactful distributed systems problems end-to-end, from inception through production launch. Mentor and grow engineers while learning from experienced, battle-tested engineers around you. Skills & E",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/cellexia-ltd/jobs/software-developer-cellexia-labs",
+   "company": "Cellexia Ltd",
+   "title": "Software Developer | Cellexia Labs",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/cellexia-ltd/jobs/software-developer-cellexia-labs?utm_source=api",
+   "postedAt": "2026-12-20",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Software-Developer Full-Stack-Developer Backend-Engineer Front-End-Developer Web-Developer Pay: INR 240k to 290k per month Cellexia Labs currently serves customers in markets all over the world, with our fastest-growing communities in Europe, the US, Canada, and Australia. We’re a fully remote, international team, small by design, where everyone owns something real and decisions are made by the people closest to the work. You’ll write the software that sits behind the brand: the tools our teams use, the integrations that connect our systems, and the experiences our customers see. Improve the c",
    "score": 63
   },
   {

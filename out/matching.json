@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-20T01:27:42.261Z",
+ "generatedAt": "2026-12-20T07:06:29.841Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 144,
- "newCount": 1,
- "closedCount": 1,
+ "matchingNow": 147,
+ "newCount": 3,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -365,6 +365,33 @@
    ],
    "years": "5 years",
    "snippet": "Provenir is the unified Decision Intelligence Platform that gives enterprises full control over end- to-end customer decisioning — to manage risk, drive growth, and transform business outcomes. This is a backend-heavy full-stack role: you should be an engineer who is at home in distributed, server-side systems first, with the range to also work competently across the stack when a feature calls for it. This role requires deep, hands-on backend expertise and extends into full ownership of features end to end — from service design through UI integration and deployment. • Build and maintain event-",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/hyre/jobs/full-stack-developer-agentic-ai-automation",
+   "company": "Hyre",
+   "title": "Full Stack Developer – Agentic AI & Automation",
+   "location": "Argentina; Belize; Brazil; Cameroon; Colombia; Guatemala; India; Kenya; Mexico; Pakistan; Peru; Philippines; Venezuela",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/hyre/jobs/full-stack-developer-agentic-ai-automation?utm_source=api",
+   "postedAt": "2026-12-20",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full stack",
+    "full-stack",
+    "javascript",
+    "typescript",
+    "node.js",
+    "langchain",
+    "langgraph"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": null,
+   "snippet": "Full-Stack-Developer Software-Engineer AI-Developer Automation-Developer Backend-Engineer Full Stack Developer – Agentic AI & Automation About the Role We are looking for a Full Stack Developer with strong experience in application development, AI integration, and workflow automation. The ideal candidate combines frontend and backend development expertise with hands-on experience building AI agents, orchestrating automated processes, integrating multiple systems, and developing solutions that can independently execute tasks, make decisions, and interact with external tools. Implement Retrieval",
    "score": 79
   },
   {
@@ -919,12 +946,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779219003",
+   "key": "greenhouse:sezzle:7779204003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779219003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -939,8 +966,8 @@
     "go",
     "python"
    ],
-   "years": "8+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
+   "years": "7+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
    "score": 71
   },
   {
@@ -1294,13 +1321,13 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725281003",
+   "key": "greenhouse:sezzle:7725285003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725281003",
-   "postedAt": "2026-05-05",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725285003",
+   "postedAt": "2026-08-24",
    "source": "greenhouse:sezzle",
    "via": "iris",
    "tier": "I",
@@ -1318,12 +1345,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031670003",
+   "key": "greenhouse:sezzle:8031663003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031663003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1338,6 +1365,24 @@
    ],
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/cellexia-ltd/jobs/software-developer-cellexia-labs",
+   "company": "Cellexia Ltd",
+   "title": "Software Developer | Cellexia Labs",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/cellexia-ltd/jobs/software-developer-cellexia-labs?utm_source=api",
+   "postedAt": "2026-12-20",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Software-Developer Full-Stack-Developer Backend-Engineer Front-End-Developer Web-Developer Pay: INR 240k to 290k per month Cellexia Labs currently serves customers in markets all over the world, with our fastest-growing communities in Europe, the US, Canada, and Australia. We’re a fully remote, international team, small by design, where everyone owns something real and decisions are made by the people closest to the work. You’ll write the software that sits behind the brand: the tools our teams use, the integrations that connect our systems, and the experiences our customers see. Improve the c",
    "score": 63
   },
   {
@@ -1384,6 +1429,27 @@
    ],
    "years": "5+ years",
    "snippet": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Onboard external MCP clients, AI assistants, agent platforms, and partners. What You'll Bring 5+ years of experience building and operating production software systems, with strong distributed systems fundamentals including idempotency, fault tolerance, backpressure, and failure recovery. 2+ years of experience building production LLM-power",
+   "score": 61
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd",
+   "company": "Elvoro",
+   "title": "AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd?utm_source=api",
+   "postedAt": "2026-12-20",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "typescript"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "AI-Application-Developer Software-Developer Full-Stack-Developer Integration-Developer AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd Engagement: One-time freelance / fixed project-based contract Location: Remote, Global Compensation: To be agreed About & Mission Elvoro is a founder-led AI social media marketing and advertising company. We are now looking for a developer to connect our existing technology into Elvoro 's own app/connector inside ChatGPT, Claude and Grok , so users can request, preview, and publish or download finished social media content right in the chat. R",
    "score": 61
   },
   {

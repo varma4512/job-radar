@@ -1,38 +1,80 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-20T01:27:42.261Z",
+ "generatedAt": "2026-12-20T07:06:29.841Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 144,
- "newCount": 1,
- "closedCount": 1,
+ "matchingNow": 147,
+ "newCount": 3,
+ "closedCount": 0,
  "jobs": [
   {
-   "key": "greenhouse:sezzle:7725281003",
-   "company": "Sezzle",
-   "title": "Senior Database Reliability Engineer ",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/hyre/jobs/full-stack-developer-agentic-ai-automation",
+   "company": "Hyre",
+   "title": "Full Stack Developer – Agentic AI & Automation",
+   "location": "Argentina; Belize; Brazil; Cameroon; Colombia; Guatemala; India; Kenya; Mexico; Pakistan; Peru; Philippines; Venezuela",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725281003",
-   "postedAt": "2026-05-05",
-   "source": "greenhouse:sezzle",
-   "via": "iris",
-   "tier": "I",
+   "url": "https://himalayas.app/companies/hyre/jobs/full-stack-developer-agentic-ai-automation?utm_source=api",
+   "postedAt": "2026-12-20",
+   "source": "Himalayas",
+   "tier": "board",
    "stack": [
-    "typescript"
+    "full stack",
+    "full-stack",
+    "javascript",
+    "typescript",
+    "node.js",
+    "langchain",
+    "langgraph"
    ],
    "otherStack": [
     "scala",
-    "go",
-    "python",
-    "golang"
+    "python"
    ],
-   "years": "6+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 6+ years of experi",
+   "years": null,
+   "snippet": "Full-Stack-Developer Software-Engineer AI-Developer Automation-Developer Backend-Engineer Full Stack Developer – Agentic AI & Automation About the Role We are looking for a Full Stack Developer with strong experience in application development, AI integration, and workflow automation. The ideal candidate combines frontend and backend development expertise with hands-on experience building AI agents, orchestrating automated processes, integrating multiple systems, and developing solutions that can independently execute tasks, make decisions, and interact with external tools. Implement Retrieval",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/cellexia-ltd/jobs/software-developer-cellexia-labs",
+   "company": "Cellexia Ltd",
+   "title": "Software Developer | Cellexia Labs",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/cellexia-ltd/jobs/software-developer-cellexia-labs?utm_source=api",
+   "postedAt": "2026-12-20",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Software-Developer Full-Stack-Developer Backend-Engineer Front-End-Developer Web-Developer Pay: INR 240k to 290k per month Cellexia Labs currently serves customers in markets all over the world, with our fastest-growing communities in Europe, the US, Canada, and Australia. We’re a fully remote, international team, small by design, where everyone owns something real and decisions are made by the people closest to the work. You’ll write the software that sits behind the brand: the tools our teams use, the integrations that connect our systems, and the experiences our customers see. Improve the c",
    "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd",
+   "company": "Elvoro",
+   "title": "AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd?utm_source=api",
+   "postedAt": "2026-12-20",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "typescript"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "AI-Application-Developer Software-Developer Full-Stack-Developer Integration-Developer AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd Engagement: One-time freelance / fixed project-based contract Location: Remote, Global Compensation: To be agreed About & Mission Elvoro is a founder-led AI social media marketing and advertising company. We are now looking for a developer to connect our existing technology into Elvoro 's own app/connector inside ChatGPT, Claude and Grok , so users can request, preview, and publish or download finished social media content right in the chat. R",
+   "score": 61
   }
  ]
 }
