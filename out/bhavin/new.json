@@ -1,13 +1,38 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-19T22:33:28.292Z",
+ "generatedAt": "2026-12-20T01:27:42.261Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 144,
- "newCount": 0,
- "closedCount": 0,
- "jobs": []
+ "newCount": 1,
+ "closedCount": 1,
+ "jobs": [
+  {
+   "key": "greenhouse:sezzle:7725281003",
+   "company": "Sezzle",
+   "title": "Senior Database Reliability Engineer ",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "where": "remote-india",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725281003",
+   "postedAt": "2026-05-05",
+   "source": "greenhouse:sezzle",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "typescript"
+   ],
+   "otherStack": [
+    "scala",
+    "go",
+    "python",
+    "golang"
+   ],
+   "years": "6+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 6+ years of experi",
+   "score": 63
+  }
+ ]
 }
