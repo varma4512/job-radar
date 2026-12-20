@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-20T13:47:50.304Z",
+ "generatedAt": "2026-12-20T20:18:50.373Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 145,
- "newCount": 1,
+ "matchingNow": 143,
+ "newCount": 0,
  "closedCount": 0,
  "jobs": [
   {
@@ -919,12 +919,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779204003",
+   "key": "greenhouse:sezzle:7779219003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779219003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -939,8 +939,8 @@
     "go",
     "python"
    ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "years": "8+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
    "score": 71
   },
   {
@@ -1325,13 +1325,13 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725285003",
+   "key": "greenhouse:sezzle:7725281003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725285003",
-   "postedAt": "2026-08-24",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725281003",
+   "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
    "tier": "I",
@@ -1349,12 +1349,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031663003",
+   "key": "greenhouse:sezzle:8031670003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031663003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1370,52 +1370,6 @@
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
    "score": 63
-  },
-  {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer",
-   "company": "Dropbox",
-   "title": "Senior Backend Product Software Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-12-10",
-   "source": "We Work Remotely (back-end)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "javascript"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "go",
-    "java",
-    "rust"
-   ],
-   "years": "9+ years",
-   "snippet": "Headquarters: Remote - Poland Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver exceptional user experiences. This year, Dropbox is on a mission to expedite the creation and implementation of AI-enable products by providing a comprehensive AI technology stack that facilitates speedy prototyping and reliable deployment of AI-driven functionalities. Excellent problem-solving skills and the ability to mak",
-   "score": 61
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer",
-   "company": "6sense",
-   "title": "Sr. AI Engineer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/6sense-sr-ai-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-10",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "langgraph",
-    "full-stack"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": "5+ years",
-   "snippet": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Onboard external MCP clients, AI assistants, agent platforms, and partners. What You'll Bring 5+ years of experience building and operating production software systems, with strong distributed systems fundamentals including idempotency, fault tolerance, backpressure, and failure recovery. 2+ years of experience building production LLM-power",
-   "score": 61
   },
   {
    "key": "greenhouse:bitgo:8869949002",

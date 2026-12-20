@@ -1,45 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-20T13:47:50.304Z",
+ "generatedAt": "2026-12-20T20:18:50.373Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 145,
- "newCount": 1,
+ "matchingNow": 143,
+ "newCount": 0,
  "closedCount": 0,
- "jobs": [
-  {
-   "key": "remotive:Remotive:2091138",
-   "company": "Lemon.io",
-   "title": "Senior React Full-stack Developer",
-   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
-   "where": "remote-global",
-   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-   "postedAt": "2026-12-18",
-   "source": "Remotive",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "fullstack",
-    "node.js",
-    "typescript",
-    "node"
-   ],
-   "otherStack": [
-    ".net",
-    "golang",
-    "java",
-    "php",
-    "python",
-    "ruby",
-    "scala",
-    "rust"
-   ],
-   "years": "5+ years",
-   "snippet": ".Net android AWS C++ fullstack golang ios java magento node.js php python react react js ruby/rails scala security shopify UI/UX wordpress blockchain AI/ML automation project management react native rust product management electron solidity Typescript angular Site Reliability infrastructure security next.js infrastructure Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your appli",
-   "score": 69
-  }
- ]
+ "jobs": []
 }
