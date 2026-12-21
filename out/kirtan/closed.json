@@ -1,13 +1,34 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-21T01:34:09.917Z",
+ "generatedAt": "2026-12-21T07:55:16.637Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 95,
+ "matchingNow": 93,
  "newCount": 0,
- "closedCount": 0,
- "jobs": []
+ "closedCount": 2,
+ "jobs": [
+  {
+   "key": "greenhouse:airbnb:8312713",
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-21T01:34:09.917Z",
+   "company": "AirBnB",
+   "title": "Systems Engineer, Tech Foundations (Jira cloud)",
+   "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
+   "source": "greenhouse:airbnb",
+   "closedOn": "2026-12-21"
+  },
+  {
+   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-21T01:34:09.917Z",
+   "company": "HighLevel",
+   "title": "Sr. SDE (Forward Deployment Engineer)",
+   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
+   "source": "lever:gohighlevel",
+   "closedOn": "2026-12-21"
+  }
+ ]
 }

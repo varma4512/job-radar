@@ -1,13 +1,34 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-21T01:34:09.917Z",
+ "generatedAt": "2026-12-21T07:55:16.637Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 143,
- "newCount": 0,
- "closedCount": 0,
- "jobs": []
+ "matchingNow": 144,
+ "newCount": 3,
+ "closedCount": 2,
+ "jobs": [
+  {
+   "key": "ashby:tekion:bb2f31d9-c9fc-4207-bbea-6965e246fbc5",
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-21T01:34:09.917Z",
+   "company": "Tekion",
+   "title": "Senior Software Engineer",
+   "url": "https://jobs.ashbyhq.com/Tekion/bb2f31d9-c9fc-4207-bbea-6965e246fbc5",
+   "source": "ashby:tekion",
+   "closedOn": "2026-12-21"
+  },
+  {
+   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-21T01:34:09.917Z",
+   "company": "HighLevel",
+   "title": "Sr. SDE (Forward Deployment Engineer)",
+   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
+   "source": "lever:gohighlevel",
+   "closedOn": "2026-12-21"
+  }
+ ]
 }

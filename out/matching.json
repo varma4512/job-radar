@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-21T01:34:09.917Z",
+ "generatedAt": "2026-12-21T07:55:16.637Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 143,
- "newCount": 0,
- "closedCount": 0,
+ "matchingNow": 144,
+ "newCount": 3,
+ "closedCount": 2,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -523,29 +523,6 @@
    "score": 78
   },
   {
-   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
-   "company": "HighLevel",
-   "title": "Forward Deployed Engineer(Managed Agents)",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
-   "postedAt": "2026-12-17",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [
-    "node.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "go",
-    "python"
-   ],
-   "years": "4-7 years",
-   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our PeopleWe’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. As a Forward Deployed Engineer on Managed Agents, you own that outcome end to end - from a customer's workflow to a production agent to measurable results. What You'll Do:: Customer & Affiliate Deployments: Translate customer workflows (lead qualification, booking, follow-up, sup",
-   "score": 76
-  },
-  {
    "key": "lever:gohighlevel:29c16f45-a4ca-4eb8-bc4a-1738dc9219c1",
    "company": "HighLevel",
    "title": "Lead Engineer - AI Studio",
@@ -919,12 +896,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779219003",
+   "key": "greenhouse:sezzle:7779204003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779219003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -939,8 +916,31 @@
     "go",
     "python"
    ],
+   "years": "7+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "score": 71
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-senior-ii",
+   "company": "Akamai Technologies",
+   "title": "Software Engineer.Senior II",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-senior-ii?utm_source=api",
+   "postedAt": "2026-12-21",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "full stack"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "golang"
+   ],
    "years": "8+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
+   "snippet": "Software-Engineer Full-Stack-Engineer Cloud-Software-Engineer Backend-Engineer DevOps-Engineer Do you have what it takes to build the technology of tomorrow? These solutions help to run one of the largest distributed systems in the world. You'll collaborate with teams across Akamai to gather requirements, architect solutions, implement features, and perform unit testing. As a Senior Software Engineer II, you will be responsible for: Creating new features, or enhance existing functionality, from design through testing and deployment Working in an agile sprint environment to deliver quality soft",
    "score": 71
   },
   {
@@ -1325,13 +1325,13 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725281003",
+   "key": "greenhouse:sezzle:7725285003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725281003",
-   "postedAt": "2026-05-05",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725285003",
+   "postedAt": "2026-08-24",
    "source": "greenhouse:sezzle",
    "via": "iris",
    "tier": "I",
@@ -1349,12 +1349,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031670003",
+   "key": "greenhouse:sezzle:8031663003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031663003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1369,6 +1369,24 @@
    ],
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/akamai-technologies/jobs/senior-enterprise-architect-8931146864",
+   "company": "Akamai Technologies",
+   "title": "Senior Enterprise Architect",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-enterprise-architect-8931146864?utm_source=api",
+   "postedAt": "2026-12-21",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Our work helps Akamai's strategic customers deliver world-class online experiences. Do what you love To be successful in this role you will: Hold a bachelor's degree and possess significant experience delivering technical products or services to customers. Have demonstrated hands-on experience resolving complex technical challenges Be comfortable with software development paradigms and have solid work experience with at least one mainstream programming language Be able to successfully navigate through a technical problem with a DevOps mindset Be able to analyze data, provide actionable solutio",
    "score": 63
   },
   {
@@ -2940,13 +2958,13 @@
    "score": 23
   },
   {
-   "key": "ashby:tekion:bb2f31d9-c9fc-4207-bbea-6965e246fbc5",
+   "key": "ashby:tekion:e31d0f58-7f3c-4897-9e0d-6a0a6ba60fba",
    "company": "Tekion",
    "title": "Senior Software Engineer",
    "location": "Bangalore HQ; India",
    "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/bb2f31d9-c9fc-4207-bbea-6965e246fbc5",
-   "postedAt": "2026-08-14",
+   "url": "https://jobs.ashbyhq.com/Tekion/e31d0f58-7f3c-4897-9e0d-6a0a6ba60fba",
+   "postedAt": "2026-09-17",
    "source": "ashby:tekion",
    "tier": "B",
    "stack": [
@@ -2958,7 +2976,7 @@
     "python"
    ],
    "years": "5–7 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. - 5–7 years of experience in",
+   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • 5–7 years of experience in",
    "score": 23
   },
   {

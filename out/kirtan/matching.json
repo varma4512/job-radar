@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-21T01:34:09.917Z",
+ "generatedAt": "2026-12-21T07:55:16.637Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 95,
+ "matchingNow": 93,
  "newCount": 0,
- "closedCount": 0,
+ "closedCount": 2,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -194,33 +194,6 @@
    "years": "4+ years",
    "snippet": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. We operate globally with offices in the US (NYC, Austin, Miami, Mountain View) APAC (Hong Kong, Shanghai, Beijing, Guangzhou, Singapore), and India. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery. Why Top Talent Chooses YipitData: Ownership That Matters : You’ll lead high-impact projects with real business outcomes Rapid Growth : We compress years of learning",
    "score": 86
-  },
-  {
-   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
-   "company": "HighLevel",
-   "title": "Forward Deployed Engineer(Managed Agents)",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
-   "postedAt": "2026-12-17",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [
-    "agentic",
-    "react",
-    "llm",
-    "rag",
-    "node.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "go",
-    "python"
-   ],
-   "years": "4-7 years",
-   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our PeopleWe’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. As a Forward Deployed Engineer on Managed Agents, you own that outcome end to end - from a customer's workflow to a production agent to measurable results. What You'll Do:: Customer & Affiliate Deployments: Translate customer workflows (lead qualification, booking, follow-up, sup",
-   "score": 84
   },
   {
    "key": "lever:gohighlevel:92002249-671d-4d08-96b0-e87c1d6082cb",
@@ -673,26 +646,6 @@
    ],
    "years": null,
    "snippet": "With over 20 years at the intersection of supply chain and algorithms, we developed a deep conviction that global supply chains needed something like Lyric. The role: You'll build the backend platform that Lyric's product teams and AI agents run on, taking ambiguous problems from design to production and owning how they behave there. - On agentic work: production agent loops, tools and orchestration, and the experiences built on them - Startup experience, a hands-on ownership style and clear communication when the path isn't prescribed ",
-   "score": 71
-  },
-  {
-   "key": "greenhouse:airbnb:8312713",
-   "company": "AirBnB",
-   "title": "Systems Engineer, Tech Foundations (Jira cloud)",
-   "location": "Remote - Bangalore, India; Bangalore, India (Office)",
-   "where": "remote-india",
-   "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
-   "postedAt": "2026-10-22",
-   "source": "greenhouse:airbnb",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "ai agents",
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": "3+ years",
-   "snippet": "Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. We navigated a pandemic, rebuilt our company from the ground up, had a successful IPO, and shipped product upgrades – all while working remotely. That experience didn't just change where we work. AI is fundamentally changing the leverage available to every team – compressing timelines, breaking down traditional job description silos, raising the ceiling on quality, and enabling small, focused groups to accomplish what once required much larger ones. The comp",
    "score": 71
   },
   {
