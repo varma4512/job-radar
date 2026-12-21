@@ -1,33 +1,23 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-21T07:55:16.637Z",
+ "generatedAt": "2026-12-21T19:58:10.764Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 93,
- "newCount": 0,
- "closedCount": 2,
+ "matchingNow": 94,
+ "newCount": 4,
+ "closedCount": 1,
  "jobs": [
   {
-   "key": "greenhouse:airbnb:8312713",
-   "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-21T01:34:09.917Z",
-   "company": "AirBnB",
-   "title": "Systems Engineer, Tech Foundations (Jira cloud)",
-   "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
-   "source": "greenhouse:airbnb",
-   "closedOn": "2026-12-21"
-  },
-  {
-   "key": "lever:gohighlevel:d7946dca-825f-4305-a232-7c80fc2d1344",
-   "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-21T01:34:09.917Z",
-   "company": "HighLevel",
-   "title": "Sr. SDE (Forward Deployment Engineer)",
-   "url": "https://jobs.lever.co/gohighlevel/d7946dca-825f-4305-a232-7c80fc2d1344",
-   "source": "lever:gohighlevel",
+   "key": "lever:cin7:8425c23b-07db-4e15-a713-4af987f539b7",
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-21T07:55:16.637Z",
+   "company": "Cin7",
+   "title": "Intermediate Software Engineer",
+   "url": "https://jobs.lever.co/cin7/8425c23b-07db-4e15-a713-4af987f539b7",
+   "source": "lever:cin7",
    "closedOn": "2026-12-21"
   }
  ]

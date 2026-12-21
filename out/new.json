@@ -1,77 +1,77 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-21T07:55:16.637Z",
+ "generatedAt": "2026-12-21T19:58:10.764Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 144,
+ "matchingNow": 142,
  "newCount": 3,
- "closedCount": 2,
+ "closedCount": 1,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-senior-ii",
-   "company": "Akamai Technologies",
-   "title": "Software Engineer.Senior II",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer",
+   "company": "Miratech",
+   "title": "Google Dialogflow Engineer",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-senior-ii?utm_source=api",
+   "url": "https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer?utm_source=api",
    "postedAt": "2026-12-21",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "full-stack",
-    "full stack"
+    "node.js"
    ],
    "otherStack": [
     "scala",
-    "python",
-    "golang"
+    "python"
    ],
-   "years": "8+ years",
-   "snippet": "Software-Engineer Full-Stack-Engineer Cloud-Software-Engineer Backend-Engineer DevOps-Engineer Do you have what it takes to build the technology of tomorrow? These solutions help to run one of the largest distributed systems in the world. You'll collaborate with teams across Akamai to gather requirements, architect solutions, implement features, and perform unit testing. As a Senior Software Engineer II, you will be responsible for: Creating new features, or enhance existing functionality, from design through testing and deployment Working in an agile sprint environment to deliver quality soft",
-   "score": 71
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/akamai-technologies/jobs/senior-enterprise-architect-8931146864",
-   "company": "Akamai Technologies",
-   "title": "Senior Enterprise Architect",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-enterprise-architect-8931146864?utm_source=api",
-   "postedAt": "2026-12-21",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our work helps Akamai's strategic customers deliver world-class online experiences. Do what you love To be successful in this role you will: Hold a bachelor's degree and possess significant experience delivering technical products or services to customers. Have demonstrated hands-on experience resolving complex technical challenges Be comfortable with software development paradigms and have solid work experience with at least one mainstream programming language Be able to successfully navigate through a technical problem with a DevOps mindset Be able to analyze data, provide actionable solutio",
+   "years": "5 years",
+   "snippet": "Dialogflow-Engineer Chatbot-Engineer AI-Engineer Backend-Engineer Conversational-AI-Engineer Miratech is looking for a Google Dialogflow Conversational AI Engineer to join our Bot Development team and contribute to building scalable, intelligent chatbot and voice bot solutions. In this role, you will design, develop, and optimize conversational AI experiences using Dialogflow CX/ES, cloud technologies, and backend integrations. Build scalable backend fulfillment services using Python or Node.js and integrate conversational AI solutions with enterprise systems through REST/GraphQL APIs. Design ",
    "score": 63
   },
   {
-   "key": "ashby:tekion:e31d0f58-7f3c-4897-9e0d-6a0a6ba60fba",
-   "company": "Tekion",
-   "title": "Senior Software Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/e31d0f58-7f3c-4897-9e0d-6a0a6ba60fba",
-   "postedAt": "2026-09-17",
-   "source": "ashby:tekion",
+   "key": "lever:Sprinto:83ef80b1-c6ef-40fa-960c-0939fbab72de",
+   "company": "Sprinto",
+   "title": "Forward Deployment Engineer",
+   "location": "Bengaluru",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/Sprinto/83ef80b1-c6ef-40fa-960c-0939fbab72de",
+   "postedAt": "2026-12-21",
+   "source": "lever:Sprinto",
    "tier": "B",
    "stack": [
-    "javascript"
+    "full-stack"
    ],
    "otherStack": [
-    "scala",
-    "java",
-    "python"
+    "go",
+    "scala"
    ],
-   "years": "5–7 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • 5–7 years of experience in",
-   "score": 23
+   "years": null,
+   "snippet": "Backed by top-tier investors such as Accel, Elevation, and Blume Ventures, we’ve raised $31.8M in funding to fuel our mission. Founded in 2020 by second-time entrepreneurs Girish Redekar and Raghuveer Kancherla, Sprinto is recognised as a Leader on G2 in Compliance Automation and has been named a LinkedIn Top Startup multiple years in a row. This is a cross-functional builder role inside Customer Experience & Product Management focused on fast time-to-value, strong customer trust, and repeatable deployment patterns. Key Responsibilities: Run structured discovery with customer admins, IT/securi",
+   "score": 58
+  },
+  {
+   "key": "ashby:refoldai:d8a285c0-2d4c-487e-9d5a-31178e35ad61",
+   "company": "refoldai",
+   "title": "Senior AI Engineer",
+   "location": "Bengaluru; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/refoldai/d8a285c0-2d4c-487e-9d5a-31178e35ad61",
+   "postedAt": "2026-12-21",
+   "source": "ashby:refoldai",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "langchain"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": "5+ years",
+   "snippet": "Refold AI has raised $6.5M from world-class investors including Eniac Ventures (early investors in Airbnb & Uber), Tidal Ventures, and Better Capital. - Collaborate with global teams and researchers in a fast-paced, remote-first setup. - 5+ years of experience in AI/ML with deep exposure to Generative AI and LLMs - Experience working in Memory Management, Context setting and RAG - 1-2 yrs of purely Backed SDE experience is a must for this role ",
+   "score": 28
   }
  ]
 }

@@ -1,13 +1,104 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-21T07:55:16.637Z",
+ "generatedAt": "2026-12-21T19:58:10.764Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 93,
- "newCount": 0,
- "closedCount": 2,
- "jobs": []
+ "matchingNow": 94,
+ "newCount": 4,
+ "closedCount": 1,
+ "jobs": [
+  {
+   "key": "lever:Sprinto:83ef80b1-c6ef-40fa-960c-0939fbab72de",
+   "company": "Sprinto",
+   "title": "Forward Deployment Engineer",
+   "location": "Bengaluru",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/Sprinto/83ef80b1-c6ef-40fa-960c-0939fbab72de",
+   "postedAt": "2026-12-21",
+   "source": "lever:Sprinto",
+   "tier": "B",
+   "stack": [
+    "full-stack",
+    "llm"
+   ],
+   "otherStack": [
+    "go",
+    "scala"
+   ],
+   "years": null,
+   "snippet": "Backed by top-tier investors such as Accel, Elevation, and Blume Ventures, we’ve raised $31.8M in funding to fuel our mission. Founded in 2020 by second-time entrepreneurs Girish Redekar and Raghuveer Kancherla, Sprinto is recognised as a Leader on G2 in Compliance Automation and has been named a LinkedIn Top Startup multiple years in a row. This is a cross-functional builder role inside Customer Experience & Product Management focused on fast time-to-value, strong customer trust, and repeatable deployment patterns. Key Responsibilities: Run structured discovery with customer admins, IT/securi",
+   "score": 66
+  },
+  {
+   "key": "lever:cin7:f670df86-54a9-4fd5-9997-87926b3547b0",
+   "company": "Cin7",
+   "title": "Intermediate Software Engineer",
+   "location": "Pune, IN",
+   "where": "india-office",
+   "url": "https://jobs.lever.co/cin7/f670df86-54a9-4fd5-9997-87926b3547b0",
+   "postedAt": "2026-11-03",
+   "source": "lever:cin7",
+   "tier": "W",
+   "stack": [
+    "javascript",
+    "agentic",
+    "llm"
+   ],
+   "otherStack": [
+    ".net",
+    "c#"
+   ],
+   "years": "2–4 years",
+   "snippet": "Cin7 India is proud of our culture and has been officially recognised with Great Place to Work® Certification™. This role focuses on .NET development across .NET Framework, .NET, and ASP.NET MVC applications, with frontend work using JavaScript, HTML, and CSS. This position requires that you reside in Ahmedabad or Pune, India. Use AI coding assistants and agentic tools such as GitHub Copilot, Claude Code, or Cursor as part of your daily workflow for code generation, debugging, test writing, and code review, while maintaining full ownership of the code you ship. Collaborate with product manager",
+   "score": 49
+  },
+  {
+   "key": "ashby:refoldai:42e7631a-31f4-4812-8c6e-2483c7b71008",
+   "company": "refoldai",
+   "title": "Senior Backend Engineer",
+   "location": "Bengaluru; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/refoldai/42e7631a-31f4-4812-8c6e-2483c7b71008",
+   "postedAt": "2026-12-21",
+   "source": "ashby:refoldai",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents",
+    "node.js"
+   ],
+   "otherStack": [
+    "golang",
+    "java",
+    "scala"
+   ],
+   "years": "3-5 yrs",
+   "snippet": "Refold AI has raised $6.5M from world-class investors including Eniac Ventures (early investors in Airbnb & Uber), Tidal Ventures, and Better Capital. - Build and maintain apps using Node.js, Golang, Java, and other cool tech. & 3-5 yrs of software development experience. - Solid skills in Node.js, Golang, or Java. - Strong experience with MongoDB and SQL databases.",
+   "score": 36
+  },
+  {
+   "key": "ashby:allica-bank:31c0f608-e2fa-4c68-9807-f7e9d1dd6168",
+   "company": "Allica Bank",
+   "title": "Senior Analytics Engineer",
+   "location": "Karnataka; Delhi; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/allica-bank/31c0f608-e2fa-4c68-9807-f7e9d1dd6168",
+   "postedAt": "2026-12-21",
+   "source": "ashby:allica-bank",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "- AI agents and shared intelligence: Over the past year, the team rolled out more than 25 AI agents and skills tailored to different stages of the customer lifecycle. It is both the suite of production growth agents and the connective layer that shares context, actions and outcomes across the team. - Cross-functional working: Work alongside growth managers, product owners, engineers and distribution to shape what and how the squad builds, using data and AI to improve the customer journey, customer experience and organisational goals. - Shared intelligence layer: Maintain a central growth intel",
+   "score": 28
+  }
+ ]
 }

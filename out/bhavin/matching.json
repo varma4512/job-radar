@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-21T07:55:16.637Z",
+ "generatedAt": "2026-12-21T19:58:10.764Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 144,
+ "matchingNow": 142,
  "newCount": 3,
- "closedCount": 2,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -896,12 +896,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779204003",
+   "key": "greenhouse:sezzle:7779219003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779219003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -916,8 +916,8 @@
     "go",
     "python"
    ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "years": "8+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
    "score": 71
   },
   {
@@ -972,49 +972,6 @@
    ],
    "years": "5+ years",
    "snippet": ".Net android AWS C++ fullstack golang ios java magento node.js php python react react js ruby/rails scala security shopify UI/UX wordpress blockchain AI/ML automation project management react native rust product management electron solidity Typescript angular Site Reliability infrastructure security next.js infrastructure Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your appli",
-   "score": 69
-  },
-  {
-   "key": "wwr:We Work Remotely (back-end):https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces",
-   "company": "Okta",
-   "title": "Senior Software Engineer, Core Service Interfaces",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "postedAt": "2026-12-11",
-   "source": "We Work Remotely (back-end)",
-   "tier": "board",
-   "stack": [
-    "nodejs",
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "5+ years",
-   "snippet": "Headquarters: Canada Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. This work requires a relentless drive to solve complex challenges with real-world stakes. The Core Service Interfaces Team The Core Service Interfaces team owns the building blocks and core services that power how developers and administrators interact with Auth0, from the customer-facing Management API to the backend that drives the Management Dashboard. We streamline and bring consistency to how we build customer facing APIs for Auth0, standardizing our architecture and p",
-   "score": 69
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk",
-   "company": "GitLab",
-   "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-11",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "fullstack",
-    "typescript",
-    "node.js",
-    "full-stack"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Headquarters: Remote, Canada GitLab is the intelligent orchestration platform for DevSecOps. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. We're extracting it into a true software development kit (SDK): a set of well-versioned TypeScript packages that editor extensions, our web-based Duo Chat on GitLab.com, and even",
    "score": 69
   },
   {
@@ -1325,13 +1282,13 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725285003",
+   "key": "greenhouse:sezzle:7725281003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725285003",
-   "postedAt": "2026-08-24",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725281003",
+   "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
    "tier": "I",
@@ -1349,12 +1306,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031663003",
+   "key": "greenhouse:sezzle:8031670003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031663003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1372,21 +1329,24 @@
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/akamai-technologies/jobs/senior-enterprise-architect-8931146864",
-   "company": "Akamai Technologies",
-   "title": "Senior Enterprise Architect",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer",
+   "company": "Miratech",
+   "title": "Google Dialogflow Engineer",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-enterprise-architect-8931146864?utm_source=api",
+   "url": "https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer?utm_source=api",
    "postedAt": "2026-12-21",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "full-stack"
+    "node.js"
    ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Our work helps Akamai's strategic customers deliver world-class online experiences. Do what you love To be successful in this role you will: Hold a bachelor's degree and possess significant experience delivering technical products or services to customers. Have demonstrated hands-on experience resolving complex technical challenges Be comfortable with software development paradigms and have solid work experience with at least one mainstream programming language Be able to successfully navigate through a technical problem with a DevOps mindset Be able to analyze data, provide actionable solutio",
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": "5 years",
+   "snippet": "Dialogflow-Engineer Chatbot-Engineer AI-Engineer Backend-Engineer Conversational-AI-Engineer Miratech is looking for a Google Dialogflow Conversational AI Engineer to join our Bot Development team and contribute to building scalable, intelligent chatbot and voice bot solutions. In this role, you will design, develop, and optimize conversational AI experiences using Dialogflow CX/ES, cloud technologies, and backend integrations. Build scalable backend fulfillment services using Python or Node.js and integrate conversational AI solutions with enterprise systems through REST/GraphQL APIs. Design ",
    "score": 63
   },
   {
@@ -1434,6 +1394,27 @@
    "years": null,
    "snippet": "Plane is the #1 work infrastructure in aerospace, defense, financial services, and other regulated industries: organizations whose requirements for control, auditability, and data residency rule most software out. Agents are only as good as the context they can see and the state they are allowed to change, so shared context, explicit state, durable history, and accountable action are not items on our roadmap. You will own the Node and TypeScript services that carry all of it, which means the importers that move a company's history without losing a comment, the integrations that keep two system",
    "score": 59
+  },
+  {
+   "key": "lever:Sprinto:83ef80b1-c6ef-40fa-960c-0939fbab72de",
+   "company": "Sprinto",
+   "title": "Forward Deployment Engineer",
+   "location": "Bengaluru",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/Sprinto/83ef80b1-c6ef-40fa-960c-0939fbab72de",
+   "postedAt": "2026-12-21",
+   "source": "lever:Sprinto",
+   "tier": "B",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "go",
+    "scala"
+   ],
+   "years": null,
+   "snippet": "Backed by top-tier investors such as Accel, Elevation, and Blume Ventures, we’ve raised $31.8M in funding to fuel our mission. Founded in 2020 by second-time entrepreneurs Girish Redekar and Raghuveer Kancherla, Sprinto is recognised as a Leader on G2 in Compliance Automation and has been named a LinkedIn Top Startup multiple years in a row. This is a cross-functional builder role inside Customer Experience & Product Management focused on fast time-to-value, strong customer trust, and repeatable deployment patterns. Key Responsibilities: Run structured discovery with customer admins, IT/securi",
+   "score": 58
   },
   {
    "key": "lever:Sprinto:e93a9b23-2136-4d16-8bf7-7f6a5d474f61",
@@ -1602,26 +1583,6 @@
    "years": "5+ years",
    "snippet": "You'll design, build, and operate systems that are both robust and highly automated — enabling us to provision new projects reliably at scale, optimize resource utilization, and deliver a seamless experience to the millions of databases which we manage. - Have strong software engineering skills (Go and Typescript required); - Experience building and operating cloud infrastructure or distributed systems at scale; - Have 5+ years experience with cloud infrastructure (AWS required, additional experience with GCP and Azure is a plus) - particularly compute, networking, and storage services; - Have",
    "score": 58
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d",
-   "company": "Fivetran",
-   "title": "Sr. Analytics Engineer - R&D",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/fivetran-sr-analytics-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-11",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "Headquarters: PHL - Remote From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. As we bring our teams and technology together, we’re building on the strengths of both companies while continuing to deliver the products and experiences our customers know and trust. This is a full-time remote position based in the Philippines. With Fivetran and dbt Labs now one company, there are open qu",
-   "score": 53
   },
   {
    "key": "greenhouse:bitwarden:8237396003",
@@ -2411,6 +2372,27 @@
    "score": 28
   },
   {
+   "key": "ashby:refoldai:d8a285c0-2d4c-487e-9d5a-31178e35ad61",
+   "company": "refoldai",
+   "title": "Senior AI Engineer",
+   "location": "Bengaluru; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/refoldai/d8a285c0-2d4c-487e-9d5a-31178e35ad61",
+   "postedAt": "2026-12-21",
+   "source": "ashby:refoldai",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "langchain"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": "5+ years",
+   "snippet": "Refold AI has raised $6.5M from world-class investors including Eniac Ventures (early investors in Airbnb & Uber), Tidal Ventures, and Better Capital. - Collaborate with global teams and researchers in a fast-paced, remote-first setup. - 5+ years of experience in AI/ML with deep exposure to Generative AI and LLMs - Experience working in Memory Management, Context setting and RAG - 1-2 yrs of purely Backed SDE experience is a must for this role ",
+   "score": 28
+  },
+  {
    "key": "ashby:plotlineso:3cbddc0b-20b7-4eb1-8eb7-989ebf62f2f7",
    "company": "plotlineso",
    "title": "GTM Engineer",
@@ -2955,28 +2937,6 @@
    ],
    "years": null,
    "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
-   "score": 23
-  },
-  {
-   "key": "ashby:tekion:e31d0f58-7f3c-4897-9e0d-6a0a6ba60fba",
-   "company": "Tekion",
-   "title": "Senior Software Engineer",
-   "location": "Bangalore HQ; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/Tekion/e31d0f58-7f3c-4897-9e0d-6a0a6ba60fba",
-   "postedAt": "2026-09-17",
-   "source": "ashby:tekion",
-   "tier": "B",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "scala",
-    "java",
-    "python"
-   ],
-   "years": "5–7 years",
-   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • 5–7 years of experience in",
    "score": 23
   },
   {
