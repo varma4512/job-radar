@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-21T19:58:10.764Z",
+ "generatedAt": "2026-12-22T03:31:23.254Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 94,
- "newCount": 4,
- "closedCount": 1,
+ "matchingNow": 95,
+ "newCount": 1,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -864,6 +864,28 @@
    ],
    "years": null,
    "snippet": "Team and Responsibilities Apache Pinot is a distributed analytics database built for real-time applications at massive scale . These aren't just benchmarks—they are production systems powering real customer experiences. At StarTree, you’ll work on the distributed systems behind this scale—solving hard problems in performance, reliability, concurrency, and data infrastructure. You Will Own and drive impactful distributed systems problems end-to-end, from inception through production launch. Mentor and grow engineers while learning from experienced, battle-tested engineers around you. Skills & E",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/miratech/jobs/amazon-connect-developer",
+   "company": "Miratech",
+   "title": "Amazon Connect Developer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/miratech/jobs/amazon-connect-developer?utm_source=api",
+   "postedAt": "2026-12-21",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "node.js"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "java"
+   ],
+   "years": "4+ years",
+   "snippet": "Amazon-Connect-Developer Contact-Center-Developer Cloud-Engineer Integration-Developer Backend-Engineer We are seeking an experienced Amazon Connect Engineer to design, build, and optimize advanced contact center solutions on AWS. Build and support integrations with CRM platforms, third-party applications, APIs, and backend systems. 4+ years of hands-on experience designing and building Amazon Connect contact flows with DynamoDB and Lambda. Strong experience in call routing design (routing profiles, queues, callbacks, emergency messaging, and dynamic business hours/holiday routing). Proficienc",
    "score": 63
   },
   {

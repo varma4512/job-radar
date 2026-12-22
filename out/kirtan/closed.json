@@ -1,24 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-21T19:58:10.764Z",
+ "generatedAt": "2026-12-22T03:31:23.254Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 94,
- "newCount": 4,
- "closedCount": 1,
- "jobs": [
-  {
-   "key": "lever:cin7:8425c23b-07db-4e15-a713-4af987f539b7",
-   "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-21T07:55:16.637Z",
-   "company": "Cin7",
-   "title": "Intermediate Software Engineer",
-   "url": "https://jobs.lever.co/cin7/8425c23b-07db-4e15-a713-4af987f539b7",
-   "source": "lever:cin7",
-   "closedOn": "2026-12-21"
-  }
- ]
+ "matchingNow": 95,
+ "newCount": 1,
+ "closedCount": 0,
+ "jobs": []
 }

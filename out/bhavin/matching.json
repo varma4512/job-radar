@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-21T19:58:10.764Z",
+ "generatedAt": "2026-12-22T03:31:23.254Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 142,
- "newCount": 3,
- "closedCount": 1,
+ "matchingNow": 141,
+ "newCount": 1,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -921,29 +921,6 @@
    "score": 71
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-senior-ii",
-   "company": "Akamai Technologies",
-   "title": "Software Engineer.Senior II",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-senior-ii?utm_source=api",
-   "postedAt": "2026-12-21",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "full stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "golang"
-   ],
-   "years": "8+ years",
-   "snippet": "Software-Engineer Full-Stack-Engineer Cloud-Software-Engineer Backend-Engineer DevOps-Engineer Do you have what it takes to build the technology of tomorrow? These solutions help to run one of the largest distributed systems in the world. You'll collaborate with teams across Akamai to gather requirements, architect solutions, implement features, and perform unit testing. As a Senior Software Engineer II, you will be responsible for: Creating new features, or enhance existing functionality, from design through testing and deployment Working in an agile sprint environment to deliver quality soft",
-   "score": 71
-  },
-  {
    "key": "remotive:Remotive:2091138",
    "company": "Lemon.io",
    "title": "Senior React Full-stack Developer",
@@ -1329,12 +1306,12 @@
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/miratech/jobs/amazon-connect-developer",
    "company": "Miratech",
-   "title": "Google Dialogflow Engineer",
+   "title": "Amazon Connect Developer",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer?utm_source=api",
+   "url": "https://himalayas.app/companies/miratech/jobs/amazon-connect-developer?utm_source=api",
    "postedAt": "2026-12-21",
    "source": "Himalayas",
    "tier": "board",
@@ -1343,10 +1320,11 @@
    ],
    "otherStack": [
     "scala",
-    "python"
+    "python",
+    "java"
    ],
-   "years": "5 years",
-   "snippet": "Dialogflow-Engineer Chatbot-Engineer AI-Engineer Backend-Engineer Conversational-AI-Engineer Miratech is looking for a Google Dialogflow Conversational AI Engineer to join our Bot Development team and contribute to building scalable, intelligent chatbot and voice bot solutions. In this role, you will design, develop, and optimize conversational AI experiences using Dialogflow CX/ES, cloud technologies, and backend integrations. Build scalable backend fulfillment services using Python or Node.js and integrate conversational AI solutions with enterprise systems through REST/GraphQL APIs. Design ",
+   "years": "4+ years",
+   "snippet": "Amazon-Connect-Developer Contact-Center-Developer Cloud-Engineer Integration-Developer Backend-Engineer We are seeking an experienced Amazon Connect Engineer to design, build, and optimize advanced contact center solutions on AWS. Build and support integrations with CRM platforms, third-party applications, APIs, and backend systems. 4+ years of hands-on experience designing and building Amazon Connect contact flows with DynamoDB and Lambda. Strong experience in call routing design (routing profiles, queues, callbacks, emergency messaging, and dynamic business hours/holiday routing). Proficienc",
    "score": 63
   },
   {

@@ -1,24 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-21T19:58:10.764Z",
+ "generatedAt": "2026-12-22T03:31:23.254Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 142,
- "newCount": 3,
- "closedCount": 1,
- "jobs": [
-  {
-   "key": "ashby:tekion:e31d0f58-7f3c-4897-9e0d-6a0a6ba60fba",
-   "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21T07:55:16.637Z",
-   "company": "Tekion",
-   "title": "Senior Software Engineer",
-   "url": "https://jobs.ashbyhq.com/Tekion/e31d0f58-7f3c-4897-9e0d-6a0a6ba60fba",
-   "source": "ashby:tekion",
-   "closedOn": "2026-12-21"
-  }
- ]
+ "matchingNow": 141,
+ "newCount": 1,
+ "closedCount": 0,
+ "jobs": []
 }

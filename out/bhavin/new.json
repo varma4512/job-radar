@@ -1,22 +1,22 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-21T19:58:10.764Z",
+ "generatedAt": "2026-12-22T03:31:23.254Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 142,
- "newCount": 3,
- "closedCount": 1,
+ "matchingNow": 141,
+ "newCount": 1,
+ "closedCount": 0,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/miratech/jobs/amazon-connect-developer",
    "company": "Miratech",
-   "title": "Google Dialogflow Engineer",
+   "title": "Amazon Connect Developer",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer?utm_source=api",
+   "url": "https://himalayas.app/companies/miratech/jobs/amazon-connect-developer?utm_source=api",
    "postedAt": "2026-12-21",
    "source": "Himalayas",
    "tier": "board",
@@ -25,53 +25,12 @@
    ],
    "otherStack": [
     "scala",
-    "python"
+    "python",
+    "java"
    ],
-   "years": "5 years",
-   "snippet": "Dialogflow-Engineer Chatbot-Engineer AI-Engineer Backend-Engineer Conversational-AI-Engineer Miratech is looking for a Google Dialogflow Conversational AI Engineer to join our Bot Development team and contribute to building scalable, intelligent chatbot and voice bot solutions. In this role, you will design, develop, and optimize conversational AI experiences using Dialogflow CX/ES, cloud technologies, and backend integrations. Build scalable backend fulfillment services using Python or Node.js and integrate conversational AI solutions with enterprise systems through REST/GraphQL APIs. Design ",
+   "years": "4+ years",
+   "snippet": "Amazon-Connect-Developer Contact-Center-Developer Cloud-Engineer Integration-Developer Backend-Engineer We are seeking an experienced Amazon Connect Engineer to design, build, and optimize advanced contact center solutions on AWS. Build and support integrations with CRM platforms, third-party applications, APIs, and backend systems. 4+ years of hands-on experience designing and building Amazon Connect contact flows with DynamoDB and Lambda. Strong experience in call routing design (routing profiles, queues, callbacks, emergency messaging, and dynamic business hours/holiday routing). Proficienc",
    "score": 63
-  },
-  {
-   "key": "lever:Sprinto:83ef80b1-c6ef-40fa-960c-0939fbab72de",
-   "company": "Sprinto",
-   "title": "Forward Deployment Engineer",
-   "location": "Bengaluru",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/Sprinto/83ef80b1-c6ef-40fa-960c-0939fbab72de",
-   "postedAt": "2026-12-21",
-   "source": "lever:Sprinto",
-   "tier": "B",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "go",
-    "scala"
-   ],
-   "years": null,
-   "snippet": "Backed by top-tier investors such as Accel, Elevation, and Blume Ventures, we’ve raised $31.8M in funding to fuel our mission. Founded in 2020 by second-time entrepreneurs Girish Redekar and Raghuveer Kancherla, Sprinto is recognised as a Leader on G2 in Compliance Automation and has been named a LinkedIn Top Startup multiple years in a row. This is a cross-functional builder role inside Customer Experience & Product Management focused on fast time-to-value, strong customer trust, and repeatable deployment patterns. Key Responsibilities: Run structured discovery with customer admins, IT/securi",
-   "score": 58
-  },
-  {
-   "key": "ashby:refoldai:d8a285c0-2d4c-487e-9d5a-31178e35ad61",
-   "company": "refoldai",
-   "title": "Senior AI Engineer",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/refoldai/d8a285c0-2d4c-487e-9d5a-31178e35ad61",
-   "postedAt": "2026-12-21",
-   "source": "ashby:refoldai",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "langchain"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "5+ years",
-   "snippet": "Refold AI has raised $6.5M from world-class investors including Eniac Ventures (early investors in Airbnb & Uber), Tidal Ventures, and Better Capital. - Collaborate with global teams and researchers in a fast-paced, remote-first setup. - 5+ years of experience in AI/ML with deep exposure to Generative AI and LLMs - Experience working in Memory Management, Context setting and RAG - 1-2 yrs of purely Backed SDE experience is a must for this role ",
-   "score": 28
   }
  ]
 }
