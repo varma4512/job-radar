@@ -1,64 +1,39 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-22T12:07:52.036Z",
+ "generatedAt": "2026-12-22T20:02:06.280Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 95,
- "newCount": 2,
- "closedCount": 1,
+ "matchingNow": 91,
+ "newCount": 1,
+ "closedCount": 2,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/sutherland/jobs/job-template-consultant-full-stack-developers",
-   "company": "Sutherland",
-   "title": "Job Template: Consultant - Full Stack Developers",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/sutherland/jobs/job-template-consultant-full-stack-developers?utm_source=api",
+   "key": "greenhouse:ensono:4766526005",
+   "company": "Ensono",
+   "title": "Senior Monitoring Engineer",
+   "location": "Hyderabad, India; Pune, India",
+   "where": "india-office",
+   "url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4766526005",
    "postedAt": "2026-12-22",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full stack",
-    "full-stack",
-    "javascript",
-    "react",
-    "node.js"
-   ],
-   "otherStack": [
-    "c#",
-    "java",
-    "python",
-    "scala"
-   ],
-   "years": "4+ years",
-   "snippet": "Full-Stack-Developer Software-Engineer Web-Developer Cloud-Software-Engineer The engineers should be fully hands-on and should be proficient in more than one programming languages (C#/Java/Python) and JavaScript. The role requires the candidate to implement scalable applications. This requires experience and expertise of latest cloud-based architecture patterns and have good knowledge in leveraging different PaaS offerings on different cloud platforms (GCP/AWS/Azure etc.). The developer should also have experience/expertise developing desktop / mobile applications/ web applications /database t",
-   "score": 79
-  },
-  {
-   "key": "lever:jumpcloud:c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
-   "company": "JumpCloud",
-   "title": "Software Engineer, Developer Experience - India",
-   "location": "Bangalore, India - Remote",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/jumpcloud/c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
-   "postedAt": "2026-12-17",
-   "source": "lever:jumpcloud",
+   "source": "greenhouse:ensono",
    "via": "iris",
    "tier": "I",
    "stack": [
-    "ai agents",
-    "typescript"
+    "node.js",
+    "javascript",
+    "typescript",
+    "react"
    ],
    "otherStack": [
-    "go",
+    "java",
     "python"
    ],
-   "years": "4+ years",
-   "snippet": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About the Role We're hiring a Software Engineer III to join the Developer Experience (DevEx) team within JumpCloud's Cloud Platform organization. DevEx exists to make every JumpCloud engineer faster and safer. Write production-quality Go, Python, or TypeScript for internal tools, CLIs, platform APIs, and automation that teams use every day. Bring AI-assisted engineering tools (Claude Code, Cursor, GitHub Copilot) into the developer workflow, and help teams adopt them safely. We're Looking For: 4+ years of sof",
-   "score": 71
+   "years": null,
+   "snippet": "As a relentless ally, we accelerate clients’ digital transformation to achieve business outcomes that stand to last. With certified experts in AWS, Azure and Google Cloud and recognized as Microsoft Datacenter Transformation Partner of the Year, Ensono has over 2,900 associates globally and is headquartered in greater Chicago. With cross-platform certifications and decades of experience, our technology experts become an extension of your team so you’re continuously innovating – doing more with less while remaining secure. Description The Frontends and Monitoring Product Oriented Delivery team ",
+   "score": 44
   }
  ]
 }

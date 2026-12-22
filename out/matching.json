@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-22T12:07:52.036Z",
+ "generatedAt": "2026-12-22T20:02:06.280Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 141,
- "newCount": 2,
- "closedCount": 1,
+ "matchingNow": 140,
+ "newCount": 4,
+ "closedCount": 2,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -365,32 +365,6 @@
    ],
    "years": "5 years",
    "snippet": "Provenir is the unified Decision Intelligence Platform that gives enterprises full control over end- to-end customer decisioning — to manage risk, drive growth, and transform business outcomes. This is a backend-heavy full-stack role: you should be an engineer who is at home in distributed, server-side systems first, with the range to also work competently across the stack when a feature calls for it. This role requires deep, hands-on backend expertise and extends into full ownership of features end to end — from service design through UI integration and deployment. • Build and maintain event-",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/sutherland/jobs/job-template-consultant-full-stack-developers",
-   "company": "Sutherland",
-   "title": "Job Template: Consultant - Full Stack Developers",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/sutherland/jobs/job-template-consultant-full-stack-developers?utm_source=api",
-   "postedAt": "2026-12-22",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full stack",
-    "full-stack",
-    "javascript",
-    "node.js"
-   ],
-   "otherStack": [
-    "c#",
-    "java",
-    "python",
-    "scala"
-   ],
-   "years": "4+ years",
-   "snippet": "Full-Stack-Developer Software-Engineer Web-Developer Cloud-Software-Engineer The engineers should be fully hands-on and should be proficient in more than one programming languages (C#/Java/Python) and JavaScript. The role requires the candidate to implement scalable applications. This requires experience and expertise of latest cloud-based architecture patterns and have good knowledge in leveraging different PaaS offerings on different cloud platforms (GCP/AWS/Azure etc.). The developer should also have experience/expertise developing desktop / mobile applications/ web applications /database t",
    "score": 79
   },
   {
@@ -922,12 +896,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779204003",
+   "key": "greenhouse:sezzle:7779220003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779220003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -942,15 +916,15 @@
     "go",
     "python"
    ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "years": "8+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
    "score": 71
   },
   {
    "key": "remotive:Remotive:2091138",
    "company": "Lemon.io",
    "title": "Senior React Full-stack Developer",
-   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East) | Anywhere in the World",
    "where": "remote-global",
    "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
    "postedAt": "2026-12-18",
@@ -1241,28 +1215,6 @@
    "score": 63
   },
   {
-   "key": "lever:jumpcloud:c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
-   "company": "JumpCloud",
-   "title": "Software Engineer, Developer Experience - India",
-   "location": "Bangalore, India - Remote",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/jumpcloud/c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
-   "postedAt": "2026-12-17",
-   "source": "lever:jumpcloud",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "go",
-    "python"
-   ],
-   "years": "4+ years",
-   "snippet": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About the Role We're hiring a Software Engineer III to join the Developer Experience (DevEx) team within JumpCloud's Cloud Platform organization. DevEx exists to make every JumpCloud engineer faster and safer. Write production-quality Go, Python, or TypeScript for internal tools, CLIs, platform APIs, and automation that teams use every day. Bring AI-assisted engineering tools (Claude Code, Cursor, GitHub Copilot) into the developer workflow, and help teams adopt them safely. We're Looking For: 4+ years of sof",
-   "score": 63
-  },
-  {
    "key": "greenhouse:mariadbplc:4960499101",
    "company": "MariaDB plc",
    "title": "Senior Data Analytics Engineer",
@@ -1307,13 +1259,13 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725285003",
+   "key": "greenhouse:sezzle:7725279003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725285003",
-   "postedAt": "2026-08-24",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725279003",
+   "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
    "tier": "I",
@@ -1331,12 +1283,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031663003",
+   "key": "greenhouse:sezzle:8031671003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031663003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031671003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1350,7 +1302,25 @@
     "golang"
    ],
    "years": "6+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation: For this senior role, with 6+ years of experience, the com",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/dell/jobs/principal-engineer-service-delivery-1917574597",
+   "company": "dell",
+   "title": "Principal Engineer, Service Delivery",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/dell/jobs/principal-engineer-service-delivery-1917574597?utm_source=api",
+   "postedAt": "2026-12-22",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "node"
+   ],
+   "otherStack": [],
+   "years": "7+ years",
+   "snippet": "Here’s what we are looking for with this role: Essential Requirements 7+ years with HPC or GenAI clusters, GPU based systems, AI infrastructure, or related fields Deep hands‑on experience with GPU deployment, configuration, and multi-node testing Proficiency with benchmarking tools: HPL, STREAM, NCCL, RCCL, MxP Red Hat certification (RHCSA/RHCE) or 7+ years of relevant RH distros experience Experience with GenAI/HPC networking (InfiniBand and/or RoCE) Desirable Requirements •Bachelor’s degree •Strong proven ability to lead sub-teams Originally posted on Himalayas",
    "score": 63
   },
   {
@@ -1522,27 +1492,6 @@
    ],
    "years": null,
    "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. It exists because AI builders and platform partners need a database they can give to every prototype without the cost or the wait: sub-second provisioning, a footprint small enough to run inside a sandbox, and an upgrade path to full Supabase when an app graduates to production. - Own the developer experience end to end: the CLI, local tooling, and docs - Have substantial backend or full-stack experience with strong fluency in Rust, have shipped production Rust, and have built",
-   "score": 58
-  },
-  {
-   "key": "ashby:supabase:4eb14408-51e6-4c58-812a-3782d5c0b045",
-   "company": "Supabase",
-   "title": "Platform Engineer - Compute Capacity",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/4eb14408-51e6-4c58-812a-3782d5c0b045",
-   "postedAt": "2026-09-02",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "python",
-    "go"
-   ],
-   "years": null,
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Have 5+ years across infrastructure engineering, SRE, platform, or capacity engineering, ideally at SaaS or cloud infrastructure scale - Have production software engineering experience — you've owned and operated a service, not just a notebook. Comfortable in modern languages like TypeScript, Python, and Go - Have experience with Infrastructure as Code (Pulumi or Terraform) - Fully Remote Once a year, the entire company gathers in a new city for a week of connection, collabo",
    "score": 58
   },
   {
@@ -1927,6 +1876,30 @@
    ],
    "years": "5+ years",
    "snippet": "We work directly with state-owned distribution and transmission electricity utilities to transform their decades of fragmented operational data into deployable, decision-grade intelligence. As a Senior Full Stack Engineer, you will play a central role in designing, developing, and scaling Pravāh's AI-driven grid intelligence platform end-to-end, from interactive frontends that make complex energy data actionable, to backend services that power real-time forecasting and grid analytics for some of India's largest utilities. - Design and implement high-performance web applications using TypeScrip",
+   "score": 44
+  },
+  {
+   "key": "greenhouse:ensono:4766526005",
+   "company": "Ensono",
+   "title": "Senior Monitoring Engineer",
+   "location": "Hyderabad, India; Pune, India",
+   "where": "india-office",
+   "url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4766526005",
+   "postedAt": "2026-12-22",
+   "source": "greenhouse:ensono",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "node.js",
+    "javascript",
+    "typescript"
+   ],
+   "otherStack": [
+    "java",
+    "python"
+   ],
+   "years": null,
+   "snippet": "As a relentless ally, we accelerate clients’ digital transformation to achieve business outcomes that stand to last. With certified experts in AWS, Azure and Google Cloud and recognized as Microsoft Datacenter Transformation Partner of the Year, Ensono has over 2,900 associates globally and is headquartered in greater Chicago. With cross-platform certifications and decades of experience, our technology experts become an extension of your team so you’re continuously innovating – doing more with less while remaining secure. Description The Frontends and Monitoring Product Oriented Delivery team ",
    "score": 44
   },
   {

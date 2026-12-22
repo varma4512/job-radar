@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-22T12:07:52.036Z",
+ "generatedAt": "2026-12-22T20:02:06.280Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 95,
- "newCount": 2,
- "closedCount": 1,
+ "matchingNow": 91,
+ "newCount": 1,
+ "closedCount": 2,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -419,33 +419,6 @@
    "score": 79
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/sutherland/jobs/job-template-consultant-full-stack-developers",
-   "company": "Sutherland",
-   "title": "Job Template: Consultant - Full Stack Developers",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/sutherland/jobs/job-template-consultant-full-stack-developers?utm_source=api",
-   "postedAt": "2026-12-22",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full stack",
-    "full-stack",
-    "javascript",
-    "react",
-    "node.js"
-   ],
-   "otherStack": [
-    "c#",
-    "java",
-    "python",
-    "scala"
-   ],
-   "years": "4+ years",
-   "snippet": "Full-Stack-Developer Software-Engineer Web-Developer Cloud-Software-Engineer The engineers should be fully hands-on and should be proficient in more than one programming languages (C#/Java/Python) and JavaScript. The role requires the candidate to implement scalable applications. This requires experience and expertise of latest cloud-based architecture patterns and have good knowledge in leveraging different PaaS offerings on different cloud platforms (GCP/AWS/Azure etc.). The developer should also have experience/expertise developing desktop / mobile applications/ web applications /database t",
-   "score": 79
-  },
-  {
    "key": "recruitee:tether:2609045",
    "company": "Tether (Holepunch)",
    "title": "AI Research Engineer (Model Compression & Quantization)",
@@ -631,29 +604,6 @@
    "score": 71
   },
   {
-   "key": "lever:jumpcloud:c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
-   "company": "JumpCloud",
-   "title": "Software Engineer, Developer Experience - India",
-   "location": "Bangalore, India - Remote",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/jumpcloud/c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
-   "postedAt": "2026-12-17",
-   "source": "lever:jumpcloud",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "ai agents",
-    "typescript"
-   ],
-   "otherStack": [
-    "go",
-    "python"
-   ],
-   "years": "4+ years",
-   "snippet": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About the Role We're hiring a Software Engineer III to join the Developer Experience (DevEx) team within JumpCloud's Cloud Platform organization. DevEx exists to make every JumpCloud engineer faster and safer. Write production-quality Go, Python, or TypeScript for internal tools, CLIs, platform APIs, and automation that teams use every day. Bring AI-assisted engineering tools (Claude Code, Cursor, GitHub Copilot) into the developer workflow, and help teams adopt them safely. We're Looking For: 4+ years of sof",
-   "score": 71
-  },
-  {
    "key": "ashby:lyric:38531d9a-54ac-484e-94f9-b22182cccb9a",
    "company": "lyric",
    "title": "Platform Engineer - Backend",
@@ -720,30 +670,6 @@
    "years": "3-5 years",
    "snippet": "We enable the adaptation and spread of proven and scalable education solutions pioneered in India by Pratham Education Foundation to contexts across the global south through programming and technical assistance tailored to local realities. Today, Pratham reaches approximately 7.5 million children annually across 23 Indian states and union territories and an additional 1 million across 31 countries.. The team’s innovative technology products include the Anytime Testing Model (ATM), an AI-enabled question generation and grading system that allows learners to be assessed on any topic, anytime; Pa",
    "score": 71
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde",
-   "company": "Databricks",
-   "title": "Forward Deployed Engineer (FDE)",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-12",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "javascript",
-    "typescript",
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java"
-   ],
-   "years": "3+ years",
-   "snippet": "Headquarters: Remote - India P-1619 As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data & AI challenges using the Databricks platform. The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 3+ years experience in software engineering or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong En",
-   "score": 69
   },
   {
    "key": "lever:gohighlevel:13c8402f-8cf0-4b09-b666-43e71b8b525e",
@@ -917,30 +843,6 @@
    "score": 63
   },
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1",
-   "company": "Reddit",
-   "title": "Senior Software Engineer, Ads",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-12",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full stack",
-    "full-stack"
-   ],
-   "otherStack": [
-    "go",
-    "python",
-    "scala",
-    "java"
-   ],
-   "years": "3+ years",
-   "snippet": "Headquarters: Remote - Ontario, Canada Reddit is a community of communities. No worries: You can apply to work remotely in any country in which we have a physical presence. Team Description Reddit is poised to rapidly innovate and grow like no other time in its history. We’re currently hiring across three distinct teams: Ad Safety & Verification Team The mission of the Ads Safety & Verification team is to protect the Reddit ads ecosystem so that users have a safe ads experience and legitimate advertisers trust Reddit. They focus on high-visibility, awareness-driven solutions that create memora",
-   "score": 61
-  },
-  {
    "key": "ashby:SigNoz:19c0a105-ac7d-445c-bc31-0af3294c694d",
    "company": "SigNoz",
    "title": "Growth Engineer, Open Source",
@@ -1089,27 +991,6 @@
    ],
    "years": null,
    "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. It exists because AI builders and platform partners need a database they can give to every prototype without the cost or the wait: sub-second provisioning, a footprint small enough to run inside a sandbox, and an upgrade path to full Supabase when an app graduates to production. - Own the developer experience end to end: the CLI, local tooling, and docs - Have substantial backend or full-stack experience with strong fluency in Rust, have shipped production Rust, and have built",
-   "score": 58
-  },
-  {
-   "key": "ashby:supabase:4eb14408-51e6-4c58-812a-3782d5c0b045",
-   "company": "Supabase",
-   "title": "Platform Engineer - Compute Capacity",
-   "location": "Remote, Global",
-   "where": "remote-global",
-   "url": "https://jobs.ashbyhq.com/supabase/4eb14408-51e6-4c58-812a-3782d5c0b045",
-   "postedAt": "2026-09-02",
-   "source": "ashby:supabase",
-   "tier": "W",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "python",
-    "go"
-   ],
-   "years": null,
-   "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. - Have 5+ years across infrastructure engineering, SRE, platform, or capacity engineering, ideally at SaaS or cloud infrastructure scale - Have production software engineering experience — you've owned and operated a service, not just a notebook. Comfortable in modern languages like TypeScript, Python, and Go - Have experience with Infrastructure as Code (Pulumi or Terraform) - Fully Remote Once a year, the entire company gathers in a new city for a week of connection, collabo",
    "score": 58
   },
   {
@@ -1455,6 +1336,31 @@
    ],
    "years": null,
    "snippet": "Develop backend services using Java, REST APIs, JDBC, and AWS. Integrate LLMs (e.g., OpenAI, Claude, Mistral) into existing services for query understanding, summarization, and decision support. We'd Love for You to Have: 1-5 plus years of coding experience in Java and backend development. Hands-on experience with Big Data tools and systems like Scala Spark, Kafka, Hadoop, Snowflake. Proven expertise in building GenAI applications, including: LLM integration (OpenAI, Anthropic, Cohere, etc.) LangChain, or similar agent orchestration libraries Prompt engineering, embedding, and retrieval-based ",
+   "score": 44
+  },
+  {
+   "key": "greenhouse:ensono:4766526005",
+   "company": "Ensono",
+   "title": "Senior Monitoring Engineer",
+   "location": "Hyderabad, India; Pune, India",
+   "where": "india-office",
+   "url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4766526005",
+   "postedAt": "2026-12-22",
+   "source": "greenhouse:ensono",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "node.js",
+    "javascript",
+    "typescript",
+    "react"
+   ],
+   "otherStack": [
+    "java",
+    "python"
+   ],
+   "years": null,
+   "snippet": "As a relentless ally, we accelerate clients’ digital transformation to achieve business outcomes that stand to last. With certified experts in AWS, Azure and Google Cloud and recognized as Microsoft Datacenter Transformation Partner of the Year, Ensono has over 2,900 associates globally and is headquartered in greater Chicago. With cross-platform certifications and decades of experience, our technology experts become an extension of your team so you’re continuously innovating – doing more with less while remaining secure. Description The Frontends and Monitoring Product Oriented Delivery team ",
    "score": 44
   },
   {

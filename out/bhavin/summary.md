@@ -1,11 +1,13 @@
-# Job radar for Bhavin Varma: 2026-12-22T12:07:52.036Z
+# Job radar for Bhavin Varma: 2026-12-22T20:02:06.280Z
 
-New: 2 · Matching now: 141 · Closed since last run: 1 · Sources failing: 0/136 · Loaded but empty: 0
+New: 4 · Matching now: 140 · Closed since last run: 2 · Sources failing: 0/136 · Loaded but empty: 0
 
 | Score | Company | Role | Where | Stack | Years | Posted | Link |
 |---|---|---|---|---|---|---|---|
-| 79 | Sutherland | Job Template: Consultant - Full Stack Developers | remote-india | full stack, full-stack, javascript, node.js | 4+ years | 2026-12-22 | [open](https://himalayas.app/companies/sutherland/jobs/job-template-consultant-full-stack-developers?utm_source=api) |
-| 63 | JumpCloud | Software Engineer, Developer Experience - India | remote-india | typescript | 4+ years | 2026-12-17 | [open](https://jobs.lever.co/jumpcloud/c8ecd304-2d2c-40a2-81d2-17f41e1d6426) |
+| 63 | Sezzle | Senior Database Reliability Engineer  | remote-india | typescript | 6+ years | 2026-05-05 | [open](https://job-boards.greenhouse.io/sezzle/jobs/7725279003) |
+| 63 | Sezzle | Senior Software Engineer, Security Platform | remote-india | typescript | 6+ years | 2026-10-14 | [open](https://job-boards.greenhouse.io/sezzle/jobs/8031671003) |
+| 63 | dell | Principal Engineer, Service Delivery | remote-india | node | 7+ years | 2026-12-22 | [open](https://himalayas.app/companies/dell/jobs/principal-engineer-service-delivery-1917574597?utm_source=api) |
+| 44 | Ensono | Senior Monitoring Engineer | india-office | node.js, javascript, typescript | - | 2026-12-22 | [open](https://ensono.com/company/careers/jobs-board/?gh_jid=4766526005) |
 
 
 
