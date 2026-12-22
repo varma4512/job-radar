@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-22T03:31:23.254Z",
+ "generatedAt": "2026-12-22T12:07:52.036Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 141,
- "newCount": 1,
- "closedCount": 0,
+ "newCount": 2,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -365,6 +365,32 @@
    ],
    "years": "5 years",
    "snippet": "Provenir is the unified Decision Intelligence Platform that gives enterprises full control over end- to-end customer decisioning — to manage risk, drive growth, and transform business outcomes. This is a backend-heavy full-stack role: you should be an engineer who is at home in distributed, server-side systems first, with the range to also work competently across the stack when a feature calls for it. This role requires deep, hands-on backend expertise and extends into full ownership of features end to end — from service design through UI integration and deployment. • Build and maintain event-",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/sutherland/jobs/job-template-consultant-full-stack-developers",
+   "company": "Sutherland",
+   "title": "Job Template: Consultant - Full Stack Developers",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/sutherland/jobs/job-template-consultant-full-stack-developers?utm_source=api",
+   "postedAt": "2026-12-22",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full stack",
+    "full-stack",
+    "javascript",
+    "node.js"
+   ],
+   "otherStack": [
+    "c#",
+    "java",
+    "python",
+    "scala"
+   ],
+   "years": "4+ years",
+   "snippet": "Full-Stack-Developer Software-Engineer Web-Developer Cloud-Software-Engineer The engineers should be fully hands-on and should be proficient in more than one programming languages (C#/Java/Python) and JavaScript. The role requires the candidate to implement scalable applications. This requires experience and expertise of latest cloud-based architecture patterns and have good knowledge in leveraging different PaaS offerings on different cloud platforms (GCP/AWS/Azure etc.). The developer should also have experience/expertise developing desktop / mobile applications/ web applications /database t",
    "score": 79
   },
   {
@@ -896,12 +922,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779219003",
+   "key": "greenhouse:sezzle:7779204003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779219003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -916,8 +942,8 @@
     "go",
     "python"
    ],
-   "years": "8+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
+   "years": "7+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
    "score": 71
   },
   {
@@ -1215,6 +1241,28 @@
    "score": 63
   },
   {
+   "key": "lever:jumpcloud:c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
+   "company": "JumpCloud",
+   "title": "Software Engineer, Developer Experience - India",
+   "location": "Bangalore, India - Remote",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/jumpcloud/c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
+   "postedAt": "2026-12-17",
+   "source": "lever:jumpcloud",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "typescript"
+   ],
+   "otherStack": [
+    "go",
+    "python"
+   ],
+   "years": "4+ years",
+   "snippet": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About the Role We're hiring a Software Engineer III to join the Developer Experience (DevEx) team within JumpCloud's Cloud Platform organization. DevEx exists to make every JumpCloud engineer faster and safer. Write production-quality Go, Python, or TypeScript for internal tools, CLIs, platform APIs, and automation that teams use every day. Bring AI-assisted engineering tools (Claude Code, Cursor, GitHub Copilot) into the developer workflow, and help teams adopt them safely. We're Looking For: 4+ years of sof",
+   "score": 63
+  },
+  {
    "key": "greenhouse:mariadbplc:4960499101",
    "company": "MariaDB plc",
    "title": "Senior Data Analytics Engineer",
@@ -1259,13 +1307,13 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725281003",
+   "key": "greenhouse:sezzle:7725285003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725281003",
-   "postedAt": "2026-05-05",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725285003",
+   "postedAt": "2026-08-24",
    "source": "greenhouse:sezzle",
    "via": "iris",
    "tier": "I",
@@ -1283,12 +1331,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031670003",
+   "key": "greenhouse:sezzle:8031663003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031663003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1303,28 +1351,6 @@
    ],
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
-   "score": 63
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/miratech/jobs/amazon-connect-developer",
-   "company": "Miratech",
-   "title": "Amazon Connect Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/miratech/jobs/amazon-connect-developer?utm_source=api",
-   "postedAt": "2026-12-21",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "node.js"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java"
-   ],
-   "years": "4+ years",
-   "snippet": "Amazon-Connect-Developer Contact-Center-Developer Cloud-Engineer Integration-Developer Backend-Engineer We are seeking an experienced Amazon Connect Engineer to design, build, and optimize advanced contact center solutions on AWS. Build and support integrations with CRM platforms, third-party applications, APIs, and backend systems. 4+ years of hands-on experience designing and building Amazon Connect contact flows with DynamoDB and Lambda. Strong experience in call routing design (routing profiles, queues, callbacks, emergency messaging, and dynamic business hours/holiday routing). Proficienc",
    "score": 63
   },
   {
@@ -2065,29 +2091,6 @@
    "years": "5-8 years",
    "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. We are looking for a skilled Backend Engineer to join our Conversational Agents team, building Samvaad — our voice and AI-driven dialogue platform. You'll design and develop the server-side logic, APIs, and platform orchestration that powers AI co",
    "score": 39
-  },
-  {
-   "key": "ashby:trailhq:94ed41a9-3f11-4249-85f2-20a17c6f65f7",
-   "company": "trailhq",
-   "title": "Senior Software Engineer",
-   "location": "India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/trailhq/94ed41a9-3f11-4249-85f2-20a17c6f65f7",
-   "postedAt": "2026-03-10",
-   "source": "ashby:trailhq",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "fullstack",
-    "typescript"
-   ],
-   "otherStack": [
-    "golang",
-    "python"
-   ],
-   "years": null,
-   "snippet": "Agents today fail not because models are weak, but because they're never given the judgment a business builds up over years. As a senior fullstack engineer, you should be comfortable with both backend (Preferably Golang) and frontend (Preferably React). You will be primarily working on architecting and shipping new backend features like new integrations, enabling more machine learning API’s, building complex workflows & various growth hacking efforts. - Backend experience - Preferably golang, python - 3-8 yrs in software development with a strong foundation in software architecture and design ",
-   "score": 36
   },
   {
    "key": "ashby:netgear:a7a4bb82-756c-4b84-99dd-8d28470033ca",

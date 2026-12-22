@@ -1,35 +1,61 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-22T03:31:23.254Z",
+ "generatedAt": "2026-12-22T12:07:52.036Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 141,
- "newCount": 1,
- "closedCount": 0,
+ "newCount": 2,
+ "closedCount": 1,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/miratech/jobs/amazon-connect-developer",
-   "company": "Miratech",
-   "title": "Amazon Connect Developer",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/sutherland/jobs/job-template-consultant-full-stack-developers",
+   "company": "Sutherland",
+   "title": "Job Template: Consultant - Full Stack Developers",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/miratech/jobs/amazon-connect-developer?utm_source=api",
-   "postedAt": "2026-12-21",
+   "url": "https://himalayas.app/companies/sutherland/jobs/job-template-consultant-full-stack-developers?utm_source=api",
+   "postedAt": "2026-12-22",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
+    "full stack",
+    "full-stack",
+    "javascript",
     "node.js"
    ],
    "otherStack": [
-    "scala",
+    "c#",
+    "java",
     "python",
-    "java"
+    "scala"
    ],
    "years": "4+ years",
-   "snippet": "Amazon-Connect-Developer Contact-Center-Developer Cloud-Engineer Integration-Developer Backend-Engineer We are seeking an experienced Amazon Connect Engineer to design, build, and optimize advanced contact center solutions on AWS. Build and support integrations with CRM platforms, third-party applications, APIs, and backend systems. 4+ years of hands-on experience designing and building Amazon Connect contact flows with DynamoDB and Lambda. Strong experience in call routing design (routing profiles, queues, callbacks, emergency messaging, and dynamic business hours/holiday routing). Proficienc",
+   "snippet": "Full-Stack-Developer Software-Engineer Web-Developer Cloud-Software-Engineer The engineers should be fully hands-on and should be proficient in more than one programming languages (C#/Java/Python) and JavaScript. The role requires the candidate to implement scalable applications. This requires experience and expertise of latest cloud-based architecture patterns and have good knowledge in leveraging different PaaS offerings on different cloud platforms (GCP/AWS/Azure etc.). The developer should also have experience/expertise developing desktop / mobile applications/ web applications /database t",
+   "score": 79
+  },
+  {
+   "key": "lever:jumpcloud:c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
+   "company": "JumpCloud",
+   "title": "Software Engineer, Developer Experience - India",
+   "location": "Bangalore, India - Remote",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/jumpcloud/c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
+   "postedAt": "2026-12-17",
+   "source": "lever:jumpcloud",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "typescript"
+   ],
+   "otherStack": [
+    "go",
+    "python"
+   ],
+   "years": "4+ years",
+   "snippet": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About the Role We're hiring a Software Engineer III to join the Developer Experience (DevEx) team within JumpCloud's Cloud Platform organization. DevEx exists to make every JumpCloud engineer faster and safer. Write production-quality Go, Python, or TypeScript for internal tools, CLIs, platform APIs, and automation that teams use every day. Bring AI-assisted engineering tools (Claude Code, Cursor, GitHub Copilot) into the developer workflow, and help teams adopt them safely. We're Looking For: 4+ years of sof",
    "score": 63
   }
  ]

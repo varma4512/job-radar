@@ -1,13 +1,24 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-22T03:31:23.254Z",
+ "generatedAt": "2026-12-22T12:07:52.036Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 141,
- "newCount": 1,
- "closedCount": 0,
- "jobs": []
+ "newCount": 2,
+ "closedCount": 1,
+ "jobs": [
+  {
+   "key": "ashby:trailhq:94ed41a9-3f11-4249-85f2-20a17c6f65f7",
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-22T03:31:23.254Z",
+   "company": "trailhq",
+   "title": "Senior Software Engineer",
+   "url": "https://jobs.ashbyhq.com/trailhq/94ed41a9-3f11-4249-85f2-20a17c6f65f7",
+   "source": "ashby:trailhq",
+   "closedOn": "2026-12-22"
+  }
+ ]
 }
