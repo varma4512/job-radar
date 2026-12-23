@@ -1,12 +1,12 @@
-# Job radar for Bhavin Varma: 2026-12-23T11:50:52.226Z
+# Job radar for Bhavin Varma: 2026-12-23T19:43:18.748Z
 
-New: 3 · Matching now: 139 · Closed since last run: 5 · Sources failing: 0/136 · Loaded but empty: 0
+New: 3 · Matching now: 140 · Closed since last run: 1 · Sources failing: 0/136 · Loaded but empty: 0
 
 | Score | Company | Role | Where | Stack | Years | Posted | Link |
 |---|---|---|---|---|---|---|---|
-| 28 | Gen Digital | Princ Sailpoint Engineer | india-office | javascript | 5+ years | 2026-12-23 | [open](https://jobs.ashbyhq.com/gen-digital/eac6c40c-f080-4b8b-855a-411336a6a897) |
-| 25 | Postman | Software Engineer | india-office | - | - | - | [open](https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Software-Engineer_JR1000159) |
-| 23 | Simpplr | Lead Voice AI Engineer | india-office | langgraph | 7+ years | 2026-12-23 | [open](https://job-boards.greenhouse.io/simpplr/jobs/6304079004) |
+| 63 | Sezzle | Senior Software Engineer, Security Platform | remote-india | typescript | 6+ years | 2026-10-14 | [open](https://job-boards.greenhouse.io/sezzle/jobs/8031669003) |
+| 63 | Tarini Consulting | Senior HTML-CSS Developer | remote-india | javascript | 7 + years | 2026-12-23 | [open](https://himalayas.app/companies/tarini-consulting/jobs/senior-html-css-developer?utm_source=api) |
+| 63 | Tarini Consulting | Senior Laravel Developer | remote-india | javascript | 6-8 Years | 2026-12-23 | [open](https://himalayas.app/companies/tarini-consulting/jobs/senior-laravel-developer?utm_source=api) |
 
 
 

@@ -1,30 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-23T11:50:52.226Z",
+ "generatedAt": "2026-12-23T19:43:18.748Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 90,
- "newCount": 1,
- "closedCount": 3,
- "jobs": [
-  {
-   "key": "workday:postman/wd108/careers:/job/Bangalore-India/Software-Engineer_JR1000159",
-   "company": "Postman",
-   "title": "Software Engineer",
-   "location": "Bangalore, India",
-   "where": "india-office",
-   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Software-Engineer_JR1000159",
-   "postedAt": null,
-   "source": "workday:postman/wd108/careers",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [],
-   "years": null,
-   "snippet": "",
-   "score": 25
-  }
- ]
+ "matchingNow": 88,
+ "newCount": 0,
+ "closedCount": 2,
+ "jobs": []
 }

@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-23T11:50:52.226Z",
+ "generatedAt": "2026-12-23T19:43:18.748Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 90,
- "newCount": 1,
- "closedCount": 3,
+ "matchingNow": 88,
+ "newCount": 0,
+ "closedCount": 2,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -624,27 +624,6 @@
    "years": "3-5 years",
    "snippet": "We enable the adaptation and spread of proven and scalable education solutions pioneered in India by Pratham Education Foundation to contexts across the global south through programming and technical assistance tailored to local realities. Today, Pratham reaches approximately 7.5 million children annually across 23 Indian states and union territories and an additional 1 million across 31 countries.. The team’s innovative technology products include the Anytime Testing Model (ATM), an AI-enabled question generation and grading system that allows learners to be assessed on any topic, anytime; Pa",
    "score": 71
-  },
-  {
-   "key": "lever:gohighlevel:13c8402f-8cf0-4b09-b666-43e71b8b525e",
-   "company": "HighLevel",
-   "title": "Software Development Engineer - Backend",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/13c8402f-8cf0-4b09-b666-43e71b8b525e",
-   "postedAt": "2026-09-09",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [
-    "agentic"
-   ],
-   "otherStack": [
-    "scala",
-    "go"
-   ],
-   "years": "2+ years",
-   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. About the Role:: We're building a global commerce platform to power $1T+ in annual transactions for millions of SMEs. You'll define event contracts, data policies, and consistency guarantees to ensure every transaction is correct by design, traceable, and delightful at scale. Re",
-   "score": 68
   },
   {
    "key": "ashby:sophos:f34c05ba-361c-4096-9982-1541ac8b4ed1",
@@ -1583,28 +1562,6 @@
    ],
    "years": "3-5 yrs",
    "snippet": "Refold AI has raised $6.5M from world-class investors including Eniac Ventures (early investors in Airbnb & Uber), Tidal Ventures, and Better Capital. - Build and maintain apps using Node.js, Golang, Java, and other cool tech. & 3-5 yrs of software development experience. - Solid skills in Node.js, Golang, or Java. - Strong experience with MongoDB and SQL databases.",
-   "score": 36
-  },
-  {
-   "key": "ashby:siteminder:0bd7b330-3d82-4cd0-b81e-37865732462c",
-   "company": "siteminder",
-   "title": "Senior Zuora Developer",
-   "location": "Pune; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/SiteMinder/0bd7b330-3d82-4cd0-b81e-37865732462c",
-   "postedAt": "2026-09-01",
-   "source": "ashby:siteminder",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "agentic",
-    "mcp"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": null,
-   "snippet": "For more than 20 years, we’ve helped hotels attract guests, maximise revenue, forecast demand and perform at their best. Today, our platform supports 56,000+ hotels in 150+ countries, connects to 3,000+ partners and powers more than 140m reservations and AU$85 billion+ in hotel revenue each year. The successful candidate will have a strong understanding of data models, platform functionalities, API, ZOQL and experience integrating with external systems (Salesforce, Workday and internal systems). - Understand existing system landscape including but not limited to Zuora configurations (Product, ",
    "score": 36
   },
   {

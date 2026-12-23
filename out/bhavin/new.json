@@ -1,74 +1,78 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-23T11:50:52.226Z",
+ "generatedAt": "2026-12-23T19:43:18.748Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 139,
+ "matchingNow": 140,
  "newCount": 3,
- "closedCount": 5,
+ "closedCount": 1,
  "jobs": [
   {
-   "key": "ashby:gen-digital:eac6c40c-f080-4b8b-855a-411336a6a897",
-   "company": "Gen Digital",
-   "title": "Princ Sailpoint Engineer",
-   "location": "IND - Pune; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/gen-digital/eac6c40c-f080-4b8b-855a-411336a6a897",
-   "postedAt": "2026-12-23",
-   "source": "ashby:gen-digital",
+   "key": "greenhouse:sezzle:8031669003",
+   "company": "Sezzle",
+   "title": "Senior Software Engineer, Security Platform",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "where": "remote-india",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031669003",
+   "postedAt": "2026-10-14",
+   "source": "greenhouse:sezzle",
    "via": "iris",
    "tier": "I",
+   "stack": [
+    "typescript"
+   ],
+   "otherStack": [
+    "go",
+    "python",
+    "golang"
+   ],
+   "years": "6+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/tarini-consulting/jobs/senior-html-css-developer",
+   "company": "Tarini Consulting",
+   "title": "Senior HTML-CSS Developer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/tarini-consulting/jobs/senior-html-css-developer?utm_source=api",
+   "postedAt": "2026-12-23",
+   "source": "Himalayas",
+   "tier": "board",
    "stack": [
     "javascript"
    ],
    "otherStack": [
-    "java"
+    "scala"
    ],
-   "years": "5+ years",
-   "snippet": "We create room for healthy debate, experimentation and continuous learning, and we seek out people with different experiences, identities and ideas to join our team. The Gen Business Applications team’s mission is to champion business and customer success across Finance technology by understanding the unique needs of our users and delivering innovative solutions for delightful user experience and impactful business outcomes. - Experience with SailPoint Identity IQ (IIQ) running on Windows - Experience with SailPoint IIQ Integrations (Active Directory, Entra ID, PAM/CyberArk, AWS Governance, OI",
-   "score": 28
+   "years": "7 + years",
+   "snippet": "Web-Engineer Front-End-Developer Web-Developer HTML-CSS-Developer UI-Developer Frontend-Development This is a remote position. Job Details Job Title: Senior HTML/CSS Developer Job Location: Remote Working Hours: 4 PM to 1 AM IST (Indian Standard Time) Important Note: The company will not provide a laptop during the probation period. Candidates must have their own device to perform their duties effectively. Who We’re Looking For We’re searching for a highly skilled and passionate Senior HTML/CSS Developer with 7 + years of front-end development experience , including extensive expertise in HTML",
+   "score": 63
   },
   {
-   "key": "workday:postman/wd108/careers:/job/Bangalore-India/Software-Engineer_JR1000159",
-   "company": "Postman",
-   "title": "Software Engineer",
-   "location": "Bangalore, India",
-   "where": "india-office",
-   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Software-Engineer_JR1000159",
-   "postedAt": null,
-   "source": "workday:postman/wd108/careers",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [],
-   "years": null,
-   "snippet": "",
-   "score": 25
-  },
-  {
-   "key": "greenhouse:simpplr:6304079004",
-   "company": "Simpplr",
-   "title": "Lead Voice AI Engineer",
-   "location": "Gurugram, India; India - Bengaluru; India - Gurugram",
-   "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/simpplr/jobs/6304079004",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/tarini-consulting/jobs/senior-laravel-developer",
+   "company": "Tarini Consulting",
+   "title": "Senior Laravel Developer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/tarini-consulting/jobs/senior-laravel-developer?utm_source=api",
    "postedAt": "2026-12-23",
-   "source": "greenhouse:simpplr",
-   "tier": "B",
+   "source": "Himalayas",
+   "tier": "board",
    "stack": [
-    "langgraph"
+    "javascript"
    ],
    "otherStack": [
-    "scala",
-    "python",
-    "java",
-    "go"
+    "php",
+    "scala"
    ],
-   "years": "7+ years",
-   "snippet": "It brings people, trusted knowledge, apps, and agents into a coherent digital experience. About the role We are looking for a Lead Voice AI Engineer to build production-grade Voice Agents for frontline heavy verticals like healthcare, manufacturing, warehousing, retail, hospitality focusing on employee support, procurement, collections, logistics, ordering etc. Architect multi-provider speech routing across a broad multilingual matrix, including code-switching (e.g., Spanglish, Hinglish), where no single ASR or TTS provider covers all languages, and language detection, provider selection, and ",
-   "score": 23
+   "years": "6-8 Years",
+   "snippet": "PHP-Developer Backend-Engineer Web-Developer Software-Engineer Laravel-Developer This is a remote position. Company : Tarini Consulting Location : Remote (India) Experience Level : 6-8 Years Salary Range : ₹14-15 LPA(in hand) ​ Are you a talented Laravel Developer with a diverse experience in crafting elegant and efficient web solutions? Tarini Consulting , a leading IT company, is on the lookout for Remote Laravel Developers to join our dynamic team. Troubleshoot, debug, and upgrade existing systems for optimal performance. Requirements Bachelor’s degree in Computer Science, IT, or a related ",
+   "score": 63
   }
  ]
 }
