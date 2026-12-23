@@ -1,22 +1,45 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-23T19:43:18.748Z",
+ "generatedAt": "2026-12-23T23:52:14.797Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 140,
- "newCount": 3,
- "closedCount": 1,
+ "matchingNow": 141,
+ "newCount": 4,
+ "closedCount": 0,
  "jobs": [
   {
-   "key": "greenhouse:sezzle:8031669003",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/photon-interactive-uk-limited/jobs/fullatack-developer-offshore",
+   "company": "Photon Interactive UK Limited",
+   "title": "Fullatack Developer| Offshore",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/photon-interactive-uk-limited/jobs/fullatack-developer-offshore?utm_source=api",
+   "postedAt": "2026-12-23",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "fullstack",
+    "javascript"
+   ],
+   "otherStack": [
+    "java",
+    "scala"
+   ],
+   "years": null,
+   "snippet": "Full-Stack-Developer Software-Developer Front-End-Developer Backend-Engineer Java-Developer Offshore-Developer Fullstack-Development Offshore-Development Full-Stack-Software-Developer Full-Stack-Web-Developer Developer Job Overview: We are looking for a Full-Stack Developer with strong experience in React and Java to work on dynamic and scalable web applications. The role demands a balanced contribution to both frontend and backend development. Key Responsibilities: Develop and maintain responsive frontend applications using React.js Design and implement backend services and APIs using Java (S",
+   "score": 79
+  },
+  {
+   "key": "greenhouse:sezzle:8031668003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031669003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031668003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -34,12 +57,12 @@
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/tarini-consulting/jobs/senior-html-css-developer",
-   "company": "Tarini Consulting",
-   "title": "Senior HTML-CSS Developer",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/vertis-digital/jobs/aem-developer-enterprise-solutions-6932991159",
+   "company": "Vertis Digital",
+   "title": "AEM Developer - Enterprise Solutions",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/tarini-consulting/jobs/senior-html-css-developer?utm_source=api",
+   "url": "https://himalayas.app/companies/vertis-digital/jobs/aem-developer-enterprise-solutions-6932991159?utm_source=api",
    "postedAt": "2026-12-23",
    "source": "Himalayas",
    "tier": "board",
@@ -47,19 +70,20 @@
     "javascript"
    ],
    "otherStack": [
-    "scala"
+    "scala",
+    "java"
    ],
-   "years": "7 + years",
-   "snippet": "Web-Engineer Front-End-Developer Web-Developer HTML-CSS-Developer UI-Developer Frontend-Development This is a remote position. Job Details Job Title: Senior HTML/CSS Developer Job Location: Remote Working Hours: 4 PM to 1 AM IST (Indian Standard Time) Important Note: The company will not provide a laptop during the probation period. Candidates must have their own device to perform their duties effectively. Who We’re Looking For We’re searching for a highly skilled and passionate Senior HTML/CSS Developer with 7 + years of front-end development experience , including extensive expertise in HTML",
+   "years": "6 years",
+   "snippet": "AEM-Developer Adobe-Experience-Manager-Developer Enterprise-Web-Developer Software-Developer AEM-Development AEM-Sites-Developer AEM-Solutions-Engineer AEM-Software-Engineer AEM-Assets-Developer AEM-(Adobe-Experience-Manager) About Us Innovate. We design and deliver exceptional digital solutions that elevate our clients' brands and the experiences they create for their customers. About the job We are seeking an experienced AEM Developer-Enterprise Solutions to design, develop, and deliver scalable digital experience solutions using Adobe Experience Manager (AEM). The ideal candidate should hav",
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/tarini-consulting/jobs/senior-laravel-developer",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/tarini-consulting/jobs/laravel-developer",
    "company": "Tarini Consulting",
-   "title": "Senior Laravel Developer",
+   "title": "Laravel Developer",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/tarini-consulting/jobs/senior-laravel-developer?utm_source=api",
+   "url": "https://himalayas.app/companies/tarini-consulting/jobs/laravel-developer?utm_source=api",
    "postedAt": "2026-12-23",
    "source": "Himalayas",
    "tier": "board",
@@ -70,8 +94,8 @@
     "php",
     "scala"
    ],
-   "years": "6-8 Years",
-   "snippet": "PHP-Developer Backend-Engineer Web-Developer Software-Engineer Laravel-Developer This is a remote position. Company : Tarini Consulting Location : Remote (India) Experience Level : 6-8 Years Salary Range : ₹14-15 LPA(in hand) ​ Are you a talented Laravel Developer with a diverse experience in crafting elegant and efficient web solutions? Tarini Consulting , a leading IT company, is on the lookout for Remote Laravel Developers to join our dynamic team. Troubleshoot, debug, and upgrade existing systems for optimal performance. Requirements Bachelor’s degree in Computer Science, IT, or a related ",
+   "years": "4-6 Years",
+   "snippet": "Laravel-Developer PHP-Developer Web-Developer Backend-Engineer Laravel-Development Laravel Developer This is a remote position. Company : Tarini Consulting Location : Remote (India) Experience Level : -4-6 Years Salary Range : ₹8-10 LPA(in hand) ​ Are you a talented Laravel Developer with a passion for crafting elegant and efficient web solutions? Tarini Consulting , a leading IT company, is on the lookout for Remote Laravel Developers to join our dynamic team. Troubleshoot, debug, and upgrade existing systems for optimal performance. Requirements Requirements : Bachelor’s degree in Computer S",
    "score": 63
   }
  ]

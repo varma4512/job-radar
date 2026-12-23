@@ -1,34 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-23T19:43:18.748Z",
+ "generatedAt": "2026-12-23T23:52:14.797Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 88,
- "newCount": 0,
- "closedCount": 2,
- "jobs": [
-  {
-   "key": "ashby:siteminder:0bd7b330-3d82-4cd0-b81e-37865732462c",
-   "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-23T11:50:52.226Z",
-   "company": "siteminder",
-   "title": "Senior Zuora Developer",
-   "url": "https://jobs.ashbyhq.com/SiteMinder/0bd7b330-3d82-4cd0-b81e-37865732462c",
-   "source": "ashby:siteminder",
-   "closedOn": "2026-12-23"
-  },
-  {
-   "key": "lever:gohighlevel:13c8402f-8cf0-4b09-b666-43e71b8b525e",
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-23T11:50:52.226Z",
-   "company": "HighLevel",
-   "title": "Software Development Engineer - Backend",
-   "url": "https://jobs.lever.co/gohighlevel/13c8402f-8cf0-4b09-b666-43e71b8b525e",
-   "source": "lever:gohighlevel",
-   "closedOn": "2026-12-23"
-  }
- ]
+ "matchingNow": 90,
+ "newCount": 2,
+ "closedCount": 0,
+ "jobs": []
 }

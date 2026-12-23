@@ -1,24 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-23T19:43:18.748Z",
+ "generatedAt": "2026-12-23T23:52:14.797Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 140,
- "newCount": 3,
- "closedCount": 1,
- "jobs": [
-  {
-   "key": "ashby:supabase:fb0b563a-e541-43fd-8555-9eb6473aaa11",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-23T11:50:52.226Z",
-   "company": "Supabase",
-   "title": "Software Engineer - AI Tooling Infrastructure",
-   "url": "https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11",
-   "source": "ashby:supabase",
-   "closedOn": "2026-12-23"
-  }
- ]
+ "matchingNow": 141,
+ "newCount": 4,
+ "closedCount": 0,
+ "jobs": []
 }
