@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-23T02:56:19.536Z",
+ "generatedAt": "2026-12-23T11:50:52.226Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 139,
- "newCount": 0,
- "closedCount": 0,
+ "newCount": 3,
+ "closedCount": 5,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -99,29 +99,6 @@
    "years": "5+ years",
    "snippet": "As online digital services need to handle more load and run on multiple clouds or on-premises environments, programming to higher level abstractions delivers consistent, secure and reliable code that is easily portable and helps organizations de-risk their projects. Diagrid is founded by the creators of the Dapr https://dapr.io/ and KEDA https://keda.sh/ open-source projects, and who led the user experience, design and development of hyper-scale infrastructure cloud services, serverless platforms and open-source projects at Microsoft. Dapr has now achieved graduated status within the CNCF, joi",
    "score": 86
-  },
-  {
-   "key": "lever:gohighlevel:6311f25e-fb4c-4700-b3ee-3ba813b05231",
-   "company": "HighLevel",
-   "title": "Senior SDE (Full Stack - Backend Heavy)",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/gohighlevel/6311f25e-fb4c-4700-b3ee-3ba813b05231",
-   "postedAt": "2026-10-27",
-   "source": "lever:gohighlevel",
-   "tier": "W",
-   "stack": [
-    "full stack",
-    "node.js",
-    "nestjs",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "5+ years",
-   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People: We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. About the Role: We're hiring an experienced Sr. SDE, you'll build backend-heavy full stack features that make our platform feel native to each industry. This role suits someone who enjoys product-oriented backend systems, has a strong full stack foundation, learns new domains q",
-   "score": 84
   },
   {
    "key": "lever:gohighlevel:2e98a975-95da-4d26-b3b6-a0708fbcee42",
@@ -471,30 +448,6 @@
     "go"
    ],
    "years": "4+ years",
-   "snippet": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. We operate globally with offices in the US (NYC, Austin, Miami, Mountain View) APAC (Hong Kong, Shanghai, Beijing, Guangzhou, Singapore), and India. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery. Why Top Talent Chooses YipitData: Ownership That Matters : You’ll lead high-impact projects with real business outcomes Rapid Growth : We compress years of learning",
-   "score": 78
-  },
-  {
-   "key": "greenhouse:yipitdata:8138937",
-   "company": "YipitData",
-   "title": "Senior Staff Software Engineer",
-   "location": "India - Remote; International - India",
-   "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/yipitdata/jobs/8138937",
-   "postedAt": "2026-08-25",
-   "source": "greenhouse:yipitdata",
-   "tier": "A",
-   "stack": [
-    "node.js"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "golang",
-    "java",
-    "go"
-   ],
-   "years": "12+ years",
    "snippet": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. We operate globally with offices in the US (NYC, Austin, Miami, Mountain View) APAC (Hong Kong, Shanghai, Beijing, Guangzhou, Singapore), and India. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery. Why Top Talent Chooses YipitData: Ownership That Matters : You’ll lead high-impact projects with real business outcomes Rapid Growth : We compress years of learning",
    "score": 78
   },
@@ -1522,7 +1475,7 @@
   {
    "key": "greenhouse:bitwarden:8237396003",
    "company": "Bitwarden",
-   "title": "Senior Software Engineer (Autofill Coverage)",
+   "title": "Senior Software Engineer ",
    "location": "Noida; Noida",
    "where": "india-office",
    "url": "https://bitwarden.com/careers/8237396003/?gh_jid=8237396003",
@@ -1683,33 +1636,6 @@
    "score": 44
   },
   {
-   "key": "ashby:netgear:df6902a2-ce0a-4a37-87b3-fb083ef1199d",
-   "company": "netgear",
-   "title": "Senior Engineer I, Software Development - Insight",
-   "location": "Bengaluru, India; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/netgear/df6902a2-ce0a-4a37-87b3-fb083ef1199d",
-   "postedAt": "2026-09-29",
-   "source": "ashby:netgear",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "full stack",
-    "javascript",
-    "typescript",
-    "node.js",
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java"
-   ],
-   "years": "10-12 years",
-   "snippet": "This role involves building sophisticated web applications and mobile interfaces that enable enterprise customers to monitor, configure, and manage their network infrastructure including switches, routers, and WiFi access points at scale. - Mobile Management Apps: Build mobile applications for field technicians to configure and troubleshoot network devices remotely Technical Requirements - Frontend: Advanced proficiency in React.js, MUI/Material UI,Javascript TypeScript, D3.js for network visualizations, WebSocket for real-time updates - Backend: Strong experience with Node.js, Python, or Java",
-   "score": 44
-  },
-  {
    "key": "ashby:hinge-health:8bfabfb5-5e65-4781-9991-accef77b4295",
    "company": "Hinge Health",
    "title": "Staff Software Engineer- Backend",
@@ -1864,7 +1790,7 @@
    "key": "greenhouse:ensono:4766526005",
    "company": "Ensono",
    "title": "Senior Monitoring Engineer",
-   "location": "Hyderabad, India; Pune, India",
+   "location": "Pune, India; Pune, India",
    "where": "india-office",
    "url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4766526005",
    "postedAt": "2026-12-22",
@@ -2329,28 +2255,6 @@
    "score": 28
   },
   {
-   "key": "ashby:plotlineso:3cbddc0b-20b7-4eb1-8eb7-989ebf62f2f7",
-   "company": "plotlineso",
-   "title": "GTM Engineer",
-   "location": "Bengaluru Office; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/plotlineso/3cbddc0b-20b7-4eb1-8eb7-989ebf62f2f7",
-   "postedAt": "2026-10-21",
-   "source": "ashby:plotlineso",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": null,
-   "snippet": "Plotline is a 1:1 personalisation platform helping brands treat every user like the only user, turning generic, one-size-fits-all apps into experiences that feel personally made. Plotline is hiring a GTM Engineer to build the automated systems that generate and convert pipeline for the India revenue team. - Prototype AI-assisted research and personalization, then test and tune what works. MUST HAVE - 3 to 5 years in GTM engineering, RevOps, sales ops or growth engineering at a B2B SaaS company - Comfortable with APIs, webhooks and SQL; scripting in Python or JavaScript is a plus - Experience w",
-   "score": 28
-  },
-  {
    "key": "ashby:snowflake:96d20061-a887-44a4-87e7-1a033e68f2ff",
    "company": "Snowflake",
    "title": "Senior Software Engineer, Cortex Tools",
@@ -2574,6 +2478,27 @@
    "score": 28
   },
   {
+   "key": "ashby:gen-digital:eac6c40c-f080-4b8b-855a-411336a6a897",
+   "company": "Gen Digital",
+   "title": "Princ Sailpoint Engineer",
+   "location": "IND - Pune; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/gen-digital/eac6c40c-f080-4b8b-855a-411336a6a897",
+   "postedAt": "2026-12-23",
+   "source": "ashby:gen-digital",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "javascript"
+   ],
+   "otherStack": [
+    "java"
+   ],
+   "years": "5+ years",
+   "snippet": "We create room for healthy debate, experimentation and continuous learning, and we seek out people with different experiences, identities and ideas to join our team. The Gen Business Applications team’s mission is to champion business and customer success across Finance technology by understanding the unique needs of our users and delivering innovative solutions for delightful user experience and impactful business outcomes. - Experience with SailPoint Identity IQ (IIQ) running on Windows - Experience with SailPoint IIQ Integrations (Active Directory, Entra ID, PAM/CyberArk, AWS Governance, OI",
+   "score": 28
+  },
+  {
    "key": "greenhouse:pubmatic:5146913008",
    "company": "PubMatic",
    "title": "Senior/Software Engineer - Data Analytics ",
@@ -2662,6 +2587,25 @@
    "score": 28
   },
   {
+   "key": "ashby:oaknorth:bad0d11f-9d31-4fdc-9b0c-e53c53427958",
+   "company": "oaknorth",
+   "title": "Software Engineer (Application Security)",
+   "location": "Gurugram; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958",
+   "postedAt": "2026-12-23",
+   "source": "ashby:oaknorth",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "full stack"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Since 2015, we've lent over $21 billion across the UK and US, helped create more than 58,000 new homes and 36,000 new jobs, and supported hundreds of thousands of personal savers — all while driving economic growth in the markets we serve. - Contribute to the secure use and continuous improvement of AI-assisted engineering capabilities, including specialist fixes, reusable remediation patterns and evaluation feedback. - Engineer guardrails for AI-assisted and human-written changes, such as least-privilege access, human approval points, secure defaults, shared libraries, pipeline checks and pol",
+   "score": 28
+  },
+  {
    "key": "greenhouse:techgrovebybanyansoftware:5175909007",
    "company": "TechGrove by Banyan Software",
    "title": "Senior Principal Engineer",
@@ -2718,12 +2662,12 @@
    "score": 25
   },
   {
-   "key": "workday:postman/wd108/careers:/job/Hyderabad-India/Software-Engineer_JR1000067",
+   "key": "workday:postman/wd108/careers:/job/Bangalore-India/Software-Engineer_JR1000159",
    "company": "Postman",
    "title": "Software Engineer",
-   "location": "Hyderabad, India | Bangalore, India",
+   "location": "Bangalore, India",
    "where": "india-office",
-   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Hyderabad-India/Software-Engineer_JR1000067",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Software-Engineer_JR1000159",
    "postedAt": null,
    "source": "workday:postman/wd108/careers",
    "tier": "W",
@@ -2834,6 +2778,29 @@
    "score": 23
   },
   {
+   "key": "greenhouse:simpplr:6304079004",
+   "company": "Simpplr",
+   "title": "Lead Voice AI Engineer",
+   "location": "Gurugram, India; India - Bengaluru; India - Gurugram",
+   "where": "india-office",
+   "url": "https://job-boards.greenhouse.io/simpplr/jobs/6304079004",
+   "postedAt": "2026-12-23",
+   "source": "greenhouse:simpplr",
+   "tier": "B",
+   "stack": [
+    "langgraph"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "java",
+    "go"
+   ],
+   "years": "7+ years",
+   "snippet": "It brings people, trusted knowledge, apps, and agents into a coherent digital experience. About the role We are looking for a Lead Voice AI Engineer to build production-grade Voice Agents for frontline heavy verticals like healthcare, manufacturing, warehousing, retail, hospitality focusing on employee support, procurement, collections, logistics, ordering etc. Architect multi-provider speech routing across a broad multilingual matrix, including code-switching (e.g., Spanglish, Hinglish), where no single ASR or TTS provider covers all languages, and language detection, provider selection, and ",
+   "score": 23
+  },
+  {
    "key": "greenhouse:hackerrank:7461142",
    "company": "HackerRank",
    "title": "Forward Deployed Engineer",
@@ -2893,6 +2860,27 @@
    ],
    "years": "8–10 years",
    "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • Participates in the defini",
+   "score": 23
+  },
+  {
+   "key": "ashby:tekion:92b0016e-c358-4ddf-93f5-a02270a229e9",
+   "company": "Tekion",
+   "title": "Senior Performance Engineer",
+   "location": "Bangalore HQ; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/Tekion/92b0016e-c358-4ddf-93f5-a02270a229e9",
+   "postedAt": "2026-12-23",
+   "source": "ashby:tekion",
+   "tier": "B",
+   "stack": [
+    "javascript"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": "5–8 years",
+   "snippet": "Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC) for technology and industry partners. With its highly configurable integration and greater customer engagement capabilities, Tekion is enabling the best automotive retail experiences ever. • 5–8 years of experience in",
    "score": 23
   },
   {

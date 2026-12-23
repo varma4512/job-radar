@@ -1,13 +1,44 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-23T02:56:19.536Z",
+ "generatedAt": "2026-12-23T11:50:52.226Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 92,
+ "matchingNow": 90,
  "newCount": 1,
- "closedCount": 0,
- "jobs": []
+ "closedCount": 3,
+ "jobs": [
+  {
+   "key": "workday:postman/wd108/careers:/job/Hyderabad-India/Software-Engineer_JR1000067",
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-23T02:56:19.536Z",
+   "company": "Postman",
+   "title": "Software Engineer",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Hyderabad-India/Software-Engineer_JR1000067",
+   "source": "workday:postman/wd108/careers",
+   "closedOn": "2026-12-23"
+  },
+  {
+   "key": "greenhouse:databricks:8876613002",
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-23T02:56:19.536Z",
+   "company": "Databricks",
+   "title": "Forward Deployed Engineer (FDE) ",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+   "source": "greenhouse:databricks",
+   "closedOn": "2026-12-23"
+  },
+  {
+   "key": "ashby:plotlineso:3cbddc0b-20b7-4eb1-8eb7-989ebf62f2f7",
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-23T02:56:19.536Z",
+   "company": "plotlineso",
+   "title": "GTM Engineer",
+   "url": "https://jobs.ashbyhq.com/plotlineso/3cbddc0b-20b7-4eb1-8eb7-989ebf62f2f7",
+   "source": "ashby:plotlineso",
+   "closedOn": "2026-12-23"
+  }
+ ]
 }

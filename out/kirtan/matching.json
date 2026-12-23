@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-23T02:56:19.536Z",
+ "generatedAt": "2026-12-23T11:50:52.226Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 92,
+ "matchingNow": 90,
  "newCount": 1,
- "closedCount": 0,
+ "closedCount": 3,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -557,30 +557,6 @@
    "score": 74
   },
   {
-   "key": "greenhouse:databricks:8876613002",
-   "company": "Databricks",
-   "title": "Forward Deployed Engineer (FDE) ",
-   "location": "Remote - India; Karnataka, India",
-   "where": "remote-india",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
-   "postedAt": "2026-10-19",
-   "source": "greenhouse:databricks",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "javascript",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "java"
-   ],
-   "years": "3+ years",
-   "snippet": "The ideal candidate combines engineering expertise with adaptability, curiosity, and a passion for working with customers and teammates to solve complex problems that drive measurable outcomes. What we look for: 3+ years experience in software engineering or data platforms & analytics Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience. Strong Engineer with demonstrated proficiency in programming languages such as Python, Java, JavaScript/TypeScript, or similar Experience building production systems that combine data, AI, and applications, de",
-   "score": 71
-  },
-  {
    "key": "ashby:revenuebase-inc:169ffc9c-918f-4a50-b048-2030b9000343",
    "company": "revenuebase-inc",
    "title": "Full Stack Developer (Backend)",
@@ -601,28 +577,6 @@
    ],
    "years": "4+ years",
    "snippet": "- Our product and platform are scaling rapidly, and we need experienced backend engineers who can ship reliably, own services end-to-end, and maintain high performance as our data infrastructure grows. - This role exists to strengthen our backend systems, APIs, and cloud infrastructure — ensuring our platform remains fast, scalable, and dependable under increasing data volume and customer demand. - You’ll work on systems that customers rely on in production — where backend performance, data integrity, and reliability directly impact retention and growth. - Design, build, and maintain scalable ",
-   "score": 71
-  },
-  {
-   "key": "ashby:lyric:38531d9a-54ac-484e-94f9-b22182cccb9a",
-   "company": "lyric",
-   "title": "Platform Engineer - Backend",
-   "location": "BLR/Chennai; Chennai",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/lyric/38531d9a-54ac-484e-94f9-b22182cccb9a",
-   "postedAt": "2026-10-08",
-   "source": "ashby:lyric",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "ai agents",
-    "agentic"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "With over 20 years at the intersection of supply chain and algorithms, we developed a deep conviction that global supply chains needed something like Lyric. The role: You'll build the backend platform that Lyric's product teams and AI agents run on, taking ambiguous problems from design to production and owning how they behave there. - On agentic work: production agent loops, tools and orchestration, and the experiences built on them - Startup experience, a hands-on ownership style and clear communication when the path isn't prescribed ",
    "score": 71
   },
   {
@@ -669,31 +623,6 @@
    ],
    "years": "3-5 years",
    "snippet": "We enable the adaptation and spread of proven and scalable education solutions pioneered in India by Pratham Education Foundation to contexts across the global south through programming and technical assistance tailored to local realities. Today, Pratham reaches approximately 7.5 million children annually across 23 Indian states and union territories and an additional 1 million across 31 countries.. The team’s innovative technology products include the Anytime Testing Model (ATM), an AI-enabled question generation and grading system that allows learners to be assessed on any topic, anytime; Pa",
-   "score": 71
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/refold-ai/jobs/senior-backend-engineer-620474908",
-   "company": "Refold AI",
-   "title": "Senior Backend Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/refold-ai/jobs/senior-backend-engineer-620474908?utm_source=api",
-   "postedAt": "2026-12-23",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "ai agents",
-    "node.js"
-   ],
-   "otherStack": [
-    "java",
-    "kotlin",
-    "ruby",
-    "golang",
-    "scala"
-   ],
-   "years": "3-5 yrs",
-   "snippet": "Backend-Engineering Backend-Development Java-Backend-Engineer Backend-Engineer Backend-Engineer-(Java-Kotlin) Ruby-Backend-Engineer About Refold AI Refold AI is the AI integration platform built for agents, made for modern SaaS companies that need to ship enterprise integrations at scale. Refold AI has raised $6.5M from world-class investors including Eniac Ventures (early investors in Airbnb & Uber), Tidal Ventures, and Better Capital. What you'll do: Build and maintain apps using Node.js, Golang, Java, and other cool tech. & 3-5 yrs of software development experience. Solid skills in Node.js",
    "score": 71
   },
   {
@@ -1367,7 +1296,7 @@
    "key": "greenhouse:ensono:4766526005",
    "company": "Ensono",
    "title": "Senior Monitoring Engineer",
-   "location": "Hyderabad, India; Pune, India",
+   "location": "Pune, India; Pune, India",
    "where": "india-office",
    "url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4766526005",
    "postedAt": "2026-12-22",
@@ -1657,29 +1586,6 @@
    "score": 36
   },
   {
-   "key": "ashby:plotlineso:3cbddc0b-20b7-4eb1-8eb7-989ebf62f2f7",
-   "company": "plotlineso",
-   "title": "GTM Engineer",
-   "location": "Bengaluru Office; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/plotlineso/3cbddc0b-20b7-4eb1-8eb7-989ebf62f2f7",
-   "postedAt": "2026-10-21",
-   "source": "ashby:plotlineso",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "javascript",
-    "llm"
-   ],
-   "otherStack": [
-    "scala",
-    "python"
-   ],
-   "years": null,
-   "snippet": "Plotline is a 1:1 personalisation platform helping brands treat every user like the only user, turning generic, one-size-fits-all apps into experiences that feel personally made. Plotline is hiring a GTM Engineer to build the automated systems that generate and convert pipeline for the India revenue team. - Prototype AI-assisted research and personalization, then test and tune what works. MUST HAVE - 3 to 5 years in GTM engineering, RevOps, sales ops or growth engineering at a B2B SaaS company - Comfortable with APIs, webhooks and SQL; scripting in Python or JavaScript is a plus - Experience w",
-   "score": 36
-  },
-  {
    "key": "ashby:siteminder:0bd7b330-3d82-4cd0-b81e-37865732462c",
    "company": "siteminder",
    "title": "Senior Zuora Developer",
@@ -1722,6 +1628,28 @@
    ],
    "years": null,
    "snippet": "Inovalon was founded in 1998 on the belief that technology, and data specifically, would empower the transformation of the entire healthcare ecosystem for the better, improving both outcomes and economics. You apply strong technical expertise across Python, AWS, SQL, Terraform, and AI agent development to build scalable, reliable systems and improve engineering outcomes. • Contribute to scalable, reliable system designs that support production use cases and evolving business requirements. • 5 plus years of experience required. • BE/Btech or equivalent combination of education and experience re",
+   "score": 36
+  },
+  {
+   "key": "ashby:lyric:38531d9a-54ac-484e-94f9-b22182cccb9a",
+   "company": "lyric",
+   "title": "Platform Engineer - Backend",
+   "location": "BLR/Chennai; Chennai",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/lyric/38531d9a-54ac-484e-94f9-b22182cccb9a",
+   "postedAt": "2026-10-08",
+   "source": "ashby:lyric",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "ai agents",
+    "agentic"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "With over 20 years at the intersection of supply chain and algorithms, we developed a deep conviction that global supply chains needed something like Lyric. The role: You'll build the backend platform that Lyric's product teams and AI agents run on, taking ambiguous problems from design to production and owning how they behave there. - On agentic work: production agent loops, tools and orchestration, and the experiences built on them - Startup experience, a hands-on ownership style and clear communication when the path isn't prescribed ",
    "score": 36
   },
   {
@@ -1961,6 +1889,25 @@
    "score": 28
   },
   {
+   "key": "ashby:oaknorth:bad0d11f-9d31-4fdc-9b0c-e53c53427958",
+   "company": "oaknorth",
+   "title": "Software Engineer (Application Security)",
+   "location": "Gurugram; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958",
+   "postedAt": "2026-12-23",
+   "source": "ashby:oaknorth",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "full stack"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Since 2015, we've lent over $21 billion across the UK and US, helped create more than 58,000 new homes and 36,000 new jobs, and supported hundreds of thousands of personal savers — all while driving economic growth in the markets we serve. - Contribute to the secure use and continuous improvement of AI-assisted engineering capabilities, including specialist fixes, reusable remediation patterns and evaluation feedback. - Engineer guardrails for AI-assisted and human-written changes, such as least-privilege access, human approval points, secure defaults, shared libraries, pipeline checks and pol",
+   "score": 28
+  },
+  {
    "key": "ashby:allica-bank:31c0f608-e2fa-4c68-9807-f7e9d1dd6168",
    "company": "Allica Bank",
    "title": "Senior Analytics Engineer",
@@ -1998,12 +1945,12 @@
    "score": 25
   },
   {
-   "key": "workday:postman/wd108/careers:/job/Hyderabad-India/Software-Engineer_JR1000067",
+   "key": "workday:postman/wd108/careers:/job/Bangalore-India/Software-Engineer_JR1000159",
    "company": "Postman",
    "title": "Software Engineer",
-   "location": "Hyderabad, India | Bangalore, India",
+   "location": "Bangalore, India",
    "where": "india-office",
-   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Hyderabad-India/Software-Engineer_JR1000067",
+   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Software-Engineer_JR1000159",
    "postedAt": null,
    "source": "workday:postman/wd108/careers",
    "tier": "W",
