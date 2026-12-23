@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-22T20:02:06.280Z",
+ "generatedAt": "2026-12-23T02:56:19.536Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 91,
+ "matchingNow": 92,
  "newCount": 1,
- "closedCount": 2,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -669,6 +669,31 @@
    ],
    "years": "3-5 years",
    "snippet": "We enable the adaptation and spread of proven and scalable education solutions pioneered in India by Pratham Education Foundation to contexts across the global south through programming and technical assistance tailored to local realities. Today, Pratham reaches approximately 7.5 million children annually across 23 Indian states and union territories and an additional 1 million across 31 countries.. The team’s innovative technology products include the Anytime Testing Model (ATM), an AI-enabled question generation and grading system that allows learners to be assessed on any topic, anytime; Pa",
+   "score": 71
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/refold-ai/jobs/senior-backend-engineer-620474908",
+   "company": "Refold AI",
+   "title": "Senior Backend Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/refold-ai/jobs/senior-backend-engineer-620474908?utm_source=api",
+   "postedAt": "2026-12-23",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "ai agents",
+    "node.js"
+   ],
+   "otherStack": [
+    "java",
+    "kotlin",
+    "ruby",
+    "golang",
+    "scala"
+   ],
+   "years": "3-5 yrs",
+   "snippet": "Backend-Engineering Backend-Development Java-Backend-Engineer Backend-Engineer Backend-Engineer-(Java-Kotlin) Ruby-Backend-Engineer About Refold AI Refold AI is the AI integration platform built for agents, made for modern SaaS companies that need to ship enterprise integrations at scale. Refold AI has raised $6.5M from world-class investors including Eniac Ventures (early investors in Airbnb & Uber), Tidal Ventures, and Better Capital. What you'll do: Build and maintain apps using Node.js, Golang, Java, and other cool tech. & 3-5 yrs of software development experience. Solid skills in Node.js",
    "score": 71
   },
   {
