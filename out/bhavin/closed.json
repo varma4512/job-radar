@@ -1,13 +1,34 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-23T23:52:14.797Z",
+ "generatedAt": "2026-12-24T07:53:17.100Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 141,
- "newCount": 4,
- "closedCount": 0,
- "jobs": []
+ "matchingNow": 137,
+ "newCount": 0,
+ "closedCount": 2,
+ "jobs": [
+  {
+   "key": "ashby:firstwork:a4ebb4ea-910d-42fa-a249-233fa9482c6d",
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-23T23:52:14.797Z",
+   "company": "FirstWork",
+   "title": "Senior Webflow Developer",
+   "url": "https://jobs.ashbyhq.com/firstwork/a4ebb4ea-910d-42fa-a249-233fa9482c6d",
+   "source": "ashby:firstwork",
+   "closedOn": "2026-12-24"
+  },
+  {
+   "key": "greenhouse:bitwarden:8237396003",
+   "firstSeen": "2026-12-18",
+   "lastSeen": "2026-12-23T23:52:14.797Z",
+   "company": "Bitwarden",
+   "title": "Senior Software Engineer (Autofill Coverage)",
+   "url": "https://bitwarden.com/careers/8237396003/?gh_jid=8237396003",
+   "source": "greenhouse:bitwarden",
+   "closedOn": "2026-12-24"
+  }
+ ]
 }

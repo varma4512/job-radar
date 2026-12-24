@@ -1,60 +1,55 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-23T23:52:14.797Z",
+ "generatedAt": "2026-12-24T07:53:17.100Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 90,
+ "matchingNow": 91,
  "newCount": 2,
  "closedCount": 0,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/photon-interactive-uk-limited/jobs/fullatack-developer-offshore",
-   "company": "Photon Interactive UK Limited",
-   "title": "Fullatack Developer| Offshore",
-   "location": "India",
+   "key": "lever:netomi:3d500423-7cac-4ef0-9834-5f895f03a00e",
+   "company": "Netomi",
+   "title": "SDE II - Backend",
+   "location": "Remote - India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/photon-interactive-uk-limited/jobs/fullatack-developer-offshore?utm_source=api",
-   "postedAt": "2026-12-23",
-   "source": "Himalayas",
-   "tier": "board",
+   "url": "https://jobs.lever.co/netomi/3d500423-7cac-4ef0-9834-5f895f03a00e",
+   "postedAt": "2026-12-24",
+   "source": "lever:netomi",
+   "via": "iris",
+   "tier": "I",
    "stack": [
-    "full-stack",
-    "fullstack",
-    "react",
-    "react.js",
-    "javascript"
+    "agentic",
+    "ai agents"
    ],
    "otherStack": [
-    "java",
-    "scala"
+    "scala",
+    "java"
    ],
-   "years": null,
-   "snippet": "Full-Stack-Developer Software-Developer Front-End-Developer Backend-Engineer Java-Developer Offshore-Developer Fullstack-Development Offshore-Development Full-Stack-Software-Developer Full-Stack-Web-Developer Developer Job Overview: We are looking for a Full-Stack Developer with strong experience in React and Java to work on dynamic and scalable web applications. The role demands a balanced contribution to both frontend and backend development. Key Responsibilities: Develop and maintain responsive frontend applications using React.js Design and implement backend services and APIs using Java (S",
-   "score": 79
+   "years": "3–6 years",
+   "snippet": "About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences. We’re looking for a highly motivated SDE 2 – Backend Engineer to join our core engineering team. In this role, you will be a key player in designing, developing, and optimizing high-performance backend systems. Responsibilities:: System Design & Development: Architect and implement clean, modular, and scalable backend services using Java , Spring Bo",
+   "score": 71
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/tarini-consulting/jobs/laravel-developer",
-   "company": "Tarini Consulting",
-   "title": "Laravel Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/tarini-consulting/jobs/laravel-developer?utm_source=api",
-   "postedAt": "2026-12-23",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/micro1/jobs/gpu-programming-software-engineer",
+   "company": "micro1",
+   "title": "GPU Programming Software Engineer",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/micro1/jobs/gpu-programming-software-engineer?utm_source=api",
+   "postedAt": "2026-12-24",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "javascript"
+    "llms"
    ],
-   "otherStack": [
-    "php",
-    "scala"
-   ],
-   "years": "4-6 Years",
-   "snippet": "Laravel-Developer PHP-Developer Web-Developer Backend-Engineer Laravel-Development Laravel Developer This is a remote position. Company : Tarini Consulting Location : Remote (India) Experience Level : -4-6 Years Salary Range : ₹8-10 LPA(in hand) ​ Are you a talented Laravel Developer with a passion for crafting elegant and efficient web solutions? Tarini Consulting , a leading IT company, is on the lookout for Remote Laravel Developers to join our dynamic team. Troubleshoot, debug, and upgrade existing systems for optimal performance. Requirements Requirements : Bachelor’s degree in Computer S",
-   "score": 63
+   "otherStack": [],
+   "years": null,
+   "snippet": "GPU-Programming-Engineer GPU-Software-Engineer GPU-Software-Engineering GPU-Programming-Specialist GPU-Engineer GPU-Computing-Engineer GPU-Programmer GPU-Software-Development CUDA-Software-Engineer Software-Engineer Developer Software-Developer Programmer Role Title: GPU Programmer Software Engineer Role Type : Contractor Location : Remote In this role, you will apply your expertise as a GPU programmer to design GPU related tasks to train LLMs, focusing on performance and architecture. Develop host-side logic and integrations in C++ Preferred Qualifications Advanced experience with any GPU pro",
+   "score": 53
   }
  ]
 }

@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-23T23:52:14.797Z",
+ "generatedAt": "2026-12-24T07:53:17.100Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 141,
- "newCount": 4,
- "closedCount": 0,
+ "matchingNow": 137,
+ "newCount": 0,
+ "closedCount": 2,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -345,29 +345,6 @@
    "score": 79
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/photon-interactive-uk-limited/jobs/fullatack-developer-offshore",
-   "company": "Photon Interactive UK Limited",
-   "title": "Fullatack Developer| Offshore",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/photon-interactive-uk-limited/jobs/fullatack-developer-offshore?utm_source=api",
-   "postedAt": "2026-12-23",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "fullstack",
-    "javascript"
-   ],
-   "otherStack": [
-    "java",
-    "scala"
-   ],
-   "years": null,
-   "snippet": "Full-Stack-Developer Software-Developer Front-End-Developer Backend-Engineer Java-Developer Offshore-Developer Fullstack-Development Offshore-Development Full-Stack-Software-Developer Full-Stack-Web-Developer Developer Job Overview: We are looking for a Full-Stack Developer with strong experience in React and Java to work on dynamic and scalable web applications. The role demands a balanced contribution to both frontend and backend development. Key Responsibilities: Develop and maintain responsive frontend applications using React.js Design and implement backend services and APIs using Java (S",
-   "score": 79
-  },
-  {
    "key": "recruitee:tether:2841880",
    "company": "Tether (Holepunch)",
    "title": "AI Research Engineer (Multi-Modal Agents)",
@@ -404,26 +381,6 @@
    "otherStack": [],
    "years": null,
    "snippet": "Our team is a global talent powerhouse, working remotely from every corner of the world. About the job QV.AC is a general purpose AI assistant that runs locally on your devices. No cloud dependency, no data harvesting, and no one else's servers between you and your assistant. We're building the AI assistant people actually own. You lead the teams that build QV.AC's features and app experience on top of our local AI stack, each with its own lead. Product Partnership - Work alongside QV.AC's product managers to turn vision and roadmap into scoped, buildable work.- Push back when scope and realit",
-   "score": 78
-  },
-  {
-   "key": "ashby:firstwork:a4ebb4ea-910d-42fa-a249-233fa9482c6d",
-   "company": "FirstWork",
-   "title": "Senior Webflow Developer",
-   "location": "India; India",
-   "where": "remote-india",
-   "url": "https://jobs.ashbyhq.com/firstwork/a4ebb4ea-910d-42fa-a249-233fa9482c6d",
-   "postedAt": "2026-12-02",
-   "source": "ashby:firstwork",
-   "tier": "A",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "5+ years",
-   "snippet": "We work with companies across staffing, logistics, healthcare, and retail that manage large frontline workforces. Having raised $15M in our Series A, led by Earlybird Venture Capital, bringing our total funding to $20M, we're entering an exciting phase of growth. This is a hands-on role where you’ll work closely with Marketing, Growth, and Design to turn creative concepts into high-performing, conversion-focused web experiences. - Build and document a reusable component library to ensure consistency and scalability. - 5+ years of website development experience, including 3+ years working exten",
    "score": 78
   },
   {
@@ -1282,27 +1239,6 @@
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/tarini-consulting/jobs/laravel-developer",
-   "company": "Tarini Consulting",
-   "title": "Laravel Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/tarini-consulting/jobs/laravel-developer?utm_source=api",
-   "postedAt": "2026-12-23",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "php",
-    "scala"
-   ],
-   "years": "4-6 Years",
-   "snippet": "Laravel-Developer PHP-Developer Web-Developer Backend-Engineer Laravel-Development Laravel Developer This is a remote position. Company : Tarini Consulting Location : Remote (India) Experience Level : -4-6 Years Salary Range : ₹8-10 LPA(in hand) ​ Are you a talented Laravel Developer with a passion for crafting elegant and efficient web solutions? Tarini Consulting , a leading IT company, is on the lookout for Remote Laravel Developers to join our dynamic team. Troubleshoot, debug, and upgrade existing systems for optimal performance. Requirements Requirements : Bachelor’s degree in Computer S",
-   "score": 63
-  },
-  {
    "key": "greenhouse:bitgo:8869949002",
    "company": "BitGo",
    "title": "Backend Engineer E3 - India",
@@ -1515,26 +1451,6 @@
    "years": "5+ years",
    "snippet": "You'll design, build, and operate systems that are both robust and highly automated — enabling us to provision new projects reliably at scale, optimize resource utilization, and deliver a seamless experience to the millions of databases which we manage. - Have strong software engineering skills (Go and Typescript required); - Experience building and operating cloud infrastructure or distributed systems at scale; - Have 5+ years experience with cloud infrastructure (AWS required, additional experience with GCP and Azure is a plus) - particularly compute, networking, and storage services; - Have",
    "score": 58
-  },
-  {
-   "key": "greenhouse:bitwarden:8237396003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer ",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/8237396003/?gh_jid=8237396003",
-   "postedAt": "2026-12-18",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
-   "stack": [
-    "typescript",
-    "javascript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": "5–8 years",
-   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. Build assistive tooling that speeds up rule authoring, with a human always reviewing and approving the result. WHAT YOU BRING Overall Experience: 5–8 years building and operating production software, with a track record of owning substantial, technically demanding work end to end as an individual contributor. Expertise – TypeScript or JavaScript, and Node.js – The DOM, HTML forms, and CSS selectors, including how real-world pages diverge from sp",
-   "score": 49
   },
   {
    "key": "greenhouse:bitwarden:7886272003",
