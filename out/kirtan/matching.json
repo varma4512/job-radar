@@ -1,13 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-24T17:27:25.766Z",
+ "generatedAt": "2026-12-24T23:47:32.401Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 91,
- "newCount": 1,
+ "matchingNow": 93,
+ "newCount": 2,
  "closedCount": 0,
  "jobs": [
   {
@@ -416,6 +416,56 @@
    ],
    "years": null,
    "snippet": "Enterprise deployments are defined by complexity rather than any one industry: existing architectures, diverse data environments, security and governance requirements, multiple stakeholder groups, and organization-wide change. As an Applied AI Engineer you will partner directly with leading organizations to design, build, and deploy AI systems that deliver measurable business outcomes. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees - Design, build, and deploy AI systems that solve important customer problems and produce measurable b",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/acrobyte-technologies/jobs/full-stack-developer",
+   "company": "Acrobyte Technologies",
+   "title": "Full Stack Developer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/acrobyte-technologies/jobs/full-stack-developer?utm_source=api",
+   "postedAt": "2026-12-24",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full stack",
+    "full-stack",
+    "typescript",
+    "react",
+    "node",
+    "javascript"
+   ],
+   "otherStack": [
+    "c#",
+    "java",
+    "python"
+   ],
+   "years": "3+ years",
+   "snippet": "Full-Stack-Developer Front-End-Developer Backend-Engineer Software-Engineer Web-Developer Are you someone who loves to solve real world problems and make a difference? Technology Stack Typescript, React JS, Backbone JS, Node JS, MySQL, Mocha and Chai, JMeter, Selenium and AWS for deployment. Job Requirements 3+ years JavaScript experience 3+ years frontend React JS framework experience 2+ years of backend development experience (Node JS, C# dot NET, Java, Python, etc) 2+ years relational database experience (MySql, MSSQL, or PostgreSQL) Computer Science or related Engineering degree from a top",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/moving-walls/jobs/full-stack-developer",
+   "company": "Moving Walls",
+   "title": "Full Stack Developer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/moving-walls/jobs/full-stack-developer?utm_source=api",
+   "postedAt": "2026-12-24",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full stack",
+    "full-stack",
+    "javascript",
+    "react"
+   ],
+   "otherStack": [
+    "java"
+   ],
+   "years": "3+ years",
+   "snippet": "Full-Stack-Developer Java-Developer Web-Developer Front-End-Developer Backend-Engineer Desired skills: Generally 3+ years of professional development experience in Java/J2EE Experience with Full Stack Development including HTML, XML, JavaScript, Angular/ React and Web Services creation Extensive knowledge of IT concepts, strategies, methodologies, architectures and technical standards. Must be proactive, demonstrate initiative and be a logical thinker. Highly competitive candidates will have: Java/J2EE, JavaScript, Angular and React experience. Experience with Unit Testing frameworks (e.g., Ju",
    "score": 79
   },
   {
