@@ -1,13 +1,35 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-24T07:53:17.100Z",
+ "generatedAt": "2026-12-24T17:27:25.766Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 137,
- "newCount": 0,
- "closedCount": 2,
- "jobs": []
+ "matchingNow": 136,
+ "newCount": 1,
+ "closedCount": 1,
+ "jobs": [
+  {
+   "key": "greenhouse:databricks:8998855002",
+   "company": "Databricks",
+   "title": "Workday Integration Developer",
+   "location": "Bengaluru, India; Bengaluru, India",
+   "where": "india-office",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
+   "postedAt": "2026-12-24",
+   "source": "greenhouse:databricks",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "javascript"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": "4+ years",
+   "snippet": "Your work will support our People, FP&A and Payroll teams, helping streamline operations and improve the employee experience. The impact you will have: Design, build, and maintain scalable Workday transformations using Workday Studio, Extend, Core Connectors, and EIB, including the creation of custom applications to enhance user experience Serve as a subject matter expert on integration architecture, development patterns, and best practices across the Workday ecosystem Lead technical planning, development, deployment, unit testing, and support of new and existing integrations Configure and opt",
+   "score": 28
+  }
+ ]
 }

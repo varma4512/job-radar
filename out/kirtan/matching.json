@@ -1,13 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-24T07:53:17.100Z",
+ "generatedAt": "2026-12-24T17:27:25.766Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 91,
- "newCount": 2,
+ "newCount": 1,
  "closedCount": 0,
  "jobs": [
   {
@@ -974,24 +974,6 @@
    "score": 58
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/micro1/jobs/gpu-programming-software-engineer",
-   "company": "micro1",
-   "title": "GPU Programming Software Engineer",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/micro1/jobs/gpu-programming-software-engineer?utm_source=api",
-   "postedAt": "2026-12-24",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "llms"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "GPU-Programming-Engineer GPU-Software-Engineer GPU-Software-Engineering GPU-Programming-Specialist GPU-Engineer GPU-Computing-Engineer GPU-Programmer GPU-Software-Development CUDA-Software-Engineer Software-Engineer Developer Software-Developer Programmer Role Title: GPU Programmer Software Engineer Role Type : Contractor Location : Remote In this role, you will apply your expertise as a GPU programmer to design GPU related tasks to train LLMs, focusing on performance and architecture. Develop host-side logic and integrations in C++ Preferred Qualifications Advanced experience with any GPU pro",
-   "score": 53
-  },
-  {
    "key": "greenhouse:bitwarden:7886272003",
    "company": "Bitwarden",
    "title": "Senior Software Engineer - Automation (AutoFill Coverage)",
@@ -1822,6 +1804,27 @@
    "years": "4–6 years",
    "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC and LIC. • Make the call when a decision is needed, and own the outcome. • Obsessed with latencies, dissecting existing services to understand the system, and tuning the right knobs to optimize performance. • 4–6 years of building and operating production b",
    "score": 31
+  },
+  {
+   "key": "greenhouse:databricks:8998855002",
+   "company": "Databricks",
+   "title": "Workday Integration Developer",
+   "location": "Bengaluru, India; Bengaluru, India",
+   "where": "india-office",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
+   "postedAt": "2026-12-24",
+   "source": "greenhouse:databricks",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "javascript"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": "4+ years",
+   "snippet": "Your work will support our People, FP&A and Payroll teams, helping streamline operations and improve the employee experience. The impact you will have: Design, build, and maintain scalable Workday transformations using Workday Studio, Extend, Core Connectors, and EIB, including the creation of custom applications to enhance user experience Serve as a subject matter expert on integration architecture, development patterns, and best practices across the Workday ecosystem Lead technical planning, development, deployment, unit testing, and support of new and existing integrations Configure and opt",
+   "score": 28
   },
   {
    "key": "ashby:cloudbees:83ea4a5f-0f52-43b1-b573-30e4bc35b57b",

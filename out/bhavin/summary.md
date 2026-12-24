@@ -1,9 +1,10 @@
-# Job radar for Bhavin Varma: 2026-12-24T07:53:17.100Z
+# Job radar for Bhavin Varma: 2026-12-24T17:27:25.766Z
 
-New: 0 · Matching now: 137 · Closed since last run: 2 · Sources failing: 0/136 · Loaded but empty: 0
+New: 1 · Matching now: 136 · Closed since last run: 1 · Sources failing: 0/136 · Loaded but empty: 0
 
 | Score | Company | Role | Where | Stack | Years | Posted | Link |
 |---|---|---|---|---|---|---|---|
+| 28 | Databricks | Workday Integration Developer | india-office | javascript | 4+ years | 2026-12-24 | [open](https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002) |
 
 
 
