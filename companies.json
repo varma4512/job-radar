@@ -2,6 +2,27 @@
   "_note": "One entry per board. ats: greenhouse | lever | ashby | workable | recruitee | smartrecruiters | keka | workday (slug tenant/wdN/site). tier: A = remote-India / Ahmedabad target, B = India product company (relocation), W = already on the tracker's watch list, I = found through the Iris sheet (see discover). A wrong slug shows up as an error in out/health.json; fix or remove it. allowEmpty: true = a board with 0 jobs is expected (no warning). notCovered: companies with no public feed, left to the Claude scan.",
   "companies": [
     {
+      "name": "OpenGov",
+      "ats": "ashby",
+      "slug": "opengov",
+      "tier": "B",
+      "why": "Govtech SaaS, Pune office; Node.js/TypeScript/GraphQL"
+    },
+    {
+      "name": "NICE",
+      "ats": "greenhouse",
+      "slug": "nice",
+      "tier": "B",
+      "why": "CX software, Pune office; has posted Senior Node.js + AWS"
+    },
+    {
+      "name": "Entrata",
+      "ats": "lever",
+      "slug": "entrata",
+      "tier": "B",
+      "why": "Property software, Pune office; some Node.js roles (many PHP)"
+    },
+    {
       "name": "Wingify (VWO)",
       "ats": "keka",
       "slug": "wingify",
