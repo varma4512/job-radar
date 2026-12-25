@@ -1,11 +1,13 @@
-# Job radar for Kirtan Prajapati: 2026-12-24T23:47:32.401Z
+# Job radar for Kirtan Prajapati: 2026-12-25T08:06:58.027Z
 
-New: 2 · Matching now: 93 · Closed since last run: 0 · Sources failing: 0/136 · Loaded but empty: 0
+New: 4 · Matching now: 95 · Closed since last run: 0 · Sources failing: 0/136 · Loaded but empty: 0
 
 | Score | Company | Role | Where | Stack | Years | Posted | Link |
 |---|---|---|---|---|---|---|---|
-| 79 | Acrobyte Technologies | Full Stack Developer | remote-india | full stack, full-stack, typescript, react, node, javascript | 3+ years | 2026-12-24 | [open](https://himalayas.app/companies/acrobyte-technologies/jobs/full-stack-developer?utm_source=api) |
-| 79 | Moving Walls | Full Stack Developer | remote-india | full stack, full-stack, javascript, react | 3+ years | 2026-12-24 | [open](https://himalayas.app/companies/moving-walls/jobs/full-stack-developer?utm_source=api) |
+| 53 | G2i Inc. | Software Engineer, Data, Databases and Storage (AI Task Creation) | remote-global | ai agent | - | 2026-12-25 | [open](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation?utm_source=api) |
+| 53 | G2i Inc. | Software Engineer, Bioinformatics (AI Task Creation) | remote-global | ai agent | - | 2026-12-25 | [open](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation?utm_source=api) |
+| 53 | G2i Inc. | Software Engineer, Physics (AI Task Creation) | remote-global | ai agent | - | 2026-12-25 | [open](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-physics-ai-task-creation?utm_source=api) |
+| 53 | G2i Inc. | Software Engineer, Aerospace (AI Task Creation) | remote-global | ai agent | - | 2026-12-25 | [open](https://himalayas.app/companies/g2i-inc/jobs/software-engineer-aerospace-ai-task-creation?utm_source=api) |
 
 
 

@@ -1,64 +1,86 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-24T23:47:32.401Z",
+ "generatedAt": "2026-12-25T08:06:58.027Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 93,
- "newCount": 2,
+ "matchingNow": 95,
+ "newCount": 4,
  "closedCount": 0,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/acrobyte-technologies/jobs/full-stack-developer",
-   "company": "Acrobyte Technologies",
-   "title": "Full Stack Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/acrobyte-technologies/jobs/full-stack-developer?utm_source=api",
-   "postedAt": "2026-12-24",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation",
+   "company": "G2i Inc.",
+   "title": "Software Engineer, Data, Databases and Storage (AI Task Creation)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation?utm_source=api",
+   "postedAt": "2026-12-25",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "full stack",
-    "full-stack",
-    "typescript",
-    "react",
-    "node",
-    "javascript"
+    "ai agent"
    ],
-   "otherStack": [
-    "c#",
-    "java",
-    "python"
-   ],
-   "years": "3+ years",
-   "snippet": "Full-Stack-Developer Front-End-Developer Backend-Engineer Software-Engineer Web-Developer Are you someone who loves to solve real world problems and make a difference? Technology Stack Typescript, React JS, Backbone JS, Node JS, MySQL, Mocha and Chai, JMeter, Selenium and AWS for deployment. Job Requirements 3+ years JavaScript experience 3+ years frontend React JS framework experience 2+ years of backend development experience (Node JS, C# dot NET, Java, Python, etc) 2+ years relational database experience (MySql, MSSQL, or PostgreSQL) Computer Science or related Engineering degree from a top",
-   "score": 79
+   "otherStack": [],
+   "years": null,
+   "snippet": "Data-Engineering-Software-Engineer AI-Data-Platform-Engineer AI-Data-Engineer AI-Data-Infrastructure-Engineer Software-Engineer Data-Platform-Engineer Data-Engineer Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in data, databases and storage. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. A finished task takes an AI agent 4 to 8+ hours to run Improve your tasks with feedback from reviewers and engineers W",
+   "score": 53
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/moving-walls/jobs/full-stack-developer",
-   "company": "Moving Walls",
-   "title": "Full Stack Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/moving-walls/jobs/full-stack-developer?utm_source=api",
-   "postedAt": "2026-12-24",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation",
+   "company": "G2i Inc.",
+   "title": "Software Engineer, Bioinformatics (AI Task Creation)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation?utm_source=api",
+   "postedAt": "2026-12-25",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "full stack",
-    "full-stack",
-    "javascript",
-    "react"
+    "ai agent"
    ],
-   "otherStack": [
-    "java"
+   "otherStack": [],
+   "years": null,
+   "snippet": "Software-Developer-Bioinformatics Bioinformatics-Engineer Bioinformatics-Software-Developer Bioinformatics-Developer Computational-Genomics-Engineer Bioinformatician Software-Engineer Software-Developer Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in bioinformatics. That includes bioinformaticians and computational biologists. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. A finished task takes an AI age",
+   "score": 53
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-physics-ai-task-creation",
+   "company": "G2i Inc.",
+   "title": "Software Engineer, Physics (AI Task Creation)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-physics-ai-task-creation?utm_source=api",
+   "postedAt": "2026-12-25",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "ai agent"
    ],
-   "years": "3+ years",
-   "snippet": "Full-Stack-Developer Java-Developer Web-Developer Front-End-Developer Backend-Engineer Desired skills: Generally 3+ years of professional development experience in Java/J2EE Experience with Full Stack Development including HTML, XML, JavaScript, Angular/ React and Web Services creation Extensive knowledge of IT concepts, strategies, methodologies, architectures and technical standards. Must be proactive, demonstrate initiative and be a logical thinker. Highly competitive candidates will have: Java/J2EE, JavaScript, Angular and React experience. Experience with Unit Testing frameworks (e.g., Ju",
-   "score": 79
+   "otherStack": [],
+   "years": null,
+   "snippet": "Software-AI-Engineer AI-Development-Engineer AI-ML-Software-Engineer Computational-Physics-Developer Software-Engineer Developer AI-Engineer Applied-AI-Engineer Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in physics. That includes computational physicists. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. A finished task takes an AI agent 4 to 8+ hours to run Improve your tasks with feedback from reviewers",
+   "score": 53
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/g2i-inc/jobs/software-engineer-aerospace-ai-task-creation",
+   "company": "G2i Inc.",
+   "title": "Software Engineer, Aerospace (AI Task Creation)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-aerospace-ai-task-creation?utm_source=api",
+   "postedAt": "2026-12-25",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "ai agent"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Aerospace-Software-Engineer Avionics-Software-Engineer Aerospace-Software-Engineering Software-Engineer AI-Engineer AI-Developer Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in aerospace. You'll build very hard, long-running coding tasks in your own field for a frontier AI research project, based on problems you know from experience. A finished task takes an AI agent 4 to 8+ hours to run Improve your tasks with feedback from reviewers and engineers Who we're looking for Hands-on experience in aerospace,",
+   "score": 53
   }
  ]
 }

@@ -1,62 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-24T23:47:32.401Z",
+ "generatedAt": "2026-12-25T08:06:58.027Z",
  "baseline": false,
  "sources": 136,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 137,
- "newCount": 2,
+ "matchingNow": 136,
+ "newCount": 0,
  "closedCount": 0,
- "jobs": [
-  {
-   "key": "greenhouse:sezzle:7779214003",
-   "company": "Sezzle",
-   "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
-   "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779214003",
-   "postedAt": "2026-06-22",
-   "source": "greenhouse:sezzle",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "scala",
-    "golang",
-    "go",
-    "python"
-   ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
-   "score": 71
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/miratech/jobs/full-stack-engineer-go-and-react-4648271359",
-   "company": "Miratech",
-   "title": "Full Stack Engineer (Go and React)",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/miratech/jobs/full-stack-engineer-go-and-react-4648271359?utm_source=api",
-   "postedAt": "2026-12-24",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full stack",
-    "full-stack"
-   ],
-   "otherStack": [
-    "go",
-    "scala",
-    "golang"
-   ],
-   "years": "5+ years",
-   "snippet": "Full-Stack-Engineer Software-Engineer Backend-Engineer Frontend-Engineer Cloud-Engineer Join a team building innovative, cloud-native applications that power next-generation conversational AI and enterprise solutions. As a Full Stack Engineer, you will develop scalable backend services, APIs, microservices, and modern web applications using Golang and React. Responsibilities Design, develop, and maintain scalable, secure, and high-performance backend services, REST APIs, and microservices using Golang. Integrate frontend applications with backend services, third-party APIs, and enterprise syst",
-   "score": 71
-  }
- ]
+ "jobs": []
 }
