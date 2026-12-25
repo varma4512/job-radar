@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-25T08:06:58.027Z",
+ "generatedAt": "2026-12-25T17:24:12.925Z",
  "baseline": false,
- "sources": 136,
+ "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 136,
- "newCount": 0,
+ "matchingNow": 145,
+ "newCount": 9,
  "closedCount": 0,
  "jobs": [
   {
@@ -1794,6 +1794,145 @@
    "score": 41
   },
   {
+   "key": "ashby:opengov:d9dc621c-2ae9-4d7c-9479-920f47d10a67",
+   "company": "OpenGov",
+   "title": "Sr. Software Engineer (Full Stack)",
+   "location": "India | Pune; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/opengov/d9dc621c-2ae9-4d7c-9479-920f47d10a67",
+   "postedAt": "2026-10-16",
+   "source": "ashby:opengov",
+   "tier": "B",
+   "stack": [
+    "full stack",
+    "typescript",
+    "nodejs",
+    "javascript"
+   ],
+   "otherStack": [
+    "scala",
+    ".net"
+   ],
+   "years": "8+ years",
+   "snippet": "More than 2,000 cities, counties, state agencies, school districts, and special districts rely on the OpenGov Public Service Platform to operate efficiently, adapt to change, and strengthen the public trust. We stay relentlessly aligned with customer outcomes while pushing the frontier of AI-driven software development, using cutting-edge AI tools and techniques to build systems that scale. As a crucial member of our engineering team, you’ll lead and deliver new features and improvements in a fast-paced, agile environment, utilizing modern technologies such as ReactJS, Typescript, GraphQL, and",
+   "score": 39
+  },
+  {
+   "key": "ashby:opengov:fffdfe9a-14f2-41af-86c9-5fce9e272537",
+   "company": "OpenGov",
+   "title": "Staff Software Engineer",
+   "location": "India | Pune; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/opengov/fffdfe9a-14f2-41af-86c9-5fce9e272537",
+   "postedAt": "2026-11-17",
+   "source": "ashby:opengov",
+   "tier": "B",
+   "stack": [
+    "full stack",
+    "javascript",
+    "typescript",
+    "node.js"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": "12+ years",
+   "snippet": "More than 2,000 cities, counties, state agencies, school districts, and special districts rely on the OpenGov Public Service Platform to operate efficiently, adapt to change, and strengthen the public trust. AI is central to how you’ll work: you’ll use AI-assisted development tools daily to accelerate your output, build AI-powered product experiences for our customers, and help establish the practices that make our team effective in this new operating model. - Build and improve APIs, microservices, and frontend experiences that power government agencies at scale - Build AI-powered product feat",
+   "score": 39
+  },
+  {
+   "key": "ashby:opengov:0fdcf2c3-c2bd-4759-a563-dc7364cd9cc5",
+   "company": "OpenGov",
+   "title": "Staff Software Engineer (Full Stack)",
+   "location": "India | Pune; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/opengov/0fdcf2c3-c2bd-4759-a563-dc7364cd9cc5",
+   "postedAt": "2026-10-30",
+   "source": "ashby:opengov",
+   "tier": "B",
+   "stack": [
+    "full stack",
+    "javascript",
+    "typescript",
+    "nodejs"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": "12+ years",
+   "snippet": "More than 2,000 cities, counties, state agencies, school districts, and special districts rely on the OpenGov Public Service Platform to operate efficiently, adapt to change, and strengthen the public trust. AI is central to how you’ll work: you’ll use AI-assisted development tools daily to accelerate your output, build AI-powered product experiences for our customers, and help establish the practices that make our team effective in this new operating model. - Build and improve APIs, microservices, and frontend experiences that power government agencies at scale - Build AI-powered product feat",
+   "score": 39
+  },
+  {
+   "key": "lever:entrata:56e76067-109c-4f3b-87c2-4374a96eb51f",
+   "company": "Entrata",
+   "title": "Software Engineer ( PHP, Node.js & React )",
+   "location": "Pune, India",
+   "where": "india-office",
+   "url": "https://jobs.lever.co/entrata/56e76067-109c-4f3b-87c2-4374a96eb51f",
+   "postedAt": "2026-11-12",
+   "source": "lever:entrata",
+   "tier": "B",
+   "stack": [
+    "node.js",
+    "express.js",
+    "javascript",
+    "typescript"
+   ],
+   "otherStack": [
+    "php",
+    "scala"
+   ],
+   "years": "5+ years",
+   "snippet": "Those perspectives challenge assumptions, strengthen our decisions, and raise the bar as we reshape the global living experience through AI-powered solutions. Entrata’s Development department is seeking a Software Engineer – PHP, Node.js, and React (P3) based in India. You will work closely with senior engineers and the engineering manager, designing database schemas and scalable application architecture using PHP, Node.js, Express.js, React, and Postgres. Responsibilities will include:: Write well-designed, testable, efficient code for PHP and Node.js back-end services and React front-end app",
+   "score": 39
+  },
+  {
+   "key": "lever:entrata:77571c85-f514-4e03-9427-abb295b48a91",
+   "company": "Entrata",
+   "title": "Sr. Software Engineer (PHP, Node.js & React)",
+   "location": "Pune, India",
+   "where": "india-office",
+   "url": "https://jobs.lever.co/entrata/77571c85-f514-4e03-9427-abb295b48a91",
+   "postedAt": "2026-11-12",
+   "source": "lever:entrata",
+   "tier": "B",
+   "stack": [
+    "node.js",
+    "javascript",
+    "typescript"
+   ],
+   "otherStack": [
+    "php",
+    "scala"
+   ],
+   "years": "8+ years",
+   "snippet": "Those perspectives challenge assumptions, strengthen our decisions, and raise the bar as we reshape the global living experience through AI-powered solutions. Entrata’s Development department is seeking a Senior Software Engineer – PHP, Node.js, and React (P4) based in India. As part of our Development team, you will act as a technical advisor, team leader, coder, and evangelist. Our Senior Software Engineers design scalable PHP and Node.js services and React applications for the offshore development team, taking ownership of projects, seeing them across the finish line, and advocating for the",
+   "score": 39
+  },
+  {
+   "key": "lever:entrata:456ae8ec-da30-40c9-a348-1d62a22876f2",
+   "company": "Entrata",
+   "title": "Staff AI Software Engineer",
+   "location": "Pune, India",
+   "where": "india-office",
+   "url": "https://jobs.lever.co/entrata/456ae8ec-da30-40c9-a348-1d62a22876f2",
+   "postedAt": "2026-11-17",
+   "source": "lever:entrata",
+   "tier": "B",
+   "stack": [
+    "node.js",
+    "javascript",
+    "typescript"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": "6+ years",
+   "snippet": "Those perspectives challenge assumptions, strengthen our decisions, and raise the bar as we reshape the global living experience through AI-powered solutions. Design strategies for memory, personalization, conversation history, summarization, retrieval, and data retention across AI systems. Establish model-selection frameworks that balance quality, latency, cost, context requirements, safety, and reliability. Investigate complex AI failures and distinguish model limitations from issues in prompting, orchestration, memory, retrieval, tooling, or application design. Qualifications: 6+ years of e",
+   "score": 39
+  },
+  {
    "key": "ashby:surveymonkey:e86b5249-c583-4f65-a174-d14bf171af10",
    "company": "SurveyMonkey (Ashby)",
    "title": "Senior Software Engineer I - Full Stack",
@@ -1997,6 +2136,51 @@
    "years": "4-6 years",
    "snippet": "Ensure that our clients can be securely run across our different platforms and operating systems while providing a consistent development experience Triage, diagnose, and resolve bugs reported by our community and our customers Update and validate core dependencies to ensure a secure and stable supply chain WHAT YOU BRING A desire to join the Platform team mission to support our engineering teams Extensive experience around 4-6 years developing and supporting complex, cross-platform TypeScript clients Experience developing and maintaining Electron-based applications Experience with Vite, nx, a",
    "score": 33
+  },
+  {
+   "key": "ashby:opengov:a6e286ff-80f3-4d7a-a351-f8932d0329f4",
+   "company": "OpenGov",
+   "title": "IT Systems Engineer",
+   "location": "India | Pune; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/opengov/a6e286ff-80f3-4d7a-a351-f8932d0329f4",
+   "postedAt": "2026-11-24",
+   "source": "ashby:opengov",
+   "tier": "B",
+   "stack": [
+    "javascript",
+    "typescript"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": null,
+   "snippet": "More than 2,000 cities, counties, state agencies, school districts, and special districts rely on the OpenGov Public Service Platform to operate efficiently, adapt to change, and strengthen the public trust. This role focuses on delivering secure, reliable and automated IT so every employee across R&D, Go-To-Market (GTM) and General & Administrative (G&A) functions is productive from their first day to their last. This is a high-impact role where you will bridge IT operations and software engineering, contributing directly to security, employee experience and operational efficiency across the ",
+   "score": 31
+  },
+  {
+   "key": "greenhouse:nice:5020189101",
+   "company": "NICE",
+   "title": "Specialist Software Engineer, Actimize (.NET Fullstack)",
+   "location": "India - Pune; India - Pune",
+   "where": "india-office",
+   "url": "https://boards.eu.greenhouse.io/nice/jobs/5020189101?gh_jid=5020189101",
+   "postedAt": "2026-10-29",
+   "source": "greenhouse:nice",
+   "tier": "B",
+   "stack": [
+    "fullstack",
+    "javascript"
+   ],
+   "otherStack": [
+    ".net",
+    "c#",
+    "scala"
+   ],
+   "years": null,
+   "snippet": "As a Specialist Software Engineer, Actimize, you will design, develop, and maintain complex applications, custom APIs, and system integrations using .NET Core 8.0+ / .NET / C# for the KYC line of business. Collaborate with internal and external stakeholders to translate business requirements into technical specifications, working independently across teams. 8–12 years of .NET Core 8.0+ / .NET / C# development (Visual Studio), with proven expertise in custom API development and system integration. Strong fundamentals in HTML, CSS, JavaScript, JSON, XML, and XSD; React.js or Angular. Experience ",
+   "score": 31
   },
   {
    "key": "ashby:surveymonkey:24dbe020-0755-489c-84dc-fae978f6909b",
@@ -2716,6 +2900,28 @@
    "years": null,
    "snippet": "",
    "score": 25
+  },
+  {
+   "key": "greenhouse:nice:5040770101",
+   "company": "NICE",
+   "title": "Specialist Software Engineer, CX",
+   "location": "India - Pune; India - Pune",
+   "where": "india-office",
+   "url": "https://boards.eu.greenhouse.io/nice/jobs/5040770101?gh_jid=5040770101",
+   "postedAt": "2026-11-23",
+   "source": "greenhouse:nice",
+   "tier": "B",
+   "stack": [
+    "javascript"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "java"
+   ],
+   "years": "4–7 years",
+   "snippet": "You will also leverage AI-assisted development tools (such as Claude, GitHub Copilot, or similar) to improve development speed, code quality, automation, and troubleshooting. 4–7 years of software engineering experience. Strong Experience with Java, JavaScript, or frontend technologies. Experience with developing APIs, microservices, Experience with AWS services (EC2, RDS, DDB), Git, Docker, and Linux. Experience with CI/CD tools (Jenkins preferred). Hands-on AWS experience and understanding of cloud services. Experience with automation frameworks and troubleshooting. Good to Have Experience w",
+   "score": 23
   },
   {
    "key": "ashby:surveymonkey:faea2da5-d203-4482-a12d-44a46780bb2d",
