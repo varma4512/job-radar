@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-25T17:24:12.925Z",
+ "generatedAt": "2026-12-25T23:34:22.695Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 145,
- "newCount": 9,
+ "matchingNow": 146,
+ "newCount": 1,
  "closedCount": 0,
  "jobs": [
   {
@@ -829,12 +829,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779214003",
+   "key": "greenhouse:sezzle:7779220003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779214003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779220003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -849,8 +849,8 @@
     "go",
     "python"
    ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "years": "8+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
    "score": 71
   },
   {
@@ -1171,12 +1171,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725281003",
+   "key": "greenhouse:sezzle:7725280003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725281003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725280003",
    "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1195,12 +1195,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031666003",
+   "key": "greenhouse:sezzle:8031669003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031666003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031669003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1215,6 +1215,27 @@
    ],
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/avahi/jobs/ai-architect-104429407",
+   "company": "Avahi",
+   "title": "AI Architect",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/avahi/jobs/ai-architect-104429407?utm_source=api",
+   "postedAt": "2026-12-25",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "langchain"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": "8+ years",
+   "snippet": "Key Responsibilities: AI Architecture & Design Architect end-to-end AI/ML solutions leveraging AWS Bedrock foundation models (Anthropic Claude, Amazon Titan, Meta Llama, Mistral, etc.) Design multi-agent orchestration systems using Amazon Bedrock Agents, including agent action groups, knowledge bases, and guardrails Define embedding pipelines, vector indexing strategies, and retrieval patterns for RAG (Retrieval-Augmented Generation) applications Establish semantic and lexical search architectures using Amazon OpenSearch Service (including k-NN vector search and hybrid search) Create architect",
    "score": 63
   },
   {
