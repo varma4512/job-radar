@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-25T23:34:22.695Z",
+ "generatedAt": "2026-12-26T07:50:07.574Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 100,
- "newCount": 0,
- "closedCount": 0,
+ "newCount": 1,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -823,27 +823,23 @@
    "score": 63
   },
   {
-   "key": "ashby:SigNoz:19c0a105-ac7d-445c-bc31-0af3294c694d",
-   "company": "SigNoz",
-   "title": "Growth Engineer, Open Source",
-   "location": "India; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/SigNoz/19c0a105-ac7d-445c-bc31-0af3294c694d",
-   "postedAt": "2026-11-28",
-   "source": "ashby:SigNoz",
-   "tier": "A",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/clera/jobs/founding-harness-engineer-1864797819",
+   "company": "Clera",
+   "title": "Founding Harness Engineer",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/clera/jobs/founding-harness-engineer-1864797819?utm_source=api",
+   "postedAt": "2026-12-26",
+   "source": "Himalayas",
+   "tier": "board",
    "stack": [
     "llm",
-    "mcp",
-    "typescript"
+    "ai agents"
    ],
-   "otherStack": [
-    "go",
-    "python"
-   ],
-   "years": null,
-   "snippet": "WHY THIS ROLE EXISTS We are looking for an engineer who loves distribution, not a marketer. DISTRIBUTION - Ship and maintain one-click templates and marketplace listings: PaaS platforms (Coolify, Railway, Render), cloud marketplaces (AWS, GCP, Azure, DigitalOcean, Hetzner) and Artifact Hub. - Make SigNoz the default observability backend in other projects' examples: OpenTelemetry demos, framework and LLM-framework docs, docker-compose starters. - 3 to 7 years as a software, DevOps or developer relations engineer at a product company. - You are hands-on with Docker, Kubernetes and Helm, and you",
-   "score": 59
+   "otherStack": [],
+   "years": "4 to 10+ years",
+   "snippet": "You will shape how agents use context, decide when to act, and handle sensitive or approval-required tasks. What We're Looking For Typically 4 to 10+ years of relevant experience, including production experience shipping tool-using LLM agents, not just demos or thin prompt wrappers. Hands-on experience designing and testing system prompts, plus building evaluation and regression harnesses for LLM or agent behavior. Experience with safe tool execution, approval gates, and multi-user data separation. Based in Latin America or Eastern Europe and able to work remotely. Compensation & Benefits Comp",
+   "score": 61
   },
   {
    "key": "ashby:plane:188f905e-3f6f-4569-9a32-d8ec48dfe656",

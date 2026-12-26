@@ -1,10 +1,10 @@
-# Job radar for Bhavin Varma: 2026-12-25T23:34:22.695Z
+# Job radar for Bhavin Varma: 2026-12-26T07:50:07.574Z
 
-New: 1 · Matching now: 146 · Closed since last run: 0 · Sources failing: 0/139 · Loaded but empty: 0
+New: 1 · Matching now: 145 · Closed since last run: 1 · Sources failing: 0/139 · Loaded but empty: 0
 
 | Score | Company | Role | Where | Stack | Years | Posted | Link |
 |---|---|---|---|---|---|---|---|
-| 63 | Avahi | AI Architect | remote-india | langchain | 8+ years | 2026-12-25 | [open](https://himalayas.app/companies/avahi/jobs/ai-architect-104429407?utm_source=api) |
+| 79 | HRM INFO LLC | Lead Software Engineer | remote-india | full-stack, full stack, nodejs, javascript | 7 years | 2026-12-26 | [open](https://himalayas.app/companies/hrm-info-llc/jobs/lead-software-engineer?utm_source=api) |
 
 
 

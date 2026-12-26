@@ -1,35 +1,38 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-25T23:34:22.695Z",
+ "generatedAt": "2026-12-26T07:50:07.574Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 146,
+ "matchingNow": 145,
  "newCount": 1,
- "closedCount": 0,
+ "closedCount": 1,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/avahi/jobs/ai-architect-104429407",
-   "company": "Avahi",
-   "title": "AI Architect",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/hrm-info-llc/jobs/lead-software-engineer",
+   "company": "HRM INFO LLC",
+   "title": "Lead Software Engineer",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/avahi/jobs/ai-architect-104429407?utm_source=api",
-   "postedAt": "2026-12-25",
+   "url": "https://himalayas.app/companies/hrm-info-llc/jobs/lead-software-engineer?utm_source=api",
+   "postedAt": "2026-12-26",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "langchain"
+    "full-stack",
+    "full stack",
+    "nodejs",
+    "javascript"
    ],
    "otherStack": [
-    "scala",
-    "python"
+    "java",
+    "scala"
    ],
-   "years": "8+ years",
-   "snippet": "Key Responsibilities: AI Architecture & Design Architect end-to-end AI/ML solutions leveraging AWS Bedrock foundation models (Anthropic Claude, Amazon Titan, Meta Llama, Mistral, etc.) Design multi-agent orchestration systems using Amazon Bedrock Agents, including agent action groups, knowledge bases, and guardrails Define embedding pipelines, vector indexing strategies, and retrieval patterns for RAG (Retrieval-Augmented Generation) applications Establish semantic and lexical search architectures using Amazon OpenSearch Service (including k-NN vector search and hybrid search) Create architect",
-   "score": 63
+   "years": "7 years",
+   "snippet": "Software-Engineer Full-Stack-Engineer Software-Architect Java-Developer Lead Software Engineer(Full Stack) Skills: Software Engineer, Java/J2EE, JAVA, J2EE, Hibernate, JPA, Spring, Spring MVC, XML/XSD, XML, XSD, JSON, Microservices, Microservice, Micro services, Micro service, Architecture, Distributed Systems, Distributed System, Distributed, REST APIs, RESTAPIs, REST, APIs, API, Spring Boot, SpringBoot, Spring-Boot, IBM MQ, MQ, Messaging, JMS, PL/SQL, CI/CD, GIT, Jenkins, JoCoCo, Maven, Angular, NodeJS, NPM, CSS, HTML, JavaScript, JavaScripts, Java Script, Java Scripts, jQuery, React Angular",
+   "score": 79
   }
  ]
 }
