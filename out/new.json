@@ -1,38 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-26T07:50:07.574Z",
+ "generatedAt": "2026-12-26T16:39:59.714Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 145,
- "newCount": 1,
- "closedCount": 1,
- "jobs": [
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/hrm-info-llc/jobs/lead-software-engineer",
-   "company": "HRM INFO LLC",
-   "title": "Lead Software Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/hrm-info-llc/jobs/lead-software-engineer?utm_source=api",
-   "postedAt": "2026-12-26",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "full stack",
-    "nodejs",
-    "javascript"
-   ],
-   "otherStack": [
-    "java",
-    "scala"
-   ],
-   "years": "7 years",
-   "snippet": "Software-Engineer Full-Stack-Engineer Software-Architect Java-Developer Lead Software Engineer(Full Stack) Skills: Software Engineer, Java/J2EE, JAVA, J2EE, Hibernate, JPA, Spring, Spring MVC, XML/XSD, XML, XSD, JSON, Microservices, Microservice, Micro services, Micro service, Architecture, Distributed Systems, Distributed System, Distributed, REST APIs, RESTAPIs, REST, APIs, API, Spring Boot, SpringBoot, Spring-Boot, IBM MQ, MQ, Messaging, JMS, PL/SQL, CI/CD, GIT, Jenkins, JoCoCo, Maven, Angular, NodeJS, NPM, CSS, HTML, JavaScript, JavaScripts, Java Script, Java Scripts, jQuery, React Angular",
-   "score": 79
-  }
- ]
+ "matchingNow": 144,
+ "newCount": 0,
+ "closedCount": 0,
+ "jobs": []
 }
