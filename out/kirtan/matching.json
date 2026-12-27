@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-27T11:27:36.414Z",
+ "generatedAt": "2026-12-27T18:36:23.968Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 97,
  "newCount": 0,
- "closedCount": 2,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "keka:wingify:140838",

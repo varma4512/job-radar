@@ -1,34 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-27T11:27:36.414Z",
+ "generatedAt": "2026-12-27T18:36:23.968Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 97,
  "newCount": 0,
- "closedCount": 2,
- "jobs": [
-  {
-   "key": "greenhouse:databricks:8878948002",
-   "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-27T01:55:18.227Z",
-   "company": "Databricks",
-   "title": "AI Engineer, AI FDE",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
-   "source": "greenhouse:databricks",
-   "closedOn": "2026-12-27"
-  },
-  {
-   "key": "greenhouse:databricks:8878949002",
-   "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-27T01:55:18.227Z",
-   "company": "Databricks",
-   "title": "Evergreen - AI Engineer, AI FDE",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
-   "source": "greenhouse:databricks",
-   "closedOn": "2026-12-27"
-  }
- ]
+ "closedCount": 0,
+ "jobs": []
 }
