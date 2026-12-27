@@ -1,13 +1,55 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-26T20:29:17.032Z",
+ "generatedAt": "2026-12-27T01:55:18.227Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 99,
- "newCount": 0,
+ "matchingNow": 101,
+ "newCount": 2,
  "closedCount": 0,
- "jobs": []
+ "jobs": [
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/alkira-inc/jobs/software-engineer-backend-engineer-india-1883162452",
+   "company": "Alkira, Inc.",
+   "title": "Software Engineer - Backend Engineer (India)",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/alkira-inc/jobs/software-engineer-backend-engineer-india-1883162452?utm_source=api",
+   "postedAt": "2026-12-26",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "agentic",
+    "llm"
+   ],
+   "otherStack": [
+    "java",
+    "go",
+    "scala"
+   ],
+   "years": "2 years",
+   "snippet": "Backend-Engineer Software-Engineer Software-Developer Cloud-Infrastructure-Engineer Backend-Services-Engineer Product-Backend-Engineer Mid-Level-Backend-Software-Engineer Developer Alkira is reinventing networking for the AI era. We're looking for a Software Engineer - Backend Engineer who wants to own products from blank page to production — and operate what you ship. You'll build net-new capabilities and maintain the distributed systems behind Alkira's CSX (Cloud Services Exchange). Build and maintain large-scale distributed systems for multi-cloud networking — resiliency, scale, and correct",
+   "score": 71
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/mercor/jobs/agent-operations-engineer-fully-remote-upto-500-task-task-based-7547477866",
+   "company": "Mercor",
+   "title": "Agent Operations Engineer - Fully Remote | Upto $500/task Task based",
+   "location": "Albania; Algeria; Angola; Antigua and Barbuda; Argentina; Australia; Austria; Bahrain; Bangladesh; Belgium; Benin; Bolivia; Bosnia and Herzegovina; Botswana; Brazil; Brunei Darussalam; Bulgaria; Canada; Chile; Colombia; Costa Rica; Croatia; Cyprus; Czechia; Côte d'Ivoire; Denmark; Dominican Republic; Ecuador; Egypt; El Salvador; Estonia; Finland; France; Gabon; Gambia; Germany; Ghana; Greece; Guatemala; Guyana; Hungary; Iceland; India; Indonesia; Ireland; Israel; Italy; Jamaica; Japan; Jordan; Kuwait; Lao People's Democratic Republic; Latvia; Lithuania; Luxembourg; Madagascar; Malaysia; Malta; Mauritius; Mexico; Monaco; Mongolia; Morocco; Mozambique; Namibia; Nepal; Netherlands; New Zealand; Nigeria; North Macedonia; Norway; Oman; Panama; Paraguay; Peru; Philippines; Poland; Portugal; Qatar; Romania; Rwanda; Saint Lucia; San Marino; Saudi Arabia; Senegal; Serbia; Singapore; Slovakia; Slovenia; South Africa; South Korea; Spain; Sri Lanka; Sweden; Switzerland; Taiwan; Tanzania; Thailand; Trinidad and Tobago; Tunisia; Turkey; United Arab Emirates; United Kingdom; United States; Uruguay; Uzbekistan; Vietnam",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/mercor/jobs/agent-operations-engineer-fully-remote-upto-500-task-task-based-7547477866?utm_source=api",
+   "postedAt": "2026-12-26",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "llm"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Position: Agent Engineer Type: Contract Compensation: $100–$500/hour Location: Remote Role Responsibilities Build and operate LLM agents in production environments. Qualifications Must-Have Experience in building and operating LLM agents .",
+   "score": 63
+  }
+ ]
 }
