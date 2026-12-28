@@ -1,24 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-28T08:52:15.027Z",
+ "generatedAt": "2026-12-28T21:10:16.470Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 143,
- "newCount": 2,
- "closedCount": 1,
- "jobs": [
-  {
-   "key": "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21",
-   "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-27T23:16:24.459Z",
-   "company": "Mindtickle",
-   "title": "SDE-III",
-   "url": "https://jobs.lever.co/mindtickle/2f32712f-bc84-4485-b2fb-99e167f54e21",
-   "source": "lever:mindtickle",
-   "closedOn": "2026-12-28"
-  }
- ]
+ "matchingNow": 145,
+ "newCount": 5,
+ "closedCount": 0,
+ "jobs": []
 }

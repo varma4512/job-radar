@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-28T08:52:15.027Z",
+ "generatedAt": "2026-12-28T21:10:16.470Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 143,
- "newCount": 2,
- "closedCount": 1,
+ "matchingNow": 145,
+ "newCount": 5,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -342,29 +342,6 @@
    ],
    "years": "5 years",
    "snippet": "Provenir is the unified Decision Intelligence Platform that gives enterprises full control over end- to-end customer decisioning — to manage risk, drive growth, and transform business outcomes. This is a backend-heavy full-stack role: you should be an engineer who is at home in distributed, server-side systems first, with the range to also work competently across the stack when a feature calls for it. This role requires deep, hands-on backend expertise and extends into full ownership of features end to end — from service design through UI integration and deployment. • Build and maintain event-",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer",
-   "company": "Canibuild Au Pty Ltd",
-   "title": "AI-Native Product Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api",
-   "postedAt": "2026-12-28",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "full stack",
-    "typescript",
-    "javascript"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "We are a remote-only company. Requirements What we’re looking for Must-haves (non-negotiable) We’re hiring for all three. You talk to users, read the usage data, and choose the simplest thing that improves the outcome. Production AI experience (strongly preferred). Stack: strong in TypeScript/JavaScript and/or Python, relational databases and API design. Nice to have: geospatial or mapping experience; Three.js or 3D; construction, AEC, proptech or govtech background; experience with document or plan parsing; side projects you’re proud of. Benefits Flexible remote work opportunities with career",
    "score": 79
   },
   {
@@ -852,12 +829,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779214003",
+   "key": "greenhouse:sezzle:7779216003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779214003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779216003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -877,34 +854,33 @@
    "score": 71
   },
   {
-   "key": "remotive:Remotive:2091138",
+   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
    "company": "Lemon.io",
    "title": "Senior React Full-stack Developer",
-   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East) | Anywhere in the World",
+   "location": "Anywhere in the World",
    "where": "remote-global",
-   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-   "postedAt": "2026-12-18",
-   "source": "Remotive",
+   "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "postedAt": "2026-12-22",
+   "source": "We Work Remotely (full-stack)",
    "tier": "board",
    "stack": [
     "full-stack",
-    "fullstack",
+    "node",
     "node.js",
-    "typescript",
-    "node"
+    "typescript"
    ],
    "otherStack": [
-    ".net",
-    "golang",
-    "java",
-    "php",
     "python",
+    "java",
+    "golang",
+    "rust",
+    ".net",
+    "php",
     "ruby",
-    "scala",
-    "rust"
+    "scala"
    ],
    "years": "5+ years",
-   "snippet": ".Net android AWS C++ fullstack golang ios java magento node.js php python react react js ruby/rails scala security shopify UI/UX wordpress blockchain AI/ML automation project management react native rust product management electron solidity Typescript angular Site Reliability infrastructure security next.js infrastructure Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your appli",
+   "snippet": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers from 75+ countries Who we’re looking for Senior React & Python Developers with: 5+ years of software development experience. Relevant commercial experience, meeting one of these combinations: Rea",
    "score": 69
   },
   {
@@ -1215,12 +1191,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725281003",
+   "key": "greenhouse:sezzle:7725282003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725281003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725282003",
    "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1239,12 +1215,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031666003",
+   "key": "greenhouse:sezzle:8031665003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031666003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031665003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1259,6 +1235,26 @@
    ],
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/full-potential-solutions/jobs/sde-iii-conversational-ai-developer",
+   "company": "Full Potential Solutions",
+   "title": "SDE III Conversational AI Developer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/full-potential-solutions/jobs/sde-iii-conversational-ai-developer?utm_source=api",
+   "postedAt": "2026-12-28",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "nodejs"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": "8-12 years",
+   "snippet": "Conversational-AI-Developer Software-Developer AI-Developer NLP-Engineer Backend-Engineer Conversational-AI-Engineer Conversational-AI-Development AI-Development-Engineer Conversational-AI-Engineering Developer About Us Full Potential Solutions (FPS) is a performance-based, analytically driven omnichannel solutions organization with operations in Waltham, MA, Chennai, India, Bogota, Colombia, and Manila, Philippines that puts culture and employees first. Roles and Responsibilities: 8-12 years of relevant software development experience Implement conversational flows in Conversational AI platfo",
    "score": 63
   },
   {
@@ -1576,7 +1572,7 @@
    "location": "Benguluru India; India",
    "where": "india-office",
    "url": "https://jobs.ashbyhq.com/allwyn-corp/1412f5b3-df8e-4f31-8d10-746f940c5449",
-   "postedAt": "2026-11-27",
+   "postedAt": "2026-12-28",
    "source": "ashby:allwyn-corp",
    "via": "iris",
    "tier": "I",
@@ -2297,6 +2293,28 @@
    "score": 31
   },
   {
+   "key": "ashby:sarvam:ea60e03a-dc05-4fe3-818e-f94f98404e19",
+   "company": "Sarvam AI",
+   "title": "Full Stack Engineer, Kivi",
+   "location": "Bengaluru; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/sarvam/ea60e03a-dc05-4fe3-818e-f94f98404e19",
+   "postedAt": "2026-12-28",
+   "source": "ashby:sarvam",
+   "tier": "B",
+   "stack": [
+    "full stack",
+    "full-stack"
+   ],
+   "otherStack": [
+    "rust",
+    "go"
+   ],
+   "years": "4 to 8 years",
+   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. Kivi is Sarvam AI’s consumer brand: a personal voice assistant built for how India speaks. People talk in any of 22 Indian languages and English, mixed however they like, and Kivi types for them, remembers what matters and acts for them across the",
+   "score": 31
+  },
+  {
    "key": "ashby:coderabbit:2ac28238-d1e4-423c-82ae-03dc826bee40",
    "company": "CodeRabbit",
    "title": "Senior Software Engineer - Backend",
@@ -2971,6 +2989,29 @@
    ],
    "years": null,
    "snippet": "We move with urgency and believe great outcomes come from high standards. Partner onsite with customers, engineers, recruiters, and business leaders to uncover developer needs, listen with empathy, and shape practical, goal-driven solutions. Use the right tools, including AI when useful, to deliver faster, more reliable outcomes that strengthen HackerRank’s customer experience. Confident leading conversations onsite with prospects and enterprise customers while gathering requirements, shaping technical approaches, and delivering results that drive measurable impact. Even better if you have Exp",
+   "score": 23
+  },
+  {
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4767143005",
+   "company": "Razorpay",
+   "title": "Lead Software Development Engineer",
+   "location": "Bengaluru; Platforms",
+   "where": "india-office",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005",
+   "postedAt": "2026-12-28",
+   "source": "greenhouse:razorpaysoftwareprivatelimited",
+   "tier": "B",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "scala",
+    "golang",
+    "java",
+    "python"
+   ],
+   "years": "5+ years",
+   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
    "score": 23
   },
   {

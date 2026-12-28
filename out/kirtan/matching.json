@@ -1,13 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-28T08:52:15.027Z",
+ "generatedAt": "2026-12-28T21:10:16.470Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 97,
- "newCount": 1,
+ "newCount": 2,
  "closedCount": 1,
  "jobs": [
   {
@@ -395,30 +395,6 @@
    ],
    "years": null,
    "snippet": "Enterprise deployments are defined by complexity rather than any one industry: existing architectures, diverse data environments, security and governance requirements, multiple stakeholder groups, and organization-wide change. As an Applied AI Engineer you will partner directly with leading organizations to design, build, and deploy AI systems that deliver measurable business outcomes. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees - Design, build, and deploy AI systems that solve important customer problems and produce measurable b",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer",
-   "company": "Canibuild Au Pty Ltd",
-   "title": "AI-Native Product Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api",
-   "postedAt": "2026-12-28",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "full stack",
-    "llm",
-    "typescript",
-    "javascript"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "We are a remote-only company. Requirements What we’re looking for Must-haves (non-negotiable) We’re hiring for all three. You talk to users, read the usage data, and choose the simplest thing that improves the outcome. Production AI experience (strongly preferred). Stack: strong in TypeScript/JavaScript and/or Python, relational databases and API design. Nice to have: geospatial or mapping experience; Three.js or 3D; construction, AEC, proptech or govtech background; experience with document or plan parsing; side projects you’re proud of. Benefits Flexible remote work opportunities with career",
    "score": 79
   },
   {
@@ -954,6 +930,24 @@
    "score": 58
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/micro1/jobs/engineering-phd-8439892366",
+   "company": "micro1",
+   "title": "Engineering PhD",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/micro1/jobs/engineering-phd-8439892366?utm_source=api",
+   "postedAt": "2026-12-28",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "llm"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Engineering-PhD-Expert PhD Engineering-Research PhD-Research PhD-Researcher Research-Engineer R&D-Engineer Role: Engineering PhD Opportunity Snapshot Pay: $80–95/hour Duration: Short-term pilot — approximately 2–3 weeks Location: Fully remote You’ll need: PhD or PhD candidate in electrical, mechanical, chemical, industrial, or aerospace engineering Your tasks: Build technical problems from real engineering workflows and define what makes an answer correct This is project focused on real engineering workflows: the problems you’d actually encounter in your research or practice, not textbook exer",
+   "score": 53
+  },
+  {
    "key": "greenhouse:bitwarden:7886272003",
    "company": "Bitwarden",
    "title": "Senior Software Engineer - Automation (AutoFill Coverage)",
@@ -1325,35 +1319,6 @@
    "score": 44
   },
   {
-   "key": "ashby:allica-bank:7137f558-669d-4a18-9f00-4338ef7f8b6e",
-   "company": "Allica Bank",
-   "title": "Product Engineer",
-   "location": "Delhi; Karnataka; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/allica-bank/7137f558-669d-4a18-9f00-4338ef7f8b6e",
-   "postedAt": "2026-12-14",
-   "source": "ashby:allica-bank",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "agentic",
-    "llms",
-    "langchain",
-    "llm",
-    "openai",
-    "rag",
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "kotlin"
-   ],
-   "years": "3+ years",
-   "snippet": "This role will create significant value for Allica by building agentic AI systems that transform the customer experience. Working closely with growth, product, data, engineering, and relationship teams, this role will scope, design, and deploy real-world AI products (where our portfolio will include cashflow forecasting, spend analysis / benchmarking, digital marketing assistance, sweeping, etc) deployed by web, mobile and Whatsapp. - AI product development: Design, build and evolve Allica’s AI-powered products for SME customers, including WhatsApp agent and complementary capabilities such int",
-   "score": 44
-  },
-  {
    "key": "greenhouse:nice:5020189101",
    "company": "NICE",
    "title": "Specialist Software Engineer, Actimize (.NET Fullstack)",
@@ -1550,6 +1515,29 @@
    ],
    "years": "3+ years",
    "snippet": "- The Python→Go rewrite: building services in Go alongside the existing Python stack, without compromising reliability - 3+ years building production backend systems - Experience building low-latency, multi-tenant backend services - Hands-on experience with streaming systems: SSE or WebSockets, long-lived connections, backpressure - Experience serving or integrating LLMs in production, especially OpenAI-compatible APIs - Experience building metering, billing, or usage-based pricing infrastructure Sarvam is a fast-moving, high talent-density team building full-stack AI for India, working on pro",
+   "score": 39
+  },
+  {
+   "key": "ashby:sarvam:ea60e03a-dc05-4fe3-818e-f94f98404e19",
+   "company": "Sarvam AI",
+   "title": "Full Stack Engineer, Kivi",
+   "location": "Bengaluru; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/sarvam/ea60e03a-dc05-4fe3-818e-f94f98404e19",
+   "postedAt": "2026-12-28",
+   "source": "ashby:sarvam",
+   "tier": "B",
+   "stack": [
+    "full stack",
+    "full-stack",
+    "mcp"
+   ],
+   "otherStack": [
+    "rust",
+    "go"
+   ],
+   "years": "4 to 8 years",
+   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. Kivi is Sarvam AI’s consumer brand: a personal voice assistant built for how India speaks. People talk in any of 22 Indian languages and English, mixed however they like, and Kivi types for them, remembers what matters and acts for them across the",
    "score": 39
   },
   {
