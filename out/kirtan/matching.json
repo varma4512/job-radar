@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-27T23:16:24.459Z",
+ "generatedAt": "2026-12-28T08:52:15.027Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 97,
- "newCount": 0,
- "closedCount": 0,
+ "newCount": 1,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -147,27 +147,6 @@
    "otherStack": [],
    "years": "3+ yrs",
    "snippet": "You should be equally comfortable building a dashboard, fixing an email workflow, creating an account list, and figuring out why a conversion rate dropped. - GTM tooling across HubSpot, Customer.io http://Customer.io, Clay, Lemlist and n8n - Account lists, enrichment and measurement for ABM and outbound campaigns - Experience in building data pipelines to get signals from different sources - You have 3+ yrs of experience either on engineering or GTM side or mix of two - Experience at a PLG, developer tools, infrastructure or open-source company - Hands-on experience with HubSpot, Clay, Custome",
-   "score": 86
-  },
-  {
-   "key": "greenhouse:yipitdata:8327847",
-   "company": "YipitData",
-   "title": "AI Engineer",
-   "location": "India - Remote; International - India",
-   "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/yipitdata/jobs/8327847",
-   "postedAt": "2026-10-28",
-   "source": "greenhouse:yipitdata",
-   "tier": "A",
-   "stack": [
-    "llms",
-    "llm"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": "3 to 4 years",
-   "snippet": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. We operate globally with offices in the US, APAC, and India. as a Best Workplace for three consecutive years—emphasizes transparency, ownership, and continuous mastery. Why Top Talent Chooses YipitData: Ownership That Matters : You’ll lead high-impact projects with real business outcomes Rapid Growth : We compress years of learning into months Merit Over Titles : Trust and responsibility are earned through execution, ",
    "score": 86
   },
   {
@@ -416,6 +395,30 @@
    ],
    "years": null,
    "snippet": "Enterprise deployments are defined by complexity rather than any one industry: existing architectures, diverse data environments, security and governance requirements, multiple stakeholder groups, and organization-wide change. As an Applied AI Engineer you will partner directly with leading organizations to design, build, and deploy AI systems that deliver measurable business outcomes. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees - Design, build, and deploy AI systems that solve important customer problems and produce measurable b",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer",
+   "company": "Canibuild Au Pty Ltd",
+   "title": "AI-Native Product Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api",
+   "postedAt": "2026-12-28",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "full stack",
+    "llm",
+    "typescript",
+    "javascript"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "We are a remote-only company. Requirements What we’re looking for Must-haves (non-negotiable) We’re hiring for all three. You talk to users, read the usage data, and choose the simplest thing that improves the outcome. Production AI experience (strongly preferred). Stack: strong in TypeScript/JavaScript and/or Python, relational databases and API design. Nice to have: geospatial or mapping experience; Three.js or 3D; construction, AEC, proptech or govtech background; experience with document or plan parsing; side projects you’re proud of. Benefits Flexible remote work opportunities with career",
    "score": 79
   },
   {

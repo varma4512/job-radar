@@ -1,13 +1,58 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-27T23:16:24.459Z",
+ "generatedAt": "2026-12-28T08:52:15.027Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 142,
- "newCount": 0,
- "closedCount": 0,
- "jobs": []
+ "matchingNow": 143,
+ "newCount": 2,
+ "closedCount": 1,
+ "jobs": [
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer",
+   "company": "Canibuild Au Pty Ltd",
+   "title": "AI-Native Product Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api",
+   "postedAt": "2026-12-28",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "full stack",
+    "typescript",
+    "javascript"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "We are a remote-only company. Requirements What we’re looking for Must-haves (non-negotiable) We’re hiring for all three. You talk to users, read the usage data, and choose the simplest thing that improves the outcome. Production AI experience (strongly preferred). Stack: strong in TypeScript/JavaScript and/or Python, relational databases and API design. Nice to have: geospatial or mapping experience; Three.js or 3D; construction, AEC, proptech or govtech background; experience with document or plan parsing; side projects you’re proud of. Benefits Flexible remote work opportunities with career",
+   "score": 79
+  },
+  {
+   "key": "lever:gohighlevel:423a5f0e-04ae-413f-b9bd-ccd78636723a",
+   "company": "HighLevel",
+   "title": "Lead Backend Engineer - Platform Data",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/gohighlevel/423a5f0e-04ae-413f-b9bd-ccd78636723a",
+   "postedAt": "2026-12-28",
+   "source": "lever:gohighlevel",
+   "tier": "W",
+   "stack": [
+    "node.js"
+   ],
+   "otherStack": [
+    "scala",
+    "golang"
+   ],
+   "years": "7+ Years",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. Requirements:: 7+ Years of overall experience. Software engineering experience, with demonstrated success in distributed systems or large-scale backend services Extensive experience configuring, tuning, and operating large-scale managed databases handling TB–PB data volumes and ",
+   "score": 68
+  }
+ ]
 }

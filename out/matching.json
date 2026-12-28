@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-27T23:16:24.459Z",
+ "generatedAt": "2026-12-28T08:52:15.027Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 142,
- "newCount": 0,
- "closedCount": 0,
+ "matchingNow": 143,
+ "newCount": 2,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -342,6 +342,29 @@
    ],
    "years": "5 years",
    "snippet": "Provenir is the unified Decision Intelligence Platform that gives enterprises full control over end- to-end customer decisioning — to manage risk, drive growth, and transform business outcomes. This is a backend-heavy full-stack role: you should be an engineer who is at home in distributed, server-side systems first, with the range to also work competently across the stack when a feature calls for it. This role requires deep, hands-on backend expertise and extends into full ownership of features end to end — from service design through UI integration and deployment. • Build and maintain event-",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer",
+   "company": "Canibuild Au Pty Ltd",
+   "title": "AI-Native Product Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api",
+   "postedAt": "2026-12-28",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "full stack",
+    "typescript",
+    "javascript"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "We are a remote-only company. Requirements What we’re looking for Must-haves (non-negotiable) We’re hiring for all three. You talk to users, read the usage data, and choose the simplest thing that improves the outcome. Production AI experience (strongly preferred). Stack: strong in TypeScript/JavaScript and/or Python, relational databases and API design. Nice to have: geospatial or mapping experience; Three.js or 3D; construction, AEC, proptech or govtech background; experience with document or plan parsing; side projects you’re proud of. Benefits Flexible remote work opportunities with career",
    "score": 79
   },
   {
@@ -883,6 +906,27 @@
    "years": "5+ years",
    "snippet": ".Net android AWS C++ fullstack golang ios java magento node.js php python react react js ruby/rails scala security shopify UI/UX wordpress blockchain AI/ML automation project management react native rust product management electron solidity Typescript angular Site Reliability infrastructure security next.js infrastructure Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your appli",
    "score": 69
+  },
+  {
+   "key": "lever:gohighlevel:423a5f0e-04ae-413f-b9bd-ccd78636723a",
+   "company": "HighLevel",
+   "title": "Lead Backend Engineer - Platform Data",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://jobs.lever.co/gohighlevel/423a5f0e-04ae-413f-b9bd-ccd78636723a",
+   "postedAt": "2026-12-28",
+   "source": "lever:gohighlevel",
+   "tier": "W",
+   "stack": [
+    "node.js"
+   ],
+   "otherStack": [
+    "scala",
+    "golang"
+   ],
+   "years": "7+ Years",
+   "snippet": "With 250 terabytes of distributed data, 250+ microservices and over 1 million domain names supported, our architecture is built for performance, resilience and long-term scalability. Our People We’re a global, remote-first team of 2,000+ across 10+ countries. We move fast, we own outcomes and we build things that ship. Requirements:: 7+ Years of overall experience. Software engineering experience, with demonstrated success in distributed systems or large-scale backend services Extensive experience configuring, tuning, and operating large-scale managed databases handling TB–PB data volumes and ",
+   "score": 68
   },
   {
    "key": "lever:gohighlevel:ab0b9373-1219-4194-ae9a-6bdf50891749",
@@ -3156,22 +3200,6 @@
    "years": "8+ years",
    "snippet": "As a Senior Backend Software Engineer at Nightfall, you’ll enable us to deliver our platform reliably, securely, and at a massive scale. - Architecting distributed systems for reliability and scale across microservices, datastores, ML inference services and real-time data ingestion pipelines Requirements - 8+ years of experience with proven technical leadership and prowess in scalable, distributed architectures, raising the engineering bar of the team on productivity and quality - Experience running scalable (thousands of RPS) and reliable (four 9’s) systems. - Proven experience with building ",
    "score": 23
-  },
-  {
-   "key": "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21",
-   "company": "Mindtickle",
-   "title": "SDE-III",
-   "location": "Pune, Maharashtra; Bengaluru, Karnataka",
-   "where": "india-office",
-   "url": "https://jobs.lever.co/mindtickle/2f32712f-bc84-4485-b2fb-99e167f54e21",
-   "postedAt": "2026-11-24",
-   "source": "lever:mindtickle",
-   "tier": "B",
-   "stack": [],
-   "otherStack": [],
-   "years": null,
-   "snippet": "",
-   "score": 15
   }
  ]
 }
