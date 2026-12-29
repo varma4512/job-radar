@@ -1,95 +1,68 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-29T13:06:20.275Z",
+ "generatedAt": "2026-12-29T20:57:58.240Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 145,
- "newCount": 4,
- "closedCount": 4,
+ "matchingNow": 143,
+ "newCount": 3,
+ "closedCount": 1,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/rezifi/jobs/node-js-developer",
-   "company": "Rezifi",
-   "title": "Backend Node.js Developer",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/meazure-learning/jobs/principal-software-engineer",
+   "company": "Meazure Learning",
+   "title": "Principal Software Engineer",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api",
+   "url": "https://himalayas.app/companies/meazure-learning/jobs/principal-software-engineer?utm_source=api",
    "postedAt": "2026-12-29",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "node.js",
-    "nodejs",
-    "node",
-    "full-stack",
-    "express.js",
-    "typescript"
+    "javascript"
    ],
    "otherStack": [
-    "c#",
-    ".net"
+    "ruby on rails",
+    "golang"
    ],
-   "years": null,
-   "snippet": "NodeJS-Developer Node-Developer Node.Js-Engineer Node.Js-Development Node.Js-Full-Stack-Developer Express.Js-Developer Backend-Engineer API-Developer Full-Stack-Developer A remote Node.js backend job: own Rezifi's API, the crawler that collects jobs from company careers sites, the ranking and the resume pipeline. This job is fully remote. You can work from anywhere in India. What you bring: Node and TypeScript in production, and Postgres you know how to tune. A plus: Redis Crawling at scale Search and ranking C# and .NET, used in our document service Stack: Node, TypeScript, Hono, Postgres, Re",
-   "score": 79
+   "years": "10+ years",
+   "snippet": "Principal-Software-Engineer Software-Engineer Software-Architect Backend-Engineer SaaS-Engineer At Meazure Learning , we aim to empower open-minded, inquisitive, and driven people, and we love how each new addition to the team adds to our culture. Identify areas of technical debt, outline what needs to be done and communicate ROI urgency of addressing Assist in recruiting initiatives Maintaining high-quality technical documentation for code, systems, and processes Additional Position Information: Remote India Opportunity Core Hours: 2 PM – 11 PM (IST) Core Days Worked: Monday – Friday The Desi",
+   "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031664003",
-   "company": "Sezzle",
-   "title": "Senior Software Engineer, Security Platform",
-   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/together-ai/jobs/senior-software-engineer-infra-agent-systems-remote-india",
+   "company": "Together AI",
+   "title": "Senior Software Engineer — Infra Agent Systems Remote India",
+   "location": "India",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031664003",
-   "postedAt": "2026-10-14",
-   "source": "greenhouse:sezzle",
-   "via": "iris",
-   "tier": "I",
+   "url": "https://himalayas.app/companies/together-ai/jobs/senior-software-engineer-infra-agent-systems-remote-india?utm_source=api",
+   "postedAt": "2026-12-29",
+   "source": "Himalayas",
+   "tier": "board",
    "stack": [
     "typescript"
    ],
    "otherStack": [
     "go",
     "python",
-    "golang"
+    "rust"
    ],
-   "years": "6+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
+   "years": "5+ years",
+   "snippet": "Software-Engineer Backend-Engineer Distributed-Systems-Engineer Infrastructure-Engineer AI-ML-Engineer About the Role Together AI runs one of the largest GPU fleets in the world. You’ll work across two areas: Infrastructure Agent Systems — Build production AI agents that help operate our GPU fleet by diagnosing failures, investigating incidents, gathering evidence from live systems, and assisting with remediation. This is an opportunity to work at the intersection of AI agents, distributed systems, infrastructure, and automation , solving challenging engineering problems with real production i",
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/acclaro/jobs/ai-infrastructure-engineer",
-   "company": "Acclaro",
-   "title": "AI Infrastructure Engineer",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/datahash/jobs/staff-software-engineer-hands-on-architect",
+   "company": "Datahash",
+   "title": "Staff Software Engineer (Hands-on Architect)",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/acclaro/jobs/ai-infrastructure-engineer?utm_source=api",
+   "url": "https://himalayas.app/companies/datahash/jobs/staff-software-engineer-hands-on-architect?utm_source=api",
    "postedAt": "2026-12-29",
    "source": "Himalayas",
    "tier": "board",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "python",
-    "go"
-   ],
-   "years": "7+ years",
-   "snippet": "AI-Infrastructure-Engineer AI-Platform-Engineer MLOps-Engineer Site-Reliability-Engineer Infrastructure-Engineer About the role AI now sits at the heart of how we deliver multilingual content, from AI-assisted translation and quality checks to the content intelligence we offer our customers. You'll report to our VP Engineering, AI & ML, and work closely with our Data & AI/ML, Platform, DevOps, Security and Compliance, and Linguistic Services teams. Build and run model-serving platforms and internal AI APIs that give our teams one secure, consistent way to use commercial and open-weight large l",
-   "score": 63
-  },
-  {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4767141005",
-   "company": "Razorpay",
-   "title": "Senior Software Development Engineer",
-   "location": "Bengaluru; I18N",
-   "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005",
-   "postedAt": "2026-12-29",
-   "source": "greenhouse:razorpaysoftwareprivatelimited",
-   "tier": "B",
    "stack": [
     "full-stack"
    ],
@@ -97,8 +70,8 @@
     "scala"
    ],
    "years": null,
-   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
-   "score": 23
+   "snippet": "Software-Engineer Software-Architect Full-Stack-Engineer Backend-Engineer About Datahash Datahash is a privacy-centric first-party data platform. We are bootstrapped, profitable, and run across Dubai, Bangalore, Mumbai and London with clients in EMEA, India, Africa, APAC and the US. The role We are looking for an experienced, hands-on engineer who can take a product from an initial idea to a reliable production system, owning technical discovery, architecture, implementation, deployment, and continuous improvement. You should be comfortable turning ambiguous requirements into working software,",
+   "score": 63
   }
  ]
 }

@@ -1,61 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-29T13:06:20.275Z",
+ "generatedAt": "2026-12-29T20:57:58.240Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 96,
- "newCount": 2,
- "closedCount": 3,
- "jobs": [
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/rezifi/jobs/node-js-developer",
-   "company": "Rezifi",
-   "title": "Backend Node.js Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api",
-   "postedAt": "2026-12-29",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "node.js",
-    "nodejs",
-    "node",
-    "full-stack",
-    "express.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "c#",
-    ".net"
-   ],
-   "years": null,
-   "snippet": "NodeJS-Developer Node-Developer Node.Js-Engineer Node.Js-Development Node.Js-Full-Stack-Developer Express.Js-Developer Backend-Engineer API-Developer Full-Stack-Developer A remote Node.js backend job: own Rezifi's API, the crawler that collects jobs from company careers sites, the ranking and the resume pipeline. This job is fully remote. You can work from anywhere in India. What you bring: Node and TypeScript in production, and Postgres you know how to tune. A plus: Redis Crawling at scale Search and ranking C# and .NET, used in our document service Stack: Node, TypeScript, Hono, Postgres, Re",
-   "score": 79
-  },
-  {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4767141005",
-   "company": "Razorpay",
-   "title": "Senior Software Development Engineer",
-   "location": "Bengaluru; I18N",
-   "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005",
-   "postedAt": "2026-12-29",
-   "source": "greenhouse:razorpaysoftwareprivatelimited",
-   "tier": "B",
-   "stack": [
-    "full-stack",
-    "agentic"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": null,
-   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
-   "score": 31
-  }
- ]
+ "matchingNow": 94,
+ "newCount": 0,
+ "closedCount": 0,
+ "jobs": []
 }

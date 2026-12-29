@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-29T13:06:20.275Z",
+ "generatedAt": "2026-12-29T20:57:58.240Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 96,
- "newCount": 2,
- "closedCount": 3,
+ "matchingNow": 94,
+ "newCount": 0,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -395,56 +395,6 @@
    ],
    "years": null,
    "snippet": "Enterprise deployments are defined by complexity rather than any one industry: existing architectures, diverse data environments, security and governance requirements, multiple stakeholder groups, and organization-wide change. As an Applied AI Engineer you will partner directly with leading organizations to design, build, and deploy AI systems that deliver measurable business outcomes. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees - Design, build, and deploy AI systems that solve important customer problems and produce measurable b",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/rezifi/jobs/node-js-developer",
-   "company": "Rezifi",
-   "title": "Backend Node.js Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api",
-   "postedAt": "2026-12-29",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "node.js",
-    "nodejs",
-    "node",
-    "full-stack",
-    "express.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "c#",
-    ".net"
-   ],
-   "years": null,
-   "snippet": "NodeJS-Developer Node-Developer Node.Js-Engineer Node.Js-Development Node.Js-Full-Stack-Developer Express.Js-Developer Backend-Engineer API-Developer Full-Stack-Developer A remote Node.js backend job: own Rezifi's API, the crawler that collects jobs from company careers sites, the ranking and the resume pipeline. This job is fully remote. You can work from anywhere in India. What you bring: Node and TypeScript in production, and Postgres you know how to tune. A plus: Redis Crawling at scale Search and ranking C# and .NET, used in our document service Stack: Node, TypeScript, Hono, Postgres, Re",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer",
-   "company": "Canibuild Au Pty Ltd",
-   "title": "AI-Native Product Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api",
-   "postedAt": "2026-12-28",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "full stack",
-    "llm",
-    "typescript",
-    "javascript"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "We are a remote-only company. Requirements What we’re looking for Must-haves (non-negotiable) We’re hiring for all three. You talk to users, read the usage data, and choose the simplest thing that improves the outcome. Production AI experience (strongly preferred). Stack: strong in TypeScript/JavaScript and/or Python, relational databases and API design. Nice to have: geospatial or mapping experience; Three.js or 3D; construction, AEC, proptech or govtech background; experience with document or plan parsing; side projects you’re proud of. Benefits Flexible remote work opportunities with career",
    "score": 79
   },
   {

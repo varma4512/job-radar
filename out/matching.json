@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-29T13:06:20.275Z",
+ "generatedAt": "2026-12-29T20:57:58.240Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 145,
- "newCount": 4,
- "closedCount": 4,
+ "matchingNow": 143,
+ "newCount": 3,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -342,55 +342,6 @@
    ],
    "years": "5 years",
    "snippet": "Provenir is the unified Decision Intelligence Platform that gives enterprises full control over end- to-end customer decisioning — to manage risk, drive growth, and transform business outcomes. This is a backend-heavy full-stack role: you should be an engineer who is at home in distributed, server-side systems first, with the range to also work competently across the stack when a feature calls for it. This role requires deep, hands-on backend expertise and extends into full ownership of features end to end — from service design through UI integration and deployment. • Build and maintain event-",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/rezifi/jobs/node-js-developer",
-   "company": "Rezifi",
-   "title": "Backend Node.js Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api",
-   "postedAt": "2026-12-29",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "node.js",
-    "nodejs",
-    "node",
-    "full-stack",
-    "express.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "c#",
-    ".net"
-   ],
-   "years": null,
-   "snippet": "NodeJS-Developer Node-Developer Node.Js-Engineer Node.Js-Development Node.Js-Full-Stack-Developer Express.Js-Developer Backend-Engineer API-Developer Full-Stack-Developer A remote Node.js backend job: own Rezifi's API, the crawler that collects jobs from company careers sites, the ranking and the resume pipeline. This job is fully remote. You can work from anywhere in India. What you bring: Node and TypeScript in production, and Postgres you know how to tune. A plus: Redis Crawling at scale Search and ranking C# and .NET, used in our document service Stack: Node, TypeScript, Hono, Postgres, Re",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer",
-   "company": "Canibuild Au Pty Ltd",
-   "title": "AI-Native Product Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api",
-   "postedAt": "2026-12-28",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "full stack",
-    "typescript",
-    "javascript"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "We are a remote-only company. Requirements What we’re looking for Must-haves (non-negotiable) We’re hiring for all three. You talk to users, read the usage data, and choose the simplest thing that improves the outcome. Production AI experience (strongly preferred). Stack: strong in TypeScript/JavaScript and/or Python, relational databases and API design. Nice to have: geospatial or mapping experience; Three.js or 3D; construction, AEC, proptech or govtech background; experience with document or plan parsing; side projects you’re proud of. Benefits Flexible remote work opportunities with career",
    "score": 79
   },
   {
@@ -807,31 +758,6 @@
    "score": 71
   },
   {
-   "key": "lever:jumpcloud:b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2",
-   "company": "JumpCloud",
-   "title": "Staff Software Engineer, Identity & AI Platform- India",
-   "location": "Bangalore, India - Remote",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/jumpcloud/b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2",
-   "postedAt": "2026-12-02",
-   "source": "lever:jumpcloud",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "typescript",
-    "full-stack"
-   ],
-   "otherStack": [
-    "go",
-    "scala",
-    "java",
-    "python"
-   ],
-   "years": "10+ years",
-   "snippet": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. About the role: You will set technical direction for the backend services behind JumpCloud's unified IT management platform, which secures identity and access for millions of users and the AI agents that increasingly act on their behalf. You'll guide the team through its toughest technical problems and help solve them hands-on: event-driven services on Kafka, data models that span Postgres, NoSQL and Redis, and Go services on Kubernetes that must stay fast and scalable. Lead the team's use of AI-assisted deve",
-   "score": 71
-  },
-  {
    "key": "ashby:freehand:99739dc4-cbbf-4584-a100-1747e5fc3418",
    "company": "freehand",
    "title": "Backend Engineer (India)",
@@ -878,12 +804,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779216003",
+   "key": "greenhouse:sezzle:7779220003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779216003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779220003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -898,8 +824,8 @@
     "go",
     "python"
    ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "years": "8+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
    "score": 71
   },
   {
@@ -1243,7 +1169,7 @@
    "key": "greenhouse:sezzle:7725284003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725284003",
    "postedAt": "2026-05-05",
@@ -1264,12 +1190,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031664003",
+   "key": "greenhouse:sezzle:8031670003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031664003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1287,12 +1213,33 @@
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/acclaro/jobs/ai-infrastructure-engineer",
-   "company": "Acclaro",
-   "title": "AI Infrastructure Engineer",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/meazure-learning/jobs/principal-software-engineer",
+   "company": "Meazure Learning",
+   "title": "Principal Software Engineer",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/acclaro/jobs/ai-infrastructure-engineer?utm_source=api",
+   "url": "https://himalayas.app/companies/meazure-learning/jobs/principal-software-engineer?utm_source=api",
+   "postedAt": "2026-12-29",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "javascript"
+   ],
+   "otherStack": [
+    "ruby on rails",
+    "golang"
+   ],
+   "years": "10+ years",
+   "snippet": "Principal-Software-Engineer Software-Engineer Software-Architect Backend-Engineer SaaS-Engineer At Meazure Learning , we aim to empower open-minded, inquisitive, and driven people, and we love how each new addition to the team adds to our culture. Identify areas of technical debt, outline what needs to be done and communicate ROI urgency of addressing Assist in recruiting initiatives Maintaining high-quality technical documentation for code, systems, and processes Additional Position Information: Remote India Opportunity Core Hours: 2 PM – 11 PM (IST) Core Days Worked: Monday – Friday The Desi",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/together-ai/jobs/senior-software-engineer-infra-agent-systems-remote-india",
+   "company": "Together AI",
+   "title": "Senior Software Engineer — Infra Agent Systems Remote India",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/together-ai/jobs/senior-software-engineer-infra-agent-systems-remote-india?utm_source=api",
    "postedAt": "2026-12-29",
    "source": "Himalayas",
    "tier": "board",
@@ -1300,29 +1247,32 @@
     "typescript"
    ],
    "otherStack": [
+    "go",
     "python",
-    "go"
+    "rust"
    ],
-   "years": "7+ years",
-   "snippet": "AI-Infrastructure-Engineer AI-Platform-Engineer MLOps-Engineer Site-Reliability-Engineer Infrastructure-Engineer About the role AI now sits at the heart of how we deliver multilingual content, from AI-assisted translation and quality checks to the content intelligence we offer our customers. You'll report to our VP Engineering, AI & ML, and work closely with our Data & AI/ML, Platform, DevOps, Security and Compliance, and Linguistic Services teams. Build and run model-serving platforms and internal AI APIs that give our teams one secure, consistent way to use commercial and open-weight large l",
+   "years": "5+ years",
+   "snippet": "Software-Engineer Backend-Engineer Distributed-Systems-Engineer Infrastructure-Engineer AI-ML-Engineer About the Role Together AI runs one of the largest GPU fleets in the world. You’ll work across two areas: Infrastructure Agent Systems — Build production AI agents that help operate our GPU fleet by diagnosing failures, investigating incidents, gathering evidence from live systems, and assisting with remediation. This is an opportunity to work at the intersection of AI agents, distributed systems, infrastructure, and automation , solving challenging engineering problems with real production i",
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/dell/jobs/principal-engineer-service-delivery-1917574597",
-   "company": "dell",
-   "title": "Principal Engineer, Service Delivery",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/datahash/jobs/staff-software-engineer-hands-on-architect",
+   "company": "Datahash",
+   "title": "Staff Software Engineer (Hands-on Architect)",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/dell/jobs/principal-engineer-service-delivery-1917574597?utm_source=api",
+   "url": "https://himalayas.app/companies/datahash/jobs/staff-software-engineer-hands-on-architect?utm_source=api",
    "postedAt": "2026-12-29",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "node"
+    "full-stack"
    ],
-   "otherStack": [],
-   "years": "7+ years",
-   "snippet": "Here’s what we are looking for with this role: Essential Requirements 7+ years with HPC or GenAI clusters, GPU based systems, AI infrastructure, or related fields Deep hands‑on experience with GPU deployment, configuration, and multi-node testing Proficiency with benchmarking tools: HPL, STREAM, NCCL, RCCL, MxP Red Hat certification (RHCSA/RHCE) or 7+ years of relevant RH distros experience Experience with GenAI/HPC networking (InfiniBand and/or RoCE) Desirable Requirements •Bachelor’s degree •Strong proven ability to lead sub-teams Originally posted on Himalayas",
+   "otherStack": [
+    "scala"
+   ],
+   "years": null,
+   "snippet": "Software-Engineer Software-Architect Full-Stack-Engineer Backend-Engineer About Datahash Datahash is a privacy-centric first-party data platform. We are bootstrapped, profitable, and run across Dubai, Bangalore, Mumbai and London with clients in EMEA, India, Africa, APAC and the US. The role We are looking for an experienced, hands-on engineer who can take a product from an initial idea to a reliable production system, owning technical discovery, architecture, implementation, deployment, and continuous improvement. You should be comfortable turning ambiguous requirements into working software,",
    "score": 63
   },
   {
