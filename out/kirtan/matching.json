@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-29T04:25:18.055Z",
+ "generatedAt": "2026-12-29T13:06:20.275Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 98,
+ "matchingNow": 96,
  "newCount": 2,
- "closedCount": 0,
+ "closedCount": 3,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -398,6 +398,56 @@
    "score": 79
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/rezifi/jobs/node-js-developer",
+   "company": "Rezifi",
+   "title": "Backend Node.js Developer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api",
+   "postedAt": "2026-12-29",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "node.js",
+    "nodejs",
+    "node",
+    "full-stack",
+    "express.js",
+    "typescript"
+   ],
+   "otherStack": [
+    "c#",
+    ".net"
+   ],
+   "years": null,
+   "snippet": "NodeJS-Developer Node-Developer Node.Js-Engineer Node.Js-Development Node.Js-Full-Stack-Developer Express.Js-Developer Backend-Engineer API-Developer Full-Stack-Developer A remote Node.js backend job: own Rezifi's API, the crawler that collects jobs from company careers sites, the ranking and the resume pipeline. This job is fully remote. You can work from anywhere in India. What you bring: Node and TypeScript in production, and Postgres you know how to tune. A plus: Redis Crawling at scale Search and ranking C# and .NET, used in our document service Stack: Node, TypeScript, Hono, Postgres, Re",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer",
+   "company": "Canibuild Au Pty Ltd",
+   "title": "AI-Native Product Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api",
+   "postedAt": "2026-12-28",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "full stack",
+    "llm",
+    "typescript",
+    "javascript"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "We are a remote-only company. Requirements What we’re looking for Must-haves (non-negotiable) We’re hiring for all three. You talk to users, read the usage data, and choose the simplest thing that improves the outcome. Production AI experience (strongly preferred). Stack: strong in TypeScript/JavaScript and/or Python, relational databases and API design. Nice to have: geospatial or mapping experience; Three.js or 3D; construction, AEC, proptech or govtech background; experience with document or plan parsing; side projects you’re proud of. Benefits Flexible remote work opportunities with career",
+   "score": 79
+  },
+  {
    "key": "recruitee:tether:2609045",
    "company": "Tether (Holepunch)",
    "title": "AI Research Engineer (Model Compression & Quantization)",
@@ -652,27 +702,6 @@
    "score": 71
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/delta-exchange/jobs/ai-evaluation-engineer",
-   "company": "Delta Exchange",
-   "title": "AI Evaluation Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/delta-exchange/jobs/ai-evaluation-engineer?utm_source=api",
-   "postedAt": "2026-12-29",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "llm",
-    "mcp"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": null,
-   "snippet": "We have been serving traders around the world since 2018 and operate as a regulated exchange in India. A trader asks an AI assistant for a script that closes half their position. Why Join Delta: Help shape how digital assets and Web3 are regulated and adopted in India.",
-   "score": 71
-  },
-  {
    "key": "ashby:sophos:f34c05ba-361c-4096-9982-1541ac8b4ed1",
    "company": "Sophos",
    "title": "Senior Identity Engineer",
@@ -821,25 +850,6 @@
    "years": null,
    "snippet": "Team and Responsibilities Apache Pinot is a distributed analytics database built for real-time applications at massive scale . These aren't just benchmarks—they are production systems powering real customer experiences. At StarTree, you’ll work on the distributed systems behind this scale—solving hard problems in performance, reliability, concurrency, and data infrastructure. You Will Own and drive impactful distributed systems problems end-to-end, from inception through production launch. Mentor and grow engineers while learning from experienced, battle-tested engineers around you. Skills & E",
    "score": 63
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer",
-   "company": "Yestonite LTD",
-   "title": "Backend Developer",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api",
-   "postedAt": "2026-12-28",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Backend-Web-Developer Backend-API-Developer Backend-Engineer Backend-Development Backend-Platform-Developer Backend-Systems-Developer API-Developer Software-Developer You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety. It is written in TypeScript on Node.js, with Directus and PostgreSQL, and serves the website and the mobile app. The company is YESTONITE LTD, registered in London. What you do Design and build APIs for the website and the mobile app Write database changes and queries that stay fast as the number of members grows Work on p",
-   "score": 61
   },
   {
    "key": "ashby:plane:188f905e-3f6f-4569-9a32-d8ec48dfe656",
@@ -1341,33 +1351,6 @@
    "score": 44
   },
   {
-   "key": "greenhouse:nice:5020189101",
-   "company": "NICE",
-   "title": "Specialist Software Engineer, Actimize (.NET Fullstack)",
-   "location": "India - Pune; India - Pune",
-   "where": "india-office",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5020189101?gh_jid=5020189101",
-   "postedAt": "2026-10-29",
-   "source": "greenhouse:nice",
-   "tier": "B",
-   "stack": [
-    "fullstack",
-    "javascript",
-    "react.js",
-    "agentic",
-    "llm",
-    "mcp"
-   ],
-   "otherStack": [
-    ".net",
-    "c#",
-    "scala"
-   ],
-   "years": null,
-   "snippet": "As a Specialist Software Engineer, Actimize, you will design, develop, and maintain complex applications, custom APIs, and system integrations using .NET Core 8.0+ / .NET / C# for the KYC line of business. Collaborate with internal and external stakeholders to translate business requirements into technical specifications, working independently across teams. 8–12 years of .NET Core 8.0+ / .NET / C# development (Visual Studio), with proven expertise in custom API development and system integration. Strong fundamentals in HTML, CSS, JavaScript, JSON, XML, and XSD; React.js or Angular. Experience ",
-   "score": 39
-  },
-  {
    "key": "ashby:surveymonkey:ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
    "company": "SurveyMonkey (Ashby)",
    "title": "Software Engineer II - Full Stack",
@@ -1392,33 +1375,6 @@
    ],
    "years": "4+ years",
    "snippet": "We combine powerful capabilities with intuitive design, effectively serving every use case, from customer experience to employee engagement, market research to payment and registration forms. Trusted by millions—from startups to Fortune 500 companies—SurveyMonkey helps teams gather insights and information that inspire better decisions, create experiences people love, and drive business growth. You’ll have opportunities to expand your technical expertise, take ownership of meaningful features, and contribute to engineering excellence as we continue evolving our products and customer experience",
-   "score": 39
-  },
-  {
-   "key": "greenhouse:hackerrank:7693789",
-   "company": "HackerRank",
-   "title": "Senior Backend Engineer",
-   "location": "Hybrid in Bangalore, India; Hybrid in Bengaluru, India ",
-   "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/7693789",
-   "postedAt": "2026-03-20",
-   "source": "greenhouse:hackerrank",
-   "tier": "B",
-   "stack": [
-    "node.js",
-    "llms",
-    "agentic",
-    "rag"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "ruby",
-    "go",
-    "java"
-   ],
-   "years": "3-6 years",
-   "snippet": "We move with urgency and believe great outcomes come from high standards. We're looking for a Senior Backend Software Development Engineer who can drive the technical direction of critical backend systems and lead the delivery of high-impact, platform-level initiatives. You will own the architecture and evolution of core backend services, mentor engineers across teams, and be a key technical decision-maker ensuring our platform remains fast, reliable, and scalable as we grow our global user base. What you will do Architect, design, and lead the implementation of complex backend systems and ser",
    "score": 39
   },
   {
@@ -1492,26 +1448,6 @@
    ],
    "years": null,
    "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. You will operate with autonomy and carry real accountability: for the system, for the relationship, and for outcomes. • Drive client-side adoption through documentation, training, and operational handover where required • 3–6 years in software or ",
-   "score": 39
-  },
-  {
-   "key": "ashby:sarvam:7d2faba2-21a1-4a8a-aff5-f708a6959195",
-   "company": "Sarvam AI",
-   "title": "Performance Engineer, Inference",
-   "location": "Bengaluru; Chennai; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/7d2faba2-21a1-4a8a-aff5-f708a6959195",
-   "postedAt": "2026-08-10",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [
-    "llms",
-    "node",
-    "llm"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Sarvam serves multiple model families - small and large LLMs, Mixture-of-Experts, Indic ASR & TTS, streaming models and multimodal models - across a multi-node, multi-tenant fleet of Hoppers and Blackwells. You will own Sarvam's production serving path for large distributed models end to end. You should be source-level fluent in at least one of SGLang, vLLM, NVIDIA Dynamo, or TensorRT-LLM - able to read and modify it where stock behavior does not fit our workloads - and you should operate and extend a distributed-serving stack at depth: disaggregated prefill-decode across nodes, distributed KV",
    "score": 39
   },
   {
@@ -1780,6 +1716,27 @@
    ],
    "years": "3-7 years",
    "snippet": "We move with urgency and believe great outcomes come from high standards. LoRA, QLoRA etc.), and Knowledge Distillation. 3-7 years of experience in Deep Learning, Machine Learning, or Applied AI Research. Strong foundations in Linear Algebra, Probability, Statistics, Optimization, and Deep Learning algorithms. Proficient in frameworks like PyTorch/JAX, with hands-on model development experience. Familiarity with distributed computing, GPU acceleration, and scalable ML infrastructure. Strong understanding of experimental design, model evaluation, benchmarking, and statistical validation. Experi",
+   "score": 31
+  },
+  {
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4767141005",
+   "company": "Razorpay",
+   "title": "Senior Software Development Engineer",
+   "location": "Bengaluru; I18N",
+   "where": "india-office",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005",
+   "postedAt": "2026-12-29",
+   "source": "greenhouse:razorpaysoftwareprivatelimited",
+   "tier": "B",
+   "stack": [
+    "full-stack",
+    "agentic"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": null,
+   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
    "score": 31
   },
   {

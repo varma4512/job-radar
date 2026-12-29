@@ -1,14 +1,14 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-29T04:25:18.055Z",
+ "generatedAt": "2026-12-29T13:06:20.275Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 145,
- "newCount": 1,
- "closedCount": 0,
+ "newCount": 4,
+ "closedCount": 4,
  "jobs": [
   {
    "key": "ashby:diagrid:06fdf2f3-fff0-4628-b58c-2c07d408e656",
@@ -342,6 +342,55 @@
    ],
    "years": "5 years",
    "snippet": "Provenir is the unified Decision Intelligence Platform that gives enterprises full control over end- to-end customer decisioning — to manage risk, drive growth, and transform business outcomes. This is a backend-heavy full-stack role: you should be an engineer who is at home in distributed, server-side systems first, with the range to also work competently across the stack when a feature calls for it. This role requires deep, hands-on backend expertise and extends into full ownership of features end to end — from service design through UI integration and deployment. • Build and maintain event-",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/rezifi/jobs/node-js-developer",
+   "company": "Rezifi",
+   "title": "Backend Node.js Developer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api",
+   "postedAt": "2026-12-29",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "node.js",
+    "nodejs",
+    "node",
+    "full-stack",
+    "express.js",
+    "typescript"
+   ],
+   "otherStack": [
+    "c#",
+    ".net"
+   ],
+   "years": null,
+   "snippet": "NodeJS-Developer Node-Developer Node.Js-Engineer Node.Js-Development Node.Js-Full-Stack-Developer Express.Js-Developer Backend-Engineer API-Developer Full-Stack-Developer A remote Node.js backend job: own Rezifi's API, the crawler that collects jobs from company careers sites, the ranking and the resume pipeline. This job is fully remote. You can work from anywhere in India. What you bring: Node and TypeScript in production, and Postgres you know how to tune. A plus: Redis Crawling at scale Search and ranking C# and .NET, used in our document service Stack: Node, TypeScript, Hono, Postgres, Re",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer",
+   "company": "Canibuild Au Pty Ltd",
+   "title": "AI-Native Product Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/canibuild-au-pty-ltd/jobs/ai-native-product-engineer?utm_source=api",
+   "postedAt": "2026-12-28",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "full stack",
+    "typescript",
+    "javascript"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "We are a remote-only company. Requirements What we’re looking for Must-haves (non-negotiable) We’re hiring for all three. You talk to users, read the usage data, and choose the simplest thing that improves the outcome. Production AI experience (strongly preferred). Stack: strong in TypeScript/JavaScript and/or Python, relational databases and API design. Nice to have: geospatial or mapping experience; Three.js or 3D; construction, AEC, proptech or govtech background; experience with document or plan parsing; side projects you’re proud of. Benefits Flexible remote work opportunities with career",
    "score": 79
   },
   {
@@ -829,12 +878,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779220003",
+   "key": "greenhouse:sezzle:7779216003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779220003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779216003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -849,8 +898,8 @@
     "go",
     "python"
    ],
-   "years": "8+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
+   "years": "7+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
    "score": 71
   },
   {
@@ -1194,7 +1243,7 @@
    "key": "greenhouse:sezzle:7725284003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725284003",
    "postedAt": "2026-05-05",
@@ -1215,12 +1264,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031670003",
+   "key": "greenhouse:sezzle:8031664003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031664003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1238,23 +1287,43 @@
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer",
-   "company": "Yestonite LTD",
-   "title": "Backend Developer",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api",
-   "postedAt": "2026-12-28",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/acclaro/jobs/ai-infrastructure-engineer",
+   "company": "Acclaro",
+   "title": "AI Infrastructure Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/acclaro/jobs/ai-infrastructure-engineer?utm_source=api",
+   "postedAt": "2026-12-29",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "typescript",
-    "node.js"
+    "typescript"
+   ],
+   "otherStack": [
+    "python",
+    "go"
+   ],
+   "years": "7+ years",
+   "snippet": "AI-Infrastructure-Engineer AI-Platform-Engineer MLOps-Engineer Site-Reliability-Engineer Infrastructure-Engineer About the role AI now sits at the heart of how we deliver multilingual content, from AI-assisted translation and quality checks to the content intelligence we offer our customers. You'll report to our VP Engineering, AI & ML, and work closely with our Data & AI/ML, Platform, DevOps, Security and Compliance, and Linguistic Services teams. Build and run model-serving platforms and internal AI APIs that give our teams one secure, consistent way to use commercial and open-weight large l",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/dell/jobs/principal-engineer-service-delivery-1917574597",
+   "company": "dell",
+   "title": "Principal Engineer, Service Delivery",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/dell/jobs/principal-engineer-service-delivery-1917574597?utm_source=api",
+   "postedAt": "2026-12-29",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "node"
    ],
    "otherStack": [],
-   "years": null,
-   "snippet": "Backend-Web-Developer Backend-API-Developer Backend-Engineer Backend-Development Backend-Platform-Developer Backend-Systems-Developer API-Developer Software-Developer You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety. It is written in TypeScript on Node.js, with Directus and PostgreSQL, and serves the website and the mobile app. The company is YESTONITE LTD, registered in London. What you do Design and build APIs for the website and the mobile app Write database changes and queries that stay fast as the number of members grows Work on p",
-   "score": 61
+   "years": "7+ years",
+   "snippet": "Here’s what we are looking for with this role: Essential Requirements 7+ years with HPC or GenAI clusters, GPU based systems, AI infrastructure, or related fields Deep hands‑on experience with GPU deployment, configuration, and multi-node testing Proficiency with benchmarking tools: HPL, STREAM, NCCL, RCCL, MxP Red Hat certification (RHCSA/RHCE) or 7+ years of relevant RH distros experience Experience with GenAI/HPC networking (InfiniBand and/or RoCE) Desirable Requirements •Bachelor’s degree •Strong proven ability to lead sub-teams Originally posted on Himalayas",
+   "score": 63
   },
   {
    "key": "greenhouse:bitgo:8869949002",
@@ -1789,29 +1858,6 @@
    "score": 44
   },
   {
-   "key": "greenhouse:conga:5253635007",
-   "company": "Conga",
-   "title": "Principal Software Engineer",
-   "location": "India - Bangalore; Bengaluru",
-   "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/conga/jobs/5253635007",
-   "postedAt": "2026-10-05",
-   "source": "greenhouse:conga",
-   "tier": "W",
-   "stack": [
-    "fullstack",
-    "full-stack"
-   ],
-   "otherStack": [
-    "c#",
-    ".net",
-    "scala"
-   ],
-   "years": "10+ years",
-   "snippet": "The result is trusted decisions, consistent buyer experiences, and profitable growth. Your impact will extend beyond individual code contributions: you will mentor senior technical talent, build alignment across teams, and serve as the AI engineering champion for our India organization while keeping solutions secure, responsible, maintainable, and grounded in measurable business outcomes. Identify and prioritize opportunities to apply AI across discovery, requirements refinement, architecture, coding, testing, code review, documentation, release, troubleshooting, and support workflows. Establi",
-   "score": 41
-  },
-  {
    "key": "ashby:opengov:d9dc621c-2ae9-4d7c-9479-920f47d10a67",
    "company": "OpenGov",
    "title": "Sr. Software Engineer (Full Stack)",
@@ -2178,29 +2224,6 @@
    "score": 31
   },
   {
-   "key": "greenhouse:nice:5020189101",
-   "company": "NICE",
-   "title": "Specialist Software Engineer, Actimize (.NET Fullstack)",
-   "location": "India - Pune; India - Pune",
-   "where": "india-office",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5020189101?gh_jid=5020189101",
-   "postedAt": "2026-10-29",
-   "source": "greenhouse:nice",
-   "tier": "B",
-   "stack": [
-    "fullstack",
-    "javascript"
-   ],
-   "otherStack": [
-    ".net",
-    "c#",
-    "scala"
-   ],
-   "years": null,
-   "snippet": "As a Specialist Software Engineer, Actimize, you will design, develop, and maintain complex applications, custom APIs, and system integrations using .NET Core 8.0+ / .NET / C# for the KYC line of business. Collaborate with internal and external stakeholders to translate business requirements into technical specifications, working independently across teams. 8–12 years of .NET Core 8.0+ / .NET / C# development (Visual Studio), with proven expertise in custom API development and system integration. Strong fundamentals in HTML, CSS, JavaScript, JSON, XML, and XSD; React.js or Angular. Experience ",
-   "score": 31
-  },
-  {
    "key": "ashby:surveymonkey:24dbe020-0755-489c-84dc-fae978f6909b",
    "company": "SurveyMonkey (Ashby)",
    "title": "Senior Systems Engineer II - Platform Engineering",
@@ -2266,29 +2289,6 @@
    ],
    "years": null,
    "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. Backend Engineers on this team are builders, not maintainers. You will design and implement the core system infrastructure that powers Sarvam's 'atoms': MCP servers, on-prem deployment tooling, document ingestion pipelines, agentic backends, and A",
-   "score": 31
-  },
-  {
-   "key": "ashby:sarvam:fcb15601-6440-41f7-aa79-b9992057a4b2",
-   "company": "Sarvam AI",
-   "title": "Platform Engineer, AI Infrastructure",
-   "location": "Bengaluru; Chennai; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2",
-   "postedAt": "2026-06-29",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [
-    "full-stack",
-    "node"
-   ],
-   "otherStack": [
-    "go",
-    "python",
-    "scala"
-   ],
-   "years": "5+ years",
-   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India’s full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India’s leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. Sarvam runs a large, multi-vendor GPU fleet that serves two demanding workloads on the same physical infrastructure: training jobs that span hundreds of GPUs, and inference services that must hold a flat p99 under production load. - Developer expe",
    "score": 31
   },
   {
@@ -2446,7 +2446,7 @@
   {
    "key": "greenhouse:connectwise:4755193005",
    "company": "ConnectWise",
-   "title": "Senior Principal Software Engineer",
+   "title": "Senior Principal Software Engineer-AI",
    "location": "India; Bangalore",
    "where": "india-office",
    "url": "https://job-boards.greenhouse.io/connectwise/jobs/4755193005",
@@ -3014,6 +3014,26 @@
    "score": 23
   },
   {
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4767141005",
+   "company": "Razorpay",
+   "title": "Senior Software Development Engineer",
+   "location": "Bengaluru; I18N",
+   "where": "india-office",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005",
+   "postedAt": "2026-12-29",
+   "source": "greenhouse:razorpaysoftwareprivatelimited",
+   "tier": "B",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "scala"
+   ],
+   "years": null,
+   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
+   "score": 23
+  },
+  {
    "key": "ashby:tekion:b413726e-b271-4836-8782-0312ad004565",
    "company": "Tekion",
    "title": "Associate Architect Fullstack",
@@ -3133,24 +3153,6 @@
    "otherStack": [],
    "years": null,
    "snippet": "Sarvam serves multiple model families - small and large LLMs, Mixture-of-Experts, streaming Indic ASR, and multimodal - across a multi-node, multi-tenant fleet on H100 / H200 / B200. - 5+ years in ML systems, with 2+ years authoring production CUDA kernels. - Communication kernels - NCCL / NVSHMEM authoring, custom collectives, expert-parallel dispatch (DeepEP-style), AFD bipartite comms (StepMesh-style), KV transfer (DualPath / Mooncake). Strongly desired; dedicated comms-specialist headcount is expected later. - tcgen05, TMA, CTA-cluster launch and distributed shared memory, async pipelining",
-   "score": 23
-  },
-  {
-   "key": "ashby:sarvam:7d2faba2-21a1-4a8a-aff5-f708a6959195",
-   "company": "Sarvam AI",
-   "title": "Performance Engineer, Inference",
-   "location": "Bengaluru; Chennai; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/7d2faba2-21a1-4a8a-aff5-f708a6959195",
-   "postedAt": "2026-08-10",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [
-    "node"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Sarvam serves multiple model families - small and large LLMs, Mixture-of-Experts, Indic ASR & TTS, streaming models and multimodal models - across a multi-node, multi-tenant fleet of Hoppers and Blackwells. You will own Sarvam's production serving path for large distributed models end to end. You should be source-level fluent in at least one of SGLang, vLLM, NVIDIA Dynamo, or TensorRT-LLM - able to read and modify it where stock behavior does not fit our workloads - and you should operate and extend a distributed-serving stack at depth: disaggregated prefill-decode across nodes, distributed KV",
    "score": 23
   },
   {

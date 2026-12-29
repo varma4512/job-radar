@@ -1,54 +1,61 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-29T04:25:18.055Z",
+ "generatedAt": "2026-12-29T13:06:20.275Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 98,
+ "matchingNow": 96,
  "newCount": 2,
- "closedCount": 0,
+ "closedCount": 3,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/delta-exchange/jobs/ai-evaluation-engineer",
-   "company": "Delta Exchange",
-   "title": "AI Evaluation Engineer",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/rezifi/jobs/node-js-developer",
+   "company": "Rezifi",
+   "title": "Backend Node.js Developer",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/delta-exchange/jobs/ai-evaluation-engineer?utm_source=api",
+   "url": "https://himalayas.app/companies/rezifi/jobs/node-js-developer?utm_source=api",
    "postedAt": "2026-12-29",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "llm",
-    "mcp"
+    "node.js",
+    "nodejs",
+    "node",
+    "full-stack",
+    "express.js",
+    "typescript"
    ],
    "otherStack": [
-    "python"
+    "c#",
+    ".net"
    ],
    "years": null,
-   "snippet": "We have been serving traders around the world since 2018 and operate as a regulated exchange in India. A trader asks an AI assistant for a script that closes half their position. Why Join Delta: Help shape how digital assets and Web3 are regulated and adopted in India.",
-   "score": 71
+   "snippet": "NodeJS-Developer Node-Developer Node.Js-Engineer Node.Js-Development Node.Js-Full-Stack-Developer Express.Js-Developer Backend-Engineer API-Developer Full-Stack-Developer A remote Node.js backend job: own Rezifi's API, the crawler that collects jobs from company careers sites, the ranking and the resume pipeline. This job is fully remote. You can work from anywhere in India. What you bring: Node and TypeScript in production, and Postgres you know how to tune. A plus: Redis Crawling at scale Search and ranking C# and .NET, used in our document service Stack: Node, TypeScript, Hono, Postgres, Re",
+   "score": 79
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer",
-   "company": "Yestonite LTD",
-   "title": "Backend Developer",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api",
-   "postedAt": "2026-12-28",
-   "source": "Himalayas",
-   "tier": "board",
+   "key": "greenhouse:razorpaysoftwareprivatelimited:4767141005",
+   "company": "Razorpay",
+   "title": "Senior Software Development Engineer",
+   "location": "Bengaluru; I18N",
+   "where": "india-office",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005",
+   "postedAt": "2026-12-29",
+   "source": "greenhouse:razorpaysoftwareprivatelimited",
+   "tier": "B",
    "stack": [
-    "typescript",
-    "node.js"
+    "full-stack",
+    "agentic"
    ],
-   "otherStack": [],
+   "otherStack": [
+    "scala"
+   ],
    "years": null,
-   "snippet": "Backend-Web-Developer Backend-API-Developer Backend-Engineer Backend-Development Backend-Platform-Developer Backend-Systems-Developer API-Developer Software-Developer You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety. It is written in TypeScript on Node.js, with Directus and PostgreSQL, and serves the website and the mobile app. The company is YESTONITE LTD, registered in London. What you do Design and build APIs for the website and the mobile app Write database changes and queries that stay fast as the number of members grows Work on p",
-   "score": 61
+   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
+   "score": 31
   }
  ]
 }

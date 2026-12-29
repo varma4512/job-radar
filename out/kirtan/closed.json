@@ -1,13 +1,44 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-29T04:25:18.055Z",
+ "generatedAt": "2026-12-29T13:06:20.275Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 98,
+ "matchingNow": 96,
  "newCount": 2,
- "closedCount": 0,
- "jobs": []
+ "closedCount": 3,
+ "jobs": [
+  {
+   "key": "greenhouse:hackerrank:7693789",
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-29T04:25:18.055Z",
+   "company": "HackerRank",
+   "title": "Senior Backend Engineer",
+   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/7693789",
+   "source": "greenhouse:hackerrank",
+   "closedOn": "2026-12-29"
+  },
+  {
+   "key": "ashby:sarvam:7d2faba2-21a1-4a8a-aff5-f708a6959195",
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-29T04:25:18.055Z",
+   "company": "Sarvam AI",
+   "title": "Performance Engineer, Inference",
+   "url": "https://jobs.ashbyhq.com/sarvam/7d2faba2-21a1-4a8a-aff5-f708a6959195",
+   "source": "ashby:sarvam",
+   "closedOn": "2026-12-29"
+  },
+  {
+   "key": "greenhouse:nice:5020189101",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-29T04:25:18.055Z",
+   "company": "NICE",
+   "title": "Specialist Software Engineer, Actimize (.NET Fullstack)",
+   "url": "https://boards.eu.greenhouse.io/nice/jobs/5020189101?gh_jid=5020189101",
+   "source": "greenhouse:nice",
+   "closedOn": "2026-12-29"
+  }
+ ]
 }
