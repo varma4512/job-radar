@@ -1,24 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-28T21:10:16.470Z",
+ "generatedAt": "2026-12-29T04:25:18.055Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 97,
+ "matchingNow": 98,
  "newCount": 2,
- "closedCount": 1,
- "jobs": [
-  {
-   "key": "ashby:allica-bank:7137f558-669d-4a18-9f00-4338ef7f8b6e",
-   "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-28T08:52:15.027Z",
-   "company": "Allica Bank",
-   "title": "Product Engineer",
-   "url": "https://jobs.ashbyhq.com/allica-bank/7137f558-669d-4a18-9f00-4338ef7f8b6e",
-   "source": "ashby:allica-bank",
-   "closedOn": "2026-12-28"
-  }
- ]
+ "closedCount": 0,
+ "jobs": []
 }

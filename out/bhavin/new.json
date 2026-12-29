@@ -1,132 +1,33 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-28T21:10:16.470Z",
+ "generatedAt": "2026-12-29T04:25:18.055Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 145,
- "newCount": 5,
+ "newCount": 1,
  "closedCount": 0,
  "jobs": [
   {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
-   "company": "Lemon.io",
-   "title": "Senior React Full-stack Developer",
-   "location": "Anywhere in the World",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer",
+   "company": "Yestonite LTD",
+   "title": "Backend Developer",
+   "location": "Anywhere",
    "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-22",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "node",
-    "node.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "python",
-    "java",
-    "golang",
-    "rust",
-    ".net",
-    "php",
-    "ruby",
-    "scala"
-   ],
-   "years": "5+ years",
-   "snippet": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers from 75+ countries Who we’re looking for Senior React & Python Developers with: 5+ years of software development experience. Relevant commercial experience, meeting one of these combinations: Rea",
-   "score": 69
-  },
-  {
-   "key": "greenhouse:sezzle:8031665003",
-   "company": "Sezzle",
-   "title": "Senior Software Engineer, Security Platform",
-   "location": "Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
-   "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031665003",
-   "postedAt": "2026-10-14",
-   "source": "greenhouse:sezzle",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "go",
-    "python",
-    "golang"
-   ],
-   "years": "6+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
-   "score": 63
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/full-potential-solutions/jobs/sde-iii-conversational-ai-developer",
-   "company": "Full Potential Solutions",
-   "title": "SDE III Conversational AI Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/full-potential-solutions/jobs/sde-iii-conversational-ai-developer?utm_source=api",
+   "url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api",
    "postedAt": "2026-12-28",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "nodejs"
+    "typescript",
+    "node.js"
    ],
-   "otherStack": [
-    "python"
-   ],
-   "years": "8-12 years",
-   "snippet": "Conversational-AI-Developer Software-Developer AI-Developer NLP-Engineer Backend-Engineer Conversational-AI-Engineer Conversational-AI-Development AI-Development-Engineer Conversational-AI-Engineering Developer About Us Full Potential Solutions (FPS) is a performance-based, analytically driven omnichannel solutions organization with operations in Waltham, MA, Chennai, India, Bogota, Colombia, and Manila, Philippines that puts culture and employees first. Roles and Responsibilities: 8-12 years of relevant software development experience Implement conversational flows in Conversational AI platfo",
-   "score": 63
-  },
-  {
-   "key": "ashby:sarvam:ea60e03a-dc05-4fe3-818e-f94f98404e19",
-   "company": "Sarvam AI",
-   "title": "Full Stack Engineer, Kivi",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/ea60e03a-dc05-4fe3-818e-f94f98404e19",
-   "postedAt": "2026-12-28",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [
-    "full stack",
-    "full-stack"
-   ],
-   "otherStack": [
-    "rust",
-    "go"
-   ],
-   "years": "4 to 8 years",
-   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. Kivi is Sarvam AI’s consumer brand: a personal voice assistant built for how India speaks. People talk in any of 22 Indian languages and English, mixed however they like, and Kivi types for them, remembers what matters and acts for them across the",
-   "score": 31
-  },
-  {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4767143005",
-   "company": "Razorpay",
-   "title": "Lead Software Development Engineer",
-   "location": "Bengaluru; Platforms",
-   "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005",
-   "postedAt": "2026-12-28",
-   "source": "greenhouse:razorpaysoftwareprivatelimited",
-   "tier": "B",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "golang",
-    "java",
-    "python"
-   ],
-   "years": "5+ years",
-   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
-   "score": 23
+   "otherStack": [],
+   "years": null,
+   "snippet": "Backend-Web-Developer Backend-API-Developer Backend-Engineer Backend-Development Backend-Platform-Developer Backend-Systems-Developer API-Developer Software-Developer You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety. It is written in TypeScript on Node.js, with Directus and PostgreSQL, and serves the website and the mobile app. The company is YESTONITE LTD, registered in London. What you do Design and build APIs for the website and the mobile app Write database changes and queries that stay fast as the number of members grows Work on p",
+   "score": 61
   }
  ]
 }

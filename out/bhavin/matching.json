@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-28T21:10:16.470Z",
+ "generatedAt": "2026-12-29T04:25:18.055Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 145,
- "newCount": 5,
+ "newCount": 1,
  "closedCount": 0,
  "jobs": [
   {
@@ -829,12 +829,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779216003",
+   "key": "greenhouse:sezzle:7779220003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779216003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779220003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -849,8 +849,8 @@
     "go",
     "python"
    ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "years": "8+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
    "score": 71
   },
   {
@@ -1191,12 +1191,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:7725282003",
+   "key": "greenhouse:sezzle:7725284003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725282003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725284003",
    "postedAt": "2026-05-05",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1215,12 +1215,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031665003",
+   "key": "greenhouse:sezzle:8031670003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031665003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1238,24 +1238,23 @@
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/full-potential-solutions/jobs/sde-iii-conversational-ai-developer",
-   "company": "Full Potential Solutions",
-   "title": "SDE III Conversational AI Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/full-potential-solutions/jobs/sde-iii-conversational-ai-developer?utm_source=api",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer",
+   "company": "Yestonite LTD",
+   "title": "Backend Developer",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api",
    "postedAt": "2026-12-28",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "nodejs"
+    "typescript",
+    "node.js"
    ],
-   "otherStack": [
-    "python"
-   ],
-   "years": "8-12 years",
-   "snippet": "Conversational-AI-Developer Software-Developer AI-Developer NLP-Engineer Backend-Engineer Conversational-AI-Engineer Conversational-AI-Development AI-Development-Engineer Conversational-AI-Engineering Developer About Us Full Potential Solutions (FPS) is a performance-based, analytically driven omnichannel solutions organization with operations in Waltham, MA, Chennai, India, Bogota, Colombia, and Manila, Philippines that puts culture and employees first. Roles and Responsibilities: 8-12 years of relevant software development experience Implement conversational flows in Conversational AI platfo",
-   "score": 63
+   "otherStack": [],
+   "years": null,
+   "snippet": "Backend-Web-Developer Backend-API-Developer Backend-Engineer Backend-Development Backend-Platform-Developer Backend-Systems-Developer API-Developer Software-Developer You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety. It is written in TypeScript on Node.js, with Directus and PostgreSQL, and serves the website and the mobile app. The company is YESTONITE LTD, registered in London. What you do Design and build APIs for the website and the mobile app Write database changes and queries that stay fast as the number of members grows Work on p",
+   "score": 61
   },
   {
    "key": "greenhouse:bitgo:8869949002",

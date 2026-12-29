@@ -1,55 +1,54 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-28T21:10:16.470Z",
+ "generatedAt": "2026-12-29T04:25:18.055Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 97,
+ "matchingNow": 98,
  "newCount": 2,
- "closedCount": 1,
+ "closedCount": 0,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/micro1/jobs/engineering-phd-8439892366",
-   "company": "micro1",
-   "title": "Engineering PhD",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/delta-exchange/jobs/ai-evaluation-engineer",
+   "company": "Delta Exchange",
+   "title": "AI Evaluation Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/delta-exchange/jobs/ai-evaluation-engineer?utm_source=api",
+   "postedAt": "2026-12-29",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "llm",
+    "mcp"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "We have been serving traders around the world since 2018 and operate as a regulated exchange in India. A trader asks an AI assistant for a script that closes half their position. Why Join Delta: Help shape how digital assets and Web3 are regulated and adopted in India.",
+   "score": 71
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer",
+   "company": "Yestonite LTD",
+   "title": "Backend Developer",
    "location": "Anywhere",
    "where": "remote-global",
-   "url": "https://himalayas.app/companies/micro1/jobs/engineering-phd-8439892366?utm_source=api",
+   "url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api",
    "postedAt": "2026-12-28",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
-    "llm"
+    "typescript",
+    "node.js"
    ],
    "otherStack": [],
    "years": null,
-   "snippet": "Engineering-PhD-Expert PhD Engineering-Research PhD-Research PhD-Researcher Research-Engineer R&D-Engineer Role: Engineering PhD Opportunity Snapshot Pay: $80–95/hour Duration: Short-term pilot — approximately 2–3 weeks Location: Fully remote You’ll need: PhD or PhD candidate in electrical, mechanical, chemical, industrial, or aerospace engineering Your tasks: Build technical problems from real engineering workflows and define what makes an answer correct This is project focused on real engineering workflows: the problems you’d actually encounter in your research or practice, not textbook exer",
-   "score": 53
-  },
-  {
-   "key": "ashby:sarvam:ea60e03a-dc05-4fe3-818e-f94f98404e19",
-   "company": "Sarvam AI",
-   "title": "Full Stack Engineer, Kivi",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/ea60e03a-dc05-4fe3-818e-f94f98404e19",
-   "postedAt": "2026-12-28",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [
-    "full stack",
-    "full-stack",
-    "mcp"
-   ],
-   "otherStack": [
-    "rust",
-    "go"
-   ],
-   "years": "4 to 8 years",
-   "snippet": "Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. Kivi is Sarvam AI’s consumer brand: a personal voice assistant built for how India speaks. People talk in any of 22 Indian languages and English, mixed however they like, and Kivi types for them, remembers what matters and acts for them across the",
-   "score": 39
+   "snippet": "Backend-Web-Developer Backend-API-Developer Backend-Engineer Backend-Development Backend-Platform-Developer Backend-Systems-Developer API-Developer Software-Developer You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety. It is written in TypeScript on Node.js, with Directus and PostgreSQL, and serves the website and the mobile app. The company is YESTONITE LTD, registered in London. What you do Design and build APIs for the website and the mobile app Write database changes and queries that stay fast as the number of members grows Work on p",
+   "score": 61
   }
  ]
 }

@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-28T21:10:16.470Z",
+ "generatedAt": "2026-12-29T04:25:18.055Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 97,
+ "matchingNow": 98,
  "newCount": 2,
- "closedCount": 1,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -652,6 +652,27 @@
    "score": 71
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/delta-exchange/jobs/ai-evaluation-engineer",
+   "company": "Delta Exchange",
+   "title": "AI Evaluation Engineer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/delta-exchange/jobs/ai-evaluation-engineer?utm_source=api",
+   "postedAt": "2026-12-29",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "llm",
+    "mcp"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": null,
+   "snippet": "We have been serving traders around the world since 2018 and operate as a regulated exchange in India. A trader asks an AI assistant for a script that closes half their position. Why Join Delta: Help shape how digital assets and Web3 are regulated and adopted in India.",
+   "score": 71
+  },
+  {
    "key": "ashby:sophos:f34c05ba-361c-4096-9982-1541ac8b4ed1",
    "company": "Sophos",
    "title": "Senior Identity Engineer",
@@ -802,6 +823,25 @@
    "score": 63
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer",
+   "company": "Yestonite LTD",
+   "title": "Backend Developer",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/yestonite-ltd/jobs/backend-developer?utm_source=api",
+   "postedAt": "2026-12-28",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "typescript",
+    "node.js"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Backend-Web-Developer Backend-API-Developer Backend-Engineer Backend-Development Backend-Platform-Developer Backend-Systems-Developer API-Developer Software-Developer You work on the backend of a live product: who is out tonight, messages, payments, notifications and safety. It is written in TypeScript on Node.js, with Directus and PostgreSQL, and serves the website and the mobile app. The company is YESTONITE LTD, registered in London. What you do Design and build APIs for the website and the mobile app Write database changes and queries that stay fast as the number of members grows Work on p",
+   "score": 61
+  },
+  {
    "key": "ashby:plane:188f905e-3f6f-4569-9a32-d8ec48dfe656",
    "company": "Plane",
    "title": "Software Engineer, Backend (Node.js)",
@@ -928,24 +968,6 @@
    "years": null,
    "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. It exists because AI builders and platform partners need a database they can give to every prototype without the cost or the wait: sub-second provisioning, a footprint small enough to run inside a sandbox, and an upgrade path to full Supabase when an app graduates to production. - Own the developer experience end to end: the CLI, local tooling, and docs - Have substantial backend or full-stack experience with strong fluency in Rust, have shipped production Rust, and have built",
    "score": 58
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/micro1/jobs/engineering-phd-8439892366",
-   "company": "micro1",
-   "title": "Engineering PhD",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/micro1/jobs/engineering-phd-8439892366?utm_source=api",
-   "postedAt": "2026-12-28",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "llm"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Engineering-PhD-Expert PhD Engineering-Research PhD-Research PhD-Researcher Research-Engineer R&D-Engineer Role: Engineering PhD Opportunity Snapshot Pay: $80–95/hour Duration: Short-term pilot — approximately 2–3 weeks Location: Fully remote You’ll need: PhD or PhD candidate in electrical, mechanical, chemical, industrial, or aerospace engineering Your tasks: Build technical problems from real engineering workflows and define what makes an answer correct This is project focused on real engineering workflows: the problems you’d actually encounter in your research or practice, not textbook exer",
-   "score": 53
   },
   {
    "key": "greenhouse:bitwarden:7886272003",
