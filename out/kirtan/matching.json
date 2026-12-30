@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-30T12:18:29.708Z",
+ "generatedAt": "2026-12-30T20:27:11.549Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 91,
+ "matchingNow": 90,
  "newCount": 0,
- "closedCount": 3,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -1834,7 +1834,7 @@
    ],
    "otherStack": [],
    "years": null,
-   "snippet": "Since 2015, we've lent over $21 billion across the UK and US, helped create more than 58,000 new homes and 36,000 new jobs, and supported hundreds of thousands of personal savers — all while driving economic growth in the markets we serve. - Contribute to the secure use and continuous improvement of AI-assisted engineering capabilities, including specialist fixes, reusable remediation patterns and evaluation feedback. - Engineer guardrails for AI-assisted and human-written changes, such as least-privilege access, human approval points, secure defaults, shared libraries, pipeline checks and pol",
+   "snippet": "Since 2015, we’ve lent over $24 billion across the UK and US, helped create more than 58,000 new homes and 70,000 new jobs, and supported hundreds of thousands of personal savers. We are an entrepreneurial, technology-led bank, combining deep lending expertise with data, technology and AI to make better decisions and deliver a fundamentally different banking experience. Since commencing US lending in 2023, we have deployed over $3.5 billion, and the US is now a significant driver of OakNorth’s growth. - Contribute to the secure use and continuous improvement of AI-assisted engineering capabili",
    "score": 28
   },
   {
@@ -1865,22 +1865,6 @@
    "location": "Bangalore, India",
    "where": "india-office",
    "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Senior-Engineer--Search_JR1000017",
-   "postedAt": null,
-   "source": "workday:postman/wd108/careers",
-   "tier": "W",
-   "stack": [],
-   "otherStack": [],
-   "years": null,
-   "snippet": "",
-   "score": 25
-  },
-  {
-   "key": "workday:postman/wd108/careers:/job/Bangalore-India/Software-Engineer_JR1000159",
-   "company": "Postman",
-   "title": "Software Engineer",
-   "location": "Bangalore, India",
-   "where": "india-office",
-   "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Software-Engineer_JR1000159",
    "postedAt": null,
    "source": "workday:postman/wd108/careers",
    "tier": "W",

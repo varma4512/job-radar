@@ -1,61 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-30T12:18:29.708Z",
+ "generatedAt": "2026-12-30T20:27:11.549Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 141,
- "newCount": 2,
+ "matchingNow": 140,
+ "newCount": 0,
  "closedCount": 1,
- "jobs": [
-  {
-   "key": "ashby:oaknorth:1a64147d-d1b1-4dce-8f7b-9129d7eefa1d",
-   "company": "oaknorth",
-   "title": "Senior Full stack Engineer",
-   "location": "Gurugram; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/oaknorth/1a64147d-d1b1-4dce-8f7b-9129d7eefa1d",
-   "postedAt": "2026-12-30",
-   "source": "ashby:oaknorth",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "full stack",
-    "fullstack",
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": "5+ years",
-   "snippet": "Since 2015, we’ve lent over $21 billion across the UK and US, helped create more than 58,000 new homes and 36,000 new jobs, and supported hundreds of thousands of personal savers, all while fuelling the UK economy. ABOUT THE ROLE We’re looking for a Senior Fullstack Engineer to design and build large-scale systems across the stack, from modern frontends to backend services and cloud infrastructure. - Challenge the existing approach when you see risks coming, then commit once the team has made a decision. - 5+ years of experience designing and engineering large-scale systems. - Strong full-stac",
-   "score": 44
-  },
-  {
-   "key": "ashby:sarvam:3311324f-d48a-44f1-9993-d26d837d43f8",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 3, Enterprise Platform",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/sarvam/3311324f-d48a-44f1-9993-d26d837d43f8",
-   "postedAt": "2026-12-30",
-   "source": "ashby:sarvam",
-   "tier": "B",
-   "stack": [
-    "full-stack",
-    "typescript"
-   ],
-   "otherStack": [
-    "go",
-    "python",
-    "java"
-   ],
-   "years": "5+ years",
-   "snippet": "Sarvam is building a full-stack AI platform for India: our own models, the infrastructure they run on, and the products people use every day. That makes distributed systems, upgrades, recovery and security much harder problems, and solving them well is the core of this role. You’ll work across backend services, infrastructure and the web console, and you’ll shape the design of a platform that is still early. - Design, build and own distributed backend services and APIs, from the first design through to production. - 5+ years of software engineering experience, with systems you have designed, s",
-   "score": 31
-  }
- ]
+ "jobs": []
 }
