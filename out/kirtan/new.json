@@ -1,32 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-30T03:00:36.479Z",
+ "generatedAt": "2026-12-30T12:18:29.708Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 95,
- "newCount": 1,
- "closedCount": 0,
- "jobs": [
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/tech-savvy-consulting-pty-ltd/jobs/zoho-commerce-developer",
-   "company": "Tech Savvy Consulting Pty Ltd",
-   "title": "Zoho Commerce Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/tech-savvy-consulting-pty-ltd/jobs/zoho-commerce-developer?utm_source=api",
-   "postedAt": "2026-12-30",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": "3–5+ years",
-   "snippet": "Zoho-Commerce-Developer E-Commerce-Developer Front-End-Developer Web-Developer Commerce-Developer We are seeking an experienced Zoho Commerce Developer with strong expertise in developing and customizing Zoho Commerce themes, templates, storefronts, and eCommerce solutions . The ideal candidate will have hands-on experience working with Zoho Commerce architecture, custom UI development, integrations, and customer-facing eCommerce implementations. Build responsive and user-friendly storefronts aligned with business requirements. Troubleshoot, optimize, and enhance existing Zoho Commerce impleme",
-   "score": 63
-  }
- ]
+ "matchingNow": 91,
+ "newCount": 0,
+ "closedCount": 3,
+ "jobs": []
 }

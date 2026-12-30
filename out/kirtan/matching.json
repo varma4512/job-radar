@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-30T03:00:36.479Z",
+ "generatedAt": "2026-12-30T12:18:29.708Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 95,
- "newCount": 1,
- "closedCount": 0,
+ "matchingNow": 91,
+ "newCount": 0,
+ "closedCount": 3,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -802,24 +802,6 @@
    "score": 63
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/tech-savvy-consulting-pty-ltd/jobs/zoho-commerce-developer",
-   "company": "Tech Savvy Consulting Pty Ltd",
-   "title": "Zoho Commerce Developer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/tech-savvy-consulting-pty-ltd/jobs/zoho-commerce-developer?utm_source=api",
-   "postedAt": "2026-12-30",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [],
-   "years": "3–5+ years",
-   "snippet": "Zoho-Commerce-Developer E-Commerce-Developer Front-End-Developer Web-Developer Commerce-Developer We are seeking an experienced Zoho Commerce Developer with strong expertise in developing and customizing Zoho Commerce themes, templates, storefronts, and eCommerce solutions . The ideal candidate will have hands-on experience working with Zoho Commerce architecture, custom UI development, integrations, and customer-facing eCommerce implementations. Build responsive and user-friendly storefronts aligned with business requirements. Troubleshoot, optimize, and enhance existing Zoho Commerce impleme",
-   "score": 63
-  },
-  {
    "key": "ashby:plane:188f905e-3f6f-4569-9a32-d8ec48dfe656",
    "company": "Plane",
    "title": "Software Engineer, Backend (Node.js)",
@@ -950,7 +932,7 @@
   {
    "key": "greenhouse:bitwarden:7886272003",
    "company": "Bitwarden",
-   "title": "Senior Software Engineer - Automation (AutoFill Coverage)",
+   "title": "Senior Software Engineer ",
    "location": "Noida; Noida",
    "where": "india-office",
    "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
@@ -1687,27 +1669,6 @@
    "score": 31
   },
   {
-   "key": "greenhouse:razorpaysoftwareprivatelimited:4767141005",
-   "company": "Razorpay",
-   "title": "Senior Software Development Engineer",
-   "location": "Bengaluru; I18N",
-   "where": "india-office",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005",
-   "postedAt": "2026-12-29",
-   "source": "greenhouse:razorpaysoftwareprivatelimited",
-   "tier": "B",
-   "stack": [
-    "full-stack",
-    "agentic"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": null,
-   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement f",
-   "score": 31
-  },
-  {
    "key": "ashby:sarvam:72783205-b637-4431-9a0e-676a8223b063",
    "company": "Sarvam AI",
    "title": "Performance Engineer, Kernels",
@@ -1978,27 +1939,6 @@
    "score": 25
   },
   {
-   "key": "greenhouse:nice:5078861101",
-   "company": "NICE",
-   "title": "Senior Software Engineer ",
-   "location": "India - Pune; India - Pune",
-   "where": "india-office",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5078861101?gh_jid=5078861101",
-   "postedAt": "2026-12-17",
-   "source": "greenhouse:nice",
-   "tier": "B",
-   "stack": [
-    "llms"
-   ],
-   "otherStack": [
-    "scala",
-    "java"
-   ],
-   "years": "4-7 years",
-   "snippet": "This role requires strong Java Backend expertise , along with experience in cloud-native development, enterprise architecture, and Agile delivery How You’ll Make an Impact Design, develop, test, and maintain features across the NiCE CXone platform Work independently on complex, business-critical reporting projects Translate business requirements into scalable technical solutions Build across backend, APIs, frontend, and integrations Write high-quality, maintainable code and participate in code reviews Troubleshoot QA and production issues and resolve defects Contribute to design discussions, P",
-   "score": 23
-  },
-  {
    "key": "greenhouse:nice:5058874101",
    "company": "NICE",
    "title": "Senior Software Engineer -  (SQL / PL-SQL and Unix)",
@@ -2016,26 +1956,6 @@
    ],
    "years": null,
    "snippet": "You will work directly with customers to understand business requirements, and with Architects, Business Analysts, customer System Engineers and fellow implementers to design, deliver and keep running solutions for banking and financial services clients. Discuss requirements and technical options with customers and internal teams, and propose the best solution. Guide customer administrators on configuration, administration and user management. Candidates need 4-7 of relevant software development and implementation experience, with the following mandatory skills. Experience in complex database ",
-   "score": 23
-  },
-  {
-   "key": "greenhouse:nice:5078904101",
-   "company": "NICE",
-   "title": "Software Engineer (Business Intelligence)",
-   "location": "India - Pune; India - Pune",
-   "where": "india-office",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5078904101?gh_jid=5078904101",
-   "postedAt": "2026-12-17",
-   "source": "greenhouse:nice",
-   "tier": "B",
-   "stack": [
-    "ai agents"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": "3–5 years",
-   "snippet": "3–5 years of experience in BI/software/data engineering. AI-fluent with experience using AI tools/agents. Contact Center/Unified Communications domain experience. At NiCE, we work according to the NiCE-FLEX hybrid model, which enables maximum flexibility: 2 days working from the office and 3 days of remote work each week. (NASDAQ: NICE) software products are used by 25,000+ global businesses, including 85 of the Fortune 100 corporations, to deliver extraordinary customer experiences, fight financial crime and ensure public safety. Known as an innovation powerhouse that excels in AI, cloud and ",
    "score": 23
   },
   {
