@@ -1,77 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-29T20:57:58.240Z",
+ "generatedAt": "2026-12-30T03:00:36.479Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 143,
- "newCount": 3,
- "closedCount": 1,
- "jobs": [
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/meazure-learning/jobs/principal-software-engineer",
-   "company": "Meazure Learning",
-   "title": "Principal Software Engineer",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/meazure-learning/jobs/principal-software-engineer?utm_source=api",
-   "postedAt": "2026-12-29",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "ruby on rails",
-    "golang"
-   ],
-   "years": "10+ years",
-   "snippet": "Principal-Software-Engineer Software-Engineer Software-Architect Backend-Engineer SaaS-Engineer At Meazure Learning , we aim to empower open-minded, inquisitive, and driven people, and we love how each new addition to the team adds to our culture. Identify areas of technical debt, outline what needs to be done and communicate ROI urgency of addressing Assist in recruiting initiatives Maintaining high-quality technical documentation for code, systems, and processes Additional Position Information: Remote India Opportunity Core Hours: 2 PM – 11 PM (IST) Core Days Worked: Monday – Friday The Desi",
-   "score": 63
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/together-ai/jobs/senior-software-engineer-infra-agent-systems-remote-india",
-   "company": "Together AI",
-   "title": "Senior Software Engineer — Infra Agent Systems Remote India",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/together-ai/jobs/senior-software-engineer-infra-agent-systems-remote-india?utm_source=api",
-   "postedAt": "2026-12-29",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "go",
-    "python",
-    "rust"
-   ],
-   "years": "5+ years",
-   "snippet": "Software-Engineer Backend-Engineer Distributed-Systems-Engineer Infrastructure-Engineer AI-ML-Engineer About the Role Together AI runs one of the largest GPU fleets in the world. You’ll work across two areas: Infrastructure Agent Systems — Build production AI agents that help operate our GPU fleet by diagnosing failures, investigating incidents, gathering evidence from live systems, and assisting with remediation. This is an opportunity to work at the intersection of AI agents, distributed systems, infrastructure, and automation , solving challenging engineering problems with real production i",
-   "score": 63
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/datahash/jobs/staff-software-engineer-hands-on-architect",
-   "company": "Datahash",
-   "title": "Staff Software Engineer (Hands-on Architect)",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/datahash/jobs/staff-software-engineer-hands-on-architect?utm_source=api",
-   "postedAt": "2026-12-29",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala"
-   ],
-   "years": null,
-   "snippet": "Software-Engineer Software-Architect Full-Stack-Engineer Backend-Engineer About Datahash Datahash is a privacy-centric first-party data platform. We are bootstrapped, profitable, and run across Dubai, Bangalore, Mumbai and London with clients in EMEA, India, Africa, APAC and the US. The role We are looking for an experienced, hands-on engineer who can take a product from an initial idea to a reliable production system, owning technical discovery, architecture, implementation, deployment, and continuous improvement. You should be comfortable turning ambiguous requirements into working software,",
-   "score": 63
-  }
- ]
+ "matchingNow": 140,
+ "newCount": 0,
+ "closedCount": 0,
+ "jobs": []
 }
