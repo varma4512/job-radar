@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-31T03:05:52.201Z",
+ "generatedAt": "2026-12-31T12:44:25.292Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 141,
- "newCount": 2,
+ "matchingNow": 139,
+ "newCount": 0,
  "closedCount": 1,
  "jobs": [
   {
@@ -342,33 +342,6 @@
    ],
    "years": "5 years",
    "snippet": "Provenir is the unified Decision Intelligence Platform that gives enterprises full control over end- to-end customer decisioning — to manage risk, drive growth, and transform business outcomes. This is a backend-heavy full-stack role: you should be an engineer who is at home in distributed, server-side systems first, with the range to also work competently across the stack when a feature calls for it. This role requires deep, hands-on backend expertise and extends into full ownership of features end to end — from service design through UI integration and deployment. • Build and maintain event-",
-   "score": 79
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/miratech/jobs/full-stack-engineer-react-and-python-9933789939",
-   "company": "Miratech",
-   "title": "Full-Stack Engineer (React and Python)",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/miratech/jobs/full-stack-engineer-react-and-python-9933789939?utm_source=api",
-   "postedAt": "2026-12-30",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "full stack",
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [
-    "python",
-    "scala",
-    "java",
-    "c#"
-   ],
-   "years": "6+ years",
-   "snippet": "Full-Stack-Engineer Software-Engineer Frontend-Engineer Backend-Engineer Cloud-Engineer We are seeking an experienced Full Stack Engineer (React, Python & AWS) to design, develop, and support modern cloud-native applications that deliver seamless digital experiences and scalable backend services. This role combines frontend development, backend engineering, cloud architecture, and DevOps practices to build secure, high-performing, and user-centric applications. The ideal candidate will have strong expertise in React, hands-on experience with Python-based backend development, and deep familiari",
    "score": 79
   },
   {
@@ -3138,29 +3111,6 @@
    ],
    "years": "7+ years",
    "snippet": "We are seeking an experienced Enterprise Software Engineer to join the Ema team in India. The ideal candidate has experience building products across the stack and a firm understanding of web frameworks, APIs, databases, and multiple back-end languages. - Knowledge of front-end interfaces using HTML, CSS, and JavaScript frameworks such as React or Angular. - At least 7+ years of relevant work experience. - Experience in back-end development using languages like Python and Go - Experience with cloud technologies like GCP - Experience with containerization technologies like Docker and Kubernetes",
-   "score": 23
-  },
-  {
-   "key": "ashby:nightfall-ai:e52933cf-a0e5-4158-95e2-6d8f2b32ae8f",
-   "company": "Nightfall AI",
-   "title": "Senior Backend Engineer, AI Platform",
-   "location": "Bengaluru; India",
-   "where": "india-office",
-   "url": "https://jobs.ashbyhq.com/nightfall-ai/e52933cf-a0e5-4158-95e2-6d8f2b32ae8f",
-   "postedAt": "2026-12-18",
-   "source": "ashby:nightfall-ai",
-   "tier": "B",
-   "stack": [
-    "node.js"
-   ],
-   "otherStack": [
-    "scala",
-    "python",
-    "go",
-    "java"
-   ],
-   "years": "8+ years",
-   "snippet": "As a Senior Backend Software Engineer at Nightfall, you’ll enable us to deliver our platform reliably, securely, and at a massive scale. - Architecting distributed systems for reliability and scale across microservices, datastores, ML inference services and real-time data ingestion pipelines Requirements - 8+ years of experience with proven technical leadership and prowess in scalable, distributed architectures, raising the engineering bar of the team on productivity and quality - Experience running scalable (thousands of RPS) and reliable (four 9’s) systems. - Proven experience with building ",
    "score": 23
   }
  ]
