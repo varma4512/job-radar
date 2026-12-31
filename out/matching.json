@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-31T12:44:25.292Z",
+ "generatedAt": "2026-12-31T20:42:20.874Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
  "matchingNow": 139,
- "newCount": 0,
+ "newCount": 2,
  "closedCount": 1,
  "jobs": [
   {
@@ -779,12 +779,12 @@
    "score": 71
   },
   {
-   "key": "greenhouse:sezzle:7779216003",
+   "key": "greenhouse:sezzle:7779220003",
    "company": "Sezzle",
    "title": "Senior Payments Engineer — Acquiring & Payment Processing",
-   "location": "Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779216003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7779220003",
    "postedAt": "2026-06-22",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -799,8 +799,8 @@
     "go",
     "python"
    ],
-   "years": "7+ years",
-   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 7+ years of experi",
+   "years": "8+ years",
+   "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experi",
    "score": 71
   },
   {
@@ -831,26 +831,6 @@
    ],
    "years": "5+ years",
    "snippet": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers from 75+ countries Who we’re looking for Senior React & Python Developers with: 5+ years of software development experience. Relevant commercial experience, meeting one of these combinations: Rea",
-   "score": 69
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation",
-   "company": "Luudo LLC",
-   "title": "Full-Stack Software Engineer (TypeScript, React & Automation)",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation?utm_source=api",
-   "postedAt": "2026-12-30",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Full-Stack-Engineer-(Node.Js-TypeScript) Full-Stack-Developer-(Node.Js-TypeScript) Full-Stack-Engineer-React-Node.Js Software-Engineer Full-Stack-Engineer Full-Stack-Developer Remote • 20 hours per week • USD $15–$20 per hour • One-month paid trial Luudo builds software and manages websites for small businesses. What you'll own Build responsive React and Next.js interfaces with TypeScript, Node.js APIs and SQL-backed workflows. WordPress, CRM integrations and n8n experience are helpful. AI-assisted development is welcome; verify generated code and keep client data out of unapproved tools. No u",
    "score": 69
   },
   {
@@ -1164,7 +1144,7 @@
    "key": "greenhouse:sezzle:7725284003",
    "company": "Sezzle",
    "title": "Senior Database Reliability Engineer ",
-   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/7725284003",
    "postedAt": "2026-05-05",
@@ -1185,12 +1165,12 @@
    "score": 63
   },
   {
-   "key": "greenhouse:sezzle:8031664003",
+   "key": "greenhouse:sezzle:8031670003",
    "company": "Sezzle",
    "title": "Senior Software Engineer, Security Platform",
-   "location": "Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
+   "location": "Latin America; Bogota, Colombia; India; Latin America [Remote]; Turkey | Brazil, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Mexico, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | India, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Türkiye, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Argentina, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Bogota, Colombia; Bogota, Colombia; India; Latin America [Remote]; Turkey | Chile, Remote; Bogota, Colombia; India; Latin America [Remote]; Turkey | Serbia; Bogota, Colombia; India; Latin America [Remote]; Turkey",
    "where": "remote-india",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031664003",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003",
    "postedAt": "2026-10-14",
    "source": "greenhouse:sezzle",
    "via": "iris",
@@ -1205,6 +1185,26 @@
    ],
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/fulcrum-digital/jobs/siebel-developer-offshore-india",
+   "company": "Fulcrum Digital",
+   "title": "Siebel Developer – Offshore (India)",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/fulcrum-digital/jobs/siebel-developer-offshore-india?utm_source=api",
+   "postedAt": "2026-12-31",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "javascript"
+   ],
+   "otherStack": [
+    "python"
+   ],
+   "years": "5+ years",
+   "snippet": "Siebel-Developer CRM-Developer Software-Developer Integration-Developer Oracle-Developer Role Overview An experienced Siebel Developer in the offshore engineering team in India. Key Responsibilities Design, configure and develop Siebel CRM using Siebel Tools (BCs, BOs, applets, views, screens, links, picklists, LOVs). Customize Siebel Open UI (presentation models, physical renderers, JavaScript/CSS). Required 5+ years of hands-on Siebel CRM development, including 2+ years on Siebel IP 2017 or later. Hands-on Siebel Loyalty experience. Full SDLC experience (unit testing, code review, deployment",
    "score": 63
   },
   {
@@ -1422,24 +1422,24 @@
    "score": 58
   },
   {
-   "key": "greenhouse:bitwarden:7886272003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer ",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
-   "postedAt": "2026-09-21",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/micro1/jobs/senior-fraud-prevention-engineer",
+   "company": "micro1",
+   "title": "Senior Fraud Prevention Engineer",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/micro1/jobs/senior-fraud-prevention-engineer?utm_source=api",
+   "postedAt": "2026-12-31",
+   "source": "Himalayas",
+   "tier": "board",
    "stack": [
-    "javascript",
-    "typescript",
-    "node.js"
+    "typescript"
    ],
-   "otherStack": [],
-   "years": "4–8 years",
-   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and handling flaky",
-   "score": 49
+   "otherStack": [
+    "python"
+   ],
+   "years": "6+ years",
+   "snippet": "Fraud-Detection-Engineer Anti-Fraud-Software-Engineer Anti-Fraud-Engineer Fraud-Systems-Engineer Detection-Engineer Security-Engineer Trust-And-Safety-Specialist Job Title: Senior Fraud Prevention Engineer Job Type: Full-time Location : Remote The Role We’re looking for a hands-on Senior Fraud Prevention Engineer to build systems that protect a global platform from fraud and abuse. You’ll lead technical work across identity verification, account integrity, and interview proctoring, balancing effective detection with a fair experience for legitimate users. This role requires strong backend engi",
+   "score": 53
   },
   {
    "key": "greenhouse:databricks:8679982002",

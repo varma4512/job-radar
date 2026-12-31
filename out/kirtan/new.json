@@ -1,13 +1,43 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-31T12:44:25.292Z",
+ "generatedAt": "2026-12-31T20:42:20.874Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 91,
- "newCount": 0,
- "closedCount": 0,
- "jobs": []
+ "matchingNow": 90,
+ "newCount": 1,
+ "closedCount": 1,
+ "jobs": [
+  {
+   "key": "ashby:allica-bank:02631eeb-0e32-449a-9ea7-bc23916e84e7",
+   "company": "Allica Bank",
+   "title": "Product Engineer",
+   "location": "Delhi; Karnataka; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/allica-bank/02631eeb-0e32-449a-9ea7-bc23916e84e7",
+   "postedAt": "2026-12-31",
+   "source": "ashby:allica-bank",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "agentic",
+    "llms",
+    "langchain",
+    "llm",
+    "openai",
+    "rag",
+    "full-stack"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "kotlin"
+   ],
+   "years": "3+ years",
+   "snippet": "This role will create significant value for Allica by building agentic AI systems that transform the customer experience. Working closely with growth, product, data, engineering, and relationship teams, this role will scope, design, and deploy real-world AI products (where our portfolio will include cashflow forecasting, spend analysis / benchmarking, digital marketing assistance, sweeping, etc) deployed by web, mobile and Whatsapp. - AI product development: Design, build and evolve Allica’s AI-powered products for SME customers, including WhatsApp agent and complementary capabilities such int",
+   "score": 44
+  }
+ ]
 }

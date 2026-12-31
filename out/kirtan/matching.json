@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-31T12:44:25.292Z",
+ "generatedAt": "2026-12-31T20:42:20.874Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 91,
- "newCount": 0,
- "closedCount": 0,
+ "matchingNow": 90,
+ "newCount": 1,
+ "closedCount": 1,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -652,28 +652,6 @@
    "score": 71
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation",
-   "company": "Luudo LLC",
-   "title": "Full-Stack Software Engineer (TypeScript, React & Automation)",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation?utm_source=api",
-   "postedAt": "2026-12-30",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "typescript",
-    "react",
-    "node.js",
-    "next.js"
-   ],
-   "otherStack": [],
-   "years": null,
-   "snippet": "Full-Stack-Engineer-(Node.Js-TypeScript) Full-Stack-Developer-(Node.Js-TypeScript) Full-Stack-Engineer-React-Node.Js Software-Engineer Full-Stack-Engineer Full-Stack-Developer Remote • 20 hours per week • USD $15–$20 per hour • One-month paid trial Luudo builds software and manages websites for small businesses. What you'll own Build responsive React and Next.js interfaces with TypeScript, Node.js APIs and SQL-backed workflows. WordPress, CRM integrations and n8n experience are helpful. AI-assisted development is welcome; verify generated code and keep client data out of unapproved tools. No u",
-   "score": 69
-  },
-  {
    "key": "ashby:sophos:f34c05ba-361c-4096-9982-1541ac8b4ed1",
    "company": "Sophos",
    "title": "Senior Identity Engineer",
@@ -950,26 +928,6 @@
    "years": null,
    "snippet": "We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. It exists because AI builders and platform partners need a database they can give to every prototype without the cost or the wait: sub-second provisioning, a footprint small enough to run inside a sandbox, and an upgrade path to full Supabase when an app graduates to production. - Own the developer experience end to end: the CLI, local tooling, and docs - Have substantial backend or full-stack experience with strong fluency in Rust, have shipped production Rust, and have built",
    "score": 58
-  },
-  {
-   "key": "greenhouse:bitwarden:7886272003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer ",
-   "location": "Noida; Noida",
-   "where": "india-office",
-   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
-   "postedAt": "2026-09-21",
-   "source": "greenhouse:bitwarden",
-   "tier": "W",
-   "stack": [
-    "javascript",
-    "typescript",
-    "node.js"
-   ],
-   "otherStack": [],
-   "years": "4–8 years",
-   "snippet": "AI-Assisted Development: Use AI coding assistants effectively in daily engineering and exercise judgement about where they help and where they do not. WHAT YOU BRING Overall Experience: 4–8 years in test automation, software engineering roles, with hands-on UI automation of web applications and exposure to front-end performance testing. Experience with load-testing tools such as JMeter or k6 is welcome, but this role centres on performance inside the browser. Expertise UI automation with Playwright, Cypress, Selenium/WebDriver, or Puppeteer, including stable locators, waits, and handling flaky",
-   "score": 49
   },
   {
    "key": "lever:cin7:f670df86-54a9-4fd5-9997-87926b3547b0",
@@ -1320,6 +1278,35 @@
    ],
    "years": null,
    "snippet": "PLATFORM ENGINEER - RELEASE AND DISTRIBUTION Location: Pune, India or Lausanne, Switzerland You will build the tooling that makes customer installs predictable: a clear contract of what customer IT must prepare, checks that validate their infrastructure before we start, release artifacts we can trust, and sign-off tests that catch problems before handover. They must still work when customer IT runs them with restricted permissions or folds them into their own modules. - Turn prerequisites into a contract: a precise list of what customer IT must prepare (node pools and sizing, subnets and IP ra",
+   "score": 44
+  },
+  {
+   "key": "ashby:allica-bank:02631eeb-0e32-449a-9ea7-bc23916e84e7",
+   "company": "Allica Bank",
+   "title": "Product Engineer",
+   "location": "Delhi; Karnataka; India",
+   "where": "india-office",
+   "url": "https://jobs.ashbyhq.com/allica-bank/02631eeb-0e32-449a-9ea7-bc23916e84e7",
+   "postedAt": "2026-12-31",
+   "source": "ashby:allica-bank",
+   "via": "iris",
+   "tier": "I",
+   "stack": [
+    "agentic",
+    "llms",
+    "langchain",
+    "llm",
+    "openai",
+    "rag",
+    "full-stack"
+   ],
+   "otherStack": [
+    "scala",
+    "python",
+    "kotlin"
+   ],
+   "years": "3+ years",
+   "snippet": "This role will create significant value for Allica by building agentic AI systems that transform the customer experience. Working closely with growth, product, data, engineering, and relationship teams, this role will scope, design, and deploy real-world AI products (where our portfolio will include cashflow forecasting, spend analysis / benchmarking, digital marketing assistance, sweeping, etc) deployed by web, mobile and Whatsapp. - AI product development: Design, build and evolve Allica’s AI-powered products for SME customers, including WhatsApp agent and complementary capabilities such int",
    "score": 44
   },
   {
