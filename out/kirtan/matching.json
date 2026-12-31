@@ -1,14 +1,14 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2026-12-30T20:27:11.549Z",
+ "generatedAt": "2026-12-31T03:05:52.201Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 90,
- "newCount": 0,
- "closedCount": 1,
+ "matchingNow": 91,
+ "newCount": 1,
+ "closedCount": 0,
  "jobs": [
   {
    "key": "keka:wingify:140838",
@@ -650,6 +650,28 @@
    "years": "3–6 years",
    "snippet": "About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. Backed by WndrCo, Y Combinator, and Index Ventures, we help enterprises drive efficiency, lower costs, and deliver higher quality customer experiences. We’re looking for a highly motivated SDE 2 – Backend Engineer to join our core engineering team. In this role, you will be a key player in designing, developing, and optimizing high-performance backend systems. Responsibilities:: System Design & Development: Architect and implement clean, modular, and scalable backend services using Java , Spring Bo",
    "score": 71
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation",
+   "company": "Luudo LLC",
+   "title": "Full-Stack Software Engineer (TypeScript, React & Automation)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation?utm_source=api",
+   "postedAt": "2026-12-30",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "typescript",
+    "react",
+    "node.js",
+    "next.js"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Full-Stack-Engineer-(Node.Js-TypeScript) Full-Stack-Developer-(Node.Js-TypeScript) Full-Stack-Engineer-React-Node.Js Software-Engineer Full-Stack-Engineer Full-Stack-Developer Remote • 20 hours per week • USD $15–$20 per hour • One-month paid trial Luudo builds software and manages websites for small businesses. What you'll own Build responsive React and Next.js interfaces with TypeScript, Node.js APIs and SQL-backed workflows. WordPress, CRM integrations and n8n experience are helpful. AI-assisted development is welcome; verify generated code and keep client data out of unapproved tools. No u",
+   "score": 69
   },
   {
    "key": "ashby:sophos:f34c05ba-361c-4096-9982-1541ac8b4ed1",

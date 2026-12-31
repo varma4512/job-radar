@@ -1,13 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-30T20:27:11.549Z",
+ "generatedAt": "2026-12-31T03:05:52.201Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 140,
- "newCount": 0,
+ "matchingNow": 141,
+ "newCount": 2,
  "closedCount": 1,
  "jobs": [
   {
@@ -342,6 +342,33 @@
    ],
    "years": "5 years",
    "snippet": "Provenir is the unified Decision Intelligence Platform that gives enterprises full control over end- to-end customer decisioning — to manage risk, drive growth, and transform business outcomes. This is a backend-heavy full-stack role: you should be an engineer who is at home in distributed, server-side systems first, with the range to also work competently across the stack when a feature calls for it. This role requires deep, hands-on backend expertise and extends into full ownership of features end to end — from service design through UI integration and deployment. • Build and maintain event-",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/miratech/jobs/full-stack-engineer-react-and-python-9933789939",
+   "company": "Miratech",
+   "title": "Full-Stack Engineer (React and Python)",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/miratech/jobs/full-stack-engineer-react-and-python-9933789939?utm_source=api",
+   "postedAt": "2026-12-30",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "full stack",
+    "javascript",
+    "typescript",
+    "node.js"
+   ],
+   "otherStack": [
+    "python",
+    "scala",
+    "java",
+    "c#"
+   ],
+   "years": "6+ years",
+   "snippet": "Full-Stack-Engineer Software-Engineer Frontend-Engineer Backend-Engineer Cloud-Engineer We are seeking an experienced Full Stack Engineer (React, Python & AWS) to design, develop, and support modern cloud-native applications that deliver seamless digital experiences and scalable backend services. This role combines frontend development, backend engineering, cloud architecture, and DevOps practices to build secure, high-performing, and user-centric applications. The ideal candidate will have strong expertise in React, hands-on experience with Python-based backend development, and deep familiari",
    "score": 79
   },
   {
@@ -709,31 +736,6 @@
    "score": 71
   },
   {
-   "key": "lever:jumpcloud:0dce2d6a-7e11-40a3-bd2c-a96055f4ee12",
-   "company": "JumpCloud",
-   "title": "Senior Software Engineer - Privileged Access Management (PAM / IAM)- India",
-   "location": "Bangalore, India - Remote",
-   "where": "remote-india",
-   "url": "https://jobs.lever.co/jumpcloud/0dce2d6a-7e11-40a3-bd2c-a96055f4ee12",
-   "postedAt": "2026-09-22",
-   "source": "lever:jumpcloud",
-   "via": "iris",
-   "tier": "I",
-   "stack": [
-    "typescript",
-    "full-stack"
-   ],
-   "otherStack": [
-    "scala",
-    "c#",
-    ".net",
-    "go"
-   ],
-   "years": "8+ years",
-   "snippet": "All roles at JumpCloud® are Remote unless otherwise specified in the Job Description. In this role, you will lead the design of scalable microservices, integrate enterprise Privileged Access Management (PAM) frameworks, drive automated delivery pipelines, and champion cutting-edge AI-assisted engineering practices. Key Responsibilities: : Architecture & Core Engineering: Design, build, and maintain scalable, highly available microservices using C#, .NET Core, Go, and TypeScript via gRPC and the ABP framework. AI Adoption & Technical Leadership: Champion the BMAD framework to establish governan",
-   "score": 71
-  },
-  {
    "key": "lever:jumpcloud:0c72f8ee-8074-4d46-ba36-5217fba8cfa6",
    "company": "JumpCloud",
    "title": "Senior Software Engineer, Authorization - India",
@@ -856,6 +858,26 @@
    ],
    "years": "5+ years",
    "snippet": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers from 75+ countries Who we’re looking for Senior React & Python Developers with: 5+ years of software development experience. Relevant commercial experience, meeting one of these combinations: Rea",
+   "score": 69
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation",
+   "company": "Luudo LLC",
+   "title": "Full-Stack Software Engineer (TypeScript, React & Automation)",
+   "location": "Anywhere",
+   "where": "remote-global",
+   "url": "https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation?utm_source=api",
+   "postedAt": "2026-12-30",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "typescript",
+    "node.js"
+   ],
+   "otherStack": [],
+   "years": null,
+   "snippet": "Full-Stack-Engineer-(Node.Js-TypeScript) Full-Stack-Developer-(Node.Js-TypeScript) Full-Stack-Engineer-React-Node.Js Software-Engineer Full-Stack-Engineer Full-Stack-Developer Remote • 20 hours per week • USD $15–$20 per hour • One-month paid trial Luudo builds software and manages websites for small businesses. What you'll own Build responsive React and Next.js interfaces with TypeScript, Node.js APIs and SQL-backed workflows. WordPress, CRM integrations and n8n experience are helpful. AI-assisted development is welcome; verify generated code and keep client data out of unapproved tools. No u",
    "score": 69
   },
   {
