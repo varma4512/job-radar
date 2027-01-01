@@ -1,12 +1,12 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2027-01-01T13:13:32.559Z",
+ "generatedAt": "2027-01-01T21:01:35.394Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 1,
  "emptySources": 0,
- "matchingNow": 138,
+ "matchingNow": 137,
  "newCount": 1,
  "closedCount": 0,
  "jobs": [
@@ -804,58 +804,6 @@
    "score": 71
   },
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/cognna/jobs/senior-full-stack-engineer-3-months-contract",
-   "company": "COGNNA",
-   "title": "Senior Full-Stack Engineer - 3-Months Contract",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/cognna/jobs/senior-full-stack-engineer-3-months-contract?utm_source=api",
-   "postedAt": "2027-01-01",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "full stack"
-   ],
-   "otherStack": [
-    "python",
-    "scala"
-   ],
-   "years": "7+ years",
-   "snippet": "Full-Stack-Engineer Backend-Engineer Frontend-Engineer Software-Engineer COGNNA is an AI-driven cybersecurity company on a mission to outsmart today’s most sophisticated threats. As a Senior Full Stack Engineer , you’ll work across our core product stack using Python Django on the backend and ReactJS on the frontend. You’ll be turning complex cybersecurity concepts into seamless, reliable, and scalable product experiences. This role is great for someone who enjoys owning features end-to-end and has hands-on experience with both backend systems and modern frontend frameworks. 🔧 What You’ll Do ",
-   "score": 71
-  },
-  {
-   "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
-   "company": "Lemon.io",
-   "title": "Senior React Full-stack Developer",
-   "location": "Anywhere in the World",
-   "where": "remote-global",
-   "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "postedAt": "2026-12-22",
-   "source": "We Work Remotely (full-stack)",
-   "tier": "board",
-   "stack": [
-    "full-stack",
-    "node",
-    "node.js",
-    "typescript"
-   ],
-   "otherStack": [
-    "python",
-    "java",
-    "golang",
-    "rust",
-    ".net",
-    "php",
-    "ruby",
-    "scala"
-   ],
-   "years": "5+ years",
-   "snippet": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers from 75+ countries Who we’re looking for Senior React & Python Developers with: 5+ years of software development experience. Relevant commercial experience, meeting one of these combinations: Rea",
-   "score": 69
-  },
-  {
    "key": "lever:gohighlevel:423a5f0e-04ae-413f-b9bd-ccd78636723a",
    "company": "HighLevel",
    "title": "Lead Backend Engineer - Platform Data",
@@ -1207,6 +1155,27 @@
    ],
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
+   "score": 63
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/asset-bridge/jobs/web3-engineer-contract-role",
+   "company": "Asset Bridge",
+   "title": "Web3 Engineer (Contract Role)",
+   "location": "Afghanistan; Albania; Andorra; Argentina; Armenia; Austria; Azerbaijan; Bahrain; Bangladesh; Belarus; Belgium; Belize; Bhutan; Bolivia; Bosnia and Herzegovina; Brazil; Brunei Darussalam; Bulgaria; Cambodia; Chile; China; Colombia; Costa Rica; Croatia; Cyprus; Czechia; Denmark; Ecuador; El Salvador; Estonia; Falkland Islands (Malvinas); Faroe Islands; Finland; France; French Guiana; Georgia; Germany; Gibraltar; Greece; Guatemala; Guernsey; Guyana; Holy See (Vatican City State); Honduras; Hong Kong; Hungary; Iceland; India; Indonesia; Iran; Iraq; Ireland; Isle of Man; Israel; Italy; Japan; Jersey; Jordan; Kazakhstan; Kosovo; Kuwait; Kyrgyzstan; Lao People's Democratic Republic; Latvia; Lebanon; Liechtenstein; Lithuania; Luxembourg; Macao; Malaysia; Maldives; Malta; Moldova; Monaco; Mongolia; Montenegro; Myanmar; Nepal; Netherlands; Nicaragua; North Macedonia; Norway; Oman; Pakistan; Palestine, State of; Panama; Paraguay; Peru; Philippines; Poland; Portugal; Qatar; Romania; Russian Federation; San Marino; Saudi Arabia; Serbia; Singapore; Slovakia; Slovenia; South Korea; Spain; Sri Lanka; Suriname; Svalbard and Jan Mayen; Sweden; Switzerland; Syrian Arab Republic; Taiwan; Tajikistan; Thailand; Timor-Leste; Turkey; Turkmenistan; Ukraine; United Arab Emirates; United Kingdom; Uruguay; Uzbekistan; Venezuela; Vietnam; Yemen; Åland Islands",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/asset-bridge/jobs/web3-engineer-contract-role?utm_source=api",
+   "postedAt": "2027-01-01",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": null,
+   "snippet": "Web3-Engineer Blockchain-Engineer Smart-Contract-Engineer Software-Engineer Full-Stack-Engineer About AssetBridge Asset Bridge empowers Registered Investment Advisors( RIA ) and family offices to seamlessly manage digital assets with integrations across leading crypto custodians, a built-in CRM for client onboarding, and access to DeFi investment opportunities like liquid staking and lending. We are seeking a skilled and motivated Software Engineer with Web3 experience to join our team remotely. The ideal candidate will have hands-on experience with modern backend and frontend technologies, a ",
    "score": 63
   },
   {

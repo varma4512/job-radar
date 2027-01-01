@@ -1,13 +1,60 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2027-01-01T13:13:32.559Z",
+ "generatedAt": "2027-01-01T21:01:35.394Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 1,
  "emptySources": 0,
- "matchingNow": 90,
- "newCount": 0,
+ "matchingNow": 92,
+ "newCount": 2,
  "closedCount": 0,
- "jobs": []
+ "jobs": [
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/asset-bridge/jobs/full-stack-developer",
+   "company": "Asset Bridge",
+   "title": "Full-Stack Developer",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/asset-bridge/jobs/full-stack-developer?utm_source=api",
+   "postedAt": "2027-01-01",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "react.js",
+    "next.js",
+    "javascript"
+   ],
+   "otherStack": [
+    "python",
+    "scala"
+   ],
+   "years": "3+ years",
+   "snippet": "Full-Stack-Developer Software-Engineer Backend-Engineer Front-End-Developer About AssetBridge Asset Bridge empowers Registered Investment Advisors( RIA ) and family offices to seamlessly manage digital assets with integrations across leading crypto custodians, a built-in CRM for client onboarding, and access to DeFi investment opportunities like liquid staking and lending. We are seeking a highly skilled Full-Stack Developer to join our engineering team remotely in India. Role and Responsibilities Design, develop, and maintain both frontend and backend components of the AssetBridge platform. W",
+   "score": 79
+  },
+  {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/asset-bridge/jobs/web3-engineer-contract-role",
+   "company": "Asset Bridge",
+   "title": "Web3 Engineer (Contract Role)",
+   "location": "Afghanistan; Albania; Andorra; Argentina; Armenia; Austria; Azerbaijan; Bahrain; Bangladesh; Belarus; Belgium; Belize; Bhutan; Bolivia; Bosnia and Herzegovina; Brazil; Brunei Darussalam; Bulgaria; Cambodia; Chile; China; Colombia; Costa Rica; Croatia; Cyprus; Czechia; Denmark; Ecuador; El Salvador; Estonia; Falkland Islands (Malvinas); Faroe Islands; Finland; France; French Guiana; Georgia; Germany; Gibraltar; Greece; Guatemala; Guernsey; Guyana; Holy See (Vatican City State); Honduras; Hong Kong; Hungary; Iceland; India; Indonesia; Iran; Iraq; Ireland; Isle of Man; Israel; Italy; Japan; Jersey; Jordan; Kazakhstan; Kosovo; Kuwait; Kyrgyzstan; Lao People's Democratic Republic; Latvia; Lebanon; Liechtenstein; Lithuania; Luxembourg; Macao; Malaysia; Maldives; Malta; Moldova; Monaco; Mongolia; Montenegro; Myanmar; Nepal; Netherlands; Nicaragua; North Macedonia; Norway; Oman; Pakistan; Palestine, State of; Panama; Paraguay; Peru; Philippines; Poland; Portugal; Qatar; Romania; Russian Federation; San Marino; Saudi Arabia; Serbia; Singapore; Slovakia; Slovenia; South Korea; Spain; Sri Lanka; Suriname; Svalbard and Jan Mayen; Sweden; Switzerland; Syrian Arab Republic; Taiwan; Tajikistan; Thailand; Timor-Leste; Turkey; Turkmenistan; Ukraine; United Arab Emirates; United Kingdom; Uruguay; Uzbekistan; Venezuela; Vietnam; Yemen; Åland Islands",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/asset-bridge/jobs/web3-engineer-contract-role?utm_source=api",
+   "postedAt": "2027-01-01",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "next.js"
+   ],
+   "otherStack": [
+    "scala",
+    "python"
+   ],
+   "years": null,
+   "snippet": "Web3-Engineer Blockchain-Engineer Smart-Contract-Engineer Software-Engineer Full-Stack-Engineer About AssetBridge Asset Bridge empowers Registered Investment Advisors( RIA ) and family offices to seamlessly manage digital assets with integrations across leading crypto custodians, a built-in CRM for client onboarding, and access to DeFi investment opportunities like liquid staking and lending. We are seeking a skilled and motivated Software Engineer with Web3 experience to join our team remotely. The ideal candidate will have hands-on experience with modern backend and frontend technologies, a ",
+   "score": 71
+  }
+ ]
 }
