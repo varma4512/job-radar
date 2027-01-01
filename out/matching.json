@@ -1,10 +1,10 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2027-01-01T03:16:11.964Z",
+ "generatedAt": "2027-01-01T13:13:32.559Z",
  "baseline": false,
  "sources": 139,
- "failedSources": 0,
+ "failedSources": 1,
  "emptySources": 0,
  "matchingNow": 138,
  "newCount": 1,
@@ -804,6 +804,28 @@
    "score": 71
   },
   {
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/cognna/jobs/senior-full-stack-engineer-3-months-contract",
+   "company": "COGNNA",
+   "title": "Senior Full-Stack Engineer - 3-Months Contract",
+   "location": "India",
+   "where": "remote-india",
+   "url": "https://himalayas.app/companies/cognna/jobs/senior-full-stack-engineer-3-months-contract?utm_source=api",
+   "postedAt": "2027-01-01",
+   "source": "Himalayas",
+   "tier": "board",
+   "stack": [
+    "full-stack",
+    "full stack"
+   ],
+   "otherStack": [
+    "python",
+    "scala"
+   ],
+   "years": "7+ years",
+   "snippet": "Full-Stack-Engineer Backend-Engineer Frontend-Engineer Software-Engineer COGNNA is an AI-driven cybersecurity company on a mission to outsmart today’s most sophisticated threats. As a Senior Full Stack Engineer , you’ll work across our core product stack using Python Django on the backend and ReactJS on the frontend. You’ll be turning complex cybersecurity concepts into seamless, reliable, and scalable product experiences. This role is great for someone who enjoys owning features end-to-end and has hands-on experience with both backend systems and modern frontend frameworks. 🔧 What You’ll Do ",
+   "score": 71
+  },
+  {
    "key": "wwr:We Work Remotely (full-stack):https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
    "company": "Lemon.io",
    "title": "Senior React Full-stack Developer",
@@ -1185,28 +1207,6 @@
    ],
    "years": "6+ years",
    "snippet": "The salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior role, with 6+ years of experience, the co",
-   "score": 63
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/veripark/jobs/senior-software-developer-crm-ssis",
-   "company": "VeriPark",
-   "title": "Senior Software Developer CRM+SSIS",
-   "location": "India",
-   "where": "remote-india",
-   "url": "https://himalayas.app/companies/veripark/jobs/senior-software-developer-crm-ssis?utm_source=api",
-   "postedAt": "2027-01-01",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "javascript"
-   ],
-   "otherStack": [
-    "c#",
-    ".net",
-    "go"
-   ],
-   "years": "5+ years",
-   "snippet": "About the Job: We are looking for Senior Software Developer – Dynamics CRM / CE + SSIS experienced in designing and developing Microsoft based business solutions in cloud environments using Dynamics 365 and Power Platform, to join our rapidly growing team across regions. Banking experience will be preferred. What you will be doing: Gathering and analyzing client requirements to design and implement complex CRM solutions using Microsoft Dynamics 365 and Power Platform. Curating and brainstorming approaches to a requirement when needed. Meticulously understanding the requirements with respect th",
    "score": 63
   },
   {

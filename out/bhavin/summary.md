@@ -1,10 +1,11 @@
-# Job radar for Bhavin Varma: 2027-01-01T03:16:11.964Z
+# Job radar for Bhavin Varma: 2027-01-01T13:13:32.559Z
 
-New: 1 · Matching now: 138 · Closed since last run: 0 · Sources failing: 0/139 · Loaded but empty: 0
+New: 1 · Matching now: 138 · Closed since last run: 0 · Sources failing: 1/139 · Loaded but empty: 0
 
 | Score | Company | Role | Where | Stack | Years | Posted | Link |
 |---|---|---|---|---|---|---|---|
-| 63 | VeriPark | Senior Software Developer CRM+SSIS | remote-india | javascript | 5+ years | 2027-01-01 | [open](https://himalayas.app/companies/veripark/jobs/senior-software-developer-crm-ssis?utm_source=api) |
+| 71 | COGNNA | Senior Full-Stack Engineer - 3-Months Contract | remote-india | full-stack, full stack | 7+ years | 2027-01-01 | [open](https://himalayas.app/companies/cognna/jobs/senior-full-stack-engineer-3-months-contract?utm_source=api) |
 
-
+## Failing sources
+- protegrity (ashby): HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/protegrity?includeCompensation=true
 
