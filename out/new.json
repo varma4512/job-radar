@@ -1,54 +1,36 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-31T20:42:20.874Z",
+ "generatedAt": "2027-01-01T03:16:11.964Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 139,
- "newCount": 2,
- "closedCount": 1,
+ "matchingNow": 138,
+ "newCount": 1,
+ "closedCount": 0,
  "jobs": [
   {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/fulcrum-digital/jobs/siebel-developer-offshore-india",
-   "company": "Fulcrum Digital",
-   "title": "Siebel Developer – Offshore (India)",
+   "key": "himalayas:Himalayas:https://himalayas.app/companies/veripark/jobs/senior-software-developer-crm-ssis",
+   "company": "VeriPark",
+   "title": "Senior Software Developer CRM+SSIS",
    "location": "India",
    "where": "remote-india",
-   "url": "https://himalayas.app/companies/fulcrum-digital/jobs/siebel-developer-offshore-india?utm_source=api",
-   "postedAt": "2026-12-31",
+   "url": "https://himalayas.app/companies/veripark/jobs/senior-software-developer-crm-ssis?utm_source=api",
+   "postedAt": "2027-01-01",
    "source": "Himalayas",
    "tier": "board",
    "stack": [
     "javascript"
    ],
    "otherStack": [
-    "python"
+    "c#",
+    ".net",
+    "go"
    ],
    "years": "5+ years",
-   "snippet": "Siebel-Developer CRM-Developer Software-Developer Integration-Developer Oracle-Developer Role Overview An experienced Siebel Developer in the offshore engineering team in India. Key Responsibilities Design, configure and develop Siebel CRM using Siebel Tools (BCs, BOs, applets, views, screens, links, picklists, LOVs). Customize Siebel Open UI (presentation models, physical renderers, JavaScript/CSS). Required 5+ years of hands-on Siebel CRM development, including 2+ years on Siebel IP 2017 or later. Hands-on Siebel Loyalty experience. Full SDLC experience (unit testing, code review, deployment",
+   "snippet": "About the Job: We are looking for Senior Software Developer – Dynamics CRM / CE + SSIS experienced in designing and developing Microsoft based business solutions in cloud environments using Dynamics 365 and Power Platform, to join our rapidly growing team across regions. Banking experience will be preferred. What you will be doing: Gathering and analyzing client requirements to design and implement complex CRM solutions using Microsoft Dynamics 365 and Power Platform. Curating and brainstorming approaches to a requirement when needed. Meticulously understanding the requirements with respect th",
    "score": 63
-  },
-  {
-   "key": "himalayas:Himalayas:https://himalayas.app/companies/micro1/jobs/senior-fraud-prevention-engineer",
-   "company": "micro1",
-   "title": "Senior Fraud Prevention Engineer",
-   "location": "Anywhere",
-   "where": "remote-global",
-   "url": "https://himalayas.app/companies/micro1/jobs/senior-fraud-prevention-engineer?utm_source=api",
-   "postedAt": "2026-12-31",
-   "source": "Himalayas",
-   "tier": "board",
-   "stack": [
-    "typescript"
-   ],
-   "otherStack": [
-    "python"
-   ],
-   "years": "6+ years",
-   "snippet": "Fraud-Detection-Engineer Anti-Fraud-Software-Engineer Anti-Fraud-Engineer Fraud-Systems-Engineer Detection-Engineer Security-Engineer Trust-And-Safety-Specialist Job Title: Senior Fraud Prevention Engineer Job Type: Full-time Location : Remote The Role We’re looking for a hands-on Senior Fraud Prevention Engineer to build systems that protect a global platform from fraud and abuse. You’ll lead technical work across identity verification, account integrity, and interview proctoring, balancing effective detection with a fair experience for legitimate users. This role requires strong backend engi",
-   "score": 53
   }
  ]
 }

@@ -1,24 +1,13 @@
 {
  "profile": "bhavin",
  "name": "Bhavin Varma",
- "generatedAt": "2026-12-31T20:42:20.874Z",
+ "generatedAt": "2027-01-01T03:16:11.964Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 0,
  "emptySources": 0,
- "matchingNow": 139,
- "newCount": 2,
- "closedCount": 1,
- "jobs": [
-  {
-   "key": "greenhouse:bitwarden:7886272003",
-   "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-31T12:44:25.292Z",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer",
-   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
-   "source": "greenhouse:bitwarden",
-   "closedOn": "2026-12-31"
-  }
- ]
+ "matchingNow": 138,
+ "newCount": 1,
+ "closedCount": 0,
+ "jobs": []
 }
