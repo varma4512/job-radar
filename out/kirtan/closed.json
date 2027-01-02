@@ -1,13 +1,13 @@
 {
  "profile": "kirtan",
  "name": "Kirtan Prajapati",
- "generatedAt": "2027-01-01T21:01:35.394Z",
+ "generatedAt": "2027-01-02T02:56:02.177Z",
  "baseline": false,
  "sources": 139,
  "failedSources": 1,
  "emptySources": 0,
- "matchingNow": 92,
- "newCount": 2,
+ "matchingNow": 90,
+ "newCount": 0,
  "closedCount": 0,
  "jobs": []
 }
